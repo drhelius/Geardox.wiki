@@ -464,7 +464,7 @@ A game can be listed more than once, when different releases start differently.
 | Grand Prix Circuit | `GP.EXE` |  |  | EGA |  |  |  |
 | Grand Prix Unlimited | `GPU.EXE` |  |  |  |  |  |  |
 | Grand Theft Auto | `gtados\GTA8.EXE` | Pentium 133 | 16 MB | 3dfx program |  | `gtados\K.EXE` |  |
-| Great Naval Battles Vol I - North Atlantic 1939-1943 | `GNBNA386.EXE` |  |  |  |  |  |  |
+| Great Naval Battles Vol I - North Atlantic 1939-1943 | `GNBNA.BAT` |  |  |  |  |  |  |
 | Great Naval Battles Vol II - Guadalcanal 1942-43 | `GNBG.EXE` |  |  |  |  |  |  |
 | Gunboat | `GB.EXE` |  |  |  |  |  |  |
 | Gunship | `GUNSHIP\GS\RUNGS.COM` | 486SX-33 |  | EGA |  |  |  |

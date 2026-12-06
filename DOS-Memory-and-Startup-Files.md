@@ -79,16 +79,18 @@ The rest depends on the DOS:
 
 ### Geardox's Tools
 
-On MS-DOS, `C:\GEARDOX` holds the mouse and CD-ROM drivers, the network drivers and Geardox's own DOS tools:
+Geardox puts its DOS tools in `C:\GEARDOX` on MS-DOS and in `C:\FREEDOS\BIN` on FreeDOS. On MS-DOS, `C:\GEARDOX` also contains the mouse, CD-ROM, and network drivers.
 
-- **GDXIDLE** lets the PC rest while DOS waits for a key.
-- **GDXPAD** keeps low memory in use for DOS extenders.
-- **GDXGUS** sets up the Gravis UltraSound. See [Gravis UltraSound](Gravis-UltraSound).
-- **GDXIPX** is the IPX network driver. See [Network Play](Network-Play).
-- **GDXDBG** runs programs for debugging. See [MS-DOS Development](MS-DOS-Development).
-- **Enhanced DOSKEY** remembers commands at the DOS prompt.
+Both DOS versions include these tools.
 
-On FreeDOS, Geardox's tools are in `C:\FREEDOS\BIN`. FreeDOS has its own command history and idle handling, so it doesn't need GDXIDLE or Enhanced DOSKEY. FreeDOS also gets **GDXTSR**, which does two things MS-DOS does on its own: it lets games packed with early EXEPACK run when DOS loads them low, and it gives a CD's volume label of exactly eight characters the dot MS-DOS puts after it, which some games look for to find their CD.
+- **GDXPAD** keeps the first 32 KB of memory occupied when DOS loads high, so DOS extenders load above that address.
+- **GDXGUS** initializes the Gravis UltraSound card. See [Gravis UltraSound](Gravis-UltraSound).
+- **GDXIPX** provides IPX networking for DOS games. See [Network Play](Network-Play).
+- **GDXDBG** runs DOS programs with Geardox's debugging tools. See [MS-DOS Development](MS-DOS-Development).
+
+For MS-DOS, **GDXIDLE** lets the emulated CPU idle while DOS waits for keyboard input, and **Enhanced DOSKEY** lets you recall and edit previous commands at the DOS prompt. FreeDOS handles both itself.
+
+On FreeDOS, **GDXTSR** helps older games that expect MS-DOS behavior. It lets programs packed with early versions of EXEPACK run when DOS loads them below 64 KB. It also adds a trailing period when reporting a CD volume label that is exactly eight characters long. Some games look for that period when checking for their CD.
 
 ### Hiding the System Files
 

@@ -407,7 +407,7 @@ A game can be listed more than once, when different releases start differently.
 | Fellowship of the Ring, The - Part 1 | `FOR1.EXE` |  |  | CGA |  |  |  |
 | Ferrari Formula One | `F1.COM` |  |  |  |  |  |  |
 | Fields of Glory | `FOG32.EXE` |  |  |  |  |  |  |
-| FIFA International Soccer | `FIFA\FIFA.EXE` |  |  |  |  |  |  |
+| FIFA International Soccer | `FIFA\FIFA.EXE` | Pentium 75 |  |  |  |  |  |
 | FIFA Soccer 96 | `FIFA96\FIFA96.EXE` |  |  |  |  |  |  |
 | Final Assault | `ASSAULT.COM` | 386SX-20 |  | CGA |  |  | Turbo off |
 | The Final Crusade Of Kroz | `CRUSADE.EXE` |  |  |  |  |  |  |

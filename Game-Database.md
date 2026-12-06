@@ -354,6 +354,7 @@ A game can be listed more than once, when different releases start differently.
 | Ferrari Formula One | `F1.COM` |  |  |  |  |  |  |
 | FIFA International Soccer | `FIFA\FIFA.EXE` |  |  |  |  |  |  |
 | FIFA Soccer 96 | `FIFA96\FIFA96.EXE` |  |  |  |  |  |  |
+| Final Assault | `ASSAULT.COM` | 386SX-20 |  | CGA |  |  | Turbo off |
 | The Final Crusade Of Kroz | `CRUSADE.EXE` |  |  |  |  |  |  |
 | Final DOOM: The Plutonia Experiment | `PLUTONIA\FINAL.EXE` |  |  |  | General MIDI | `SETUP.EXE` | Network card |
 | Final Doom: The Plutonia Experiment | `DOOM2.EXE` |  |  |  | General MIDI | `SETUP.EXE` | Network card |

@@ -1,0 +1,90 @@
+Geardox gives your keyboard to the PC. This page explains which keys Geardox keeps for itself, how to change them, how to give a game even those keys with Game Focus, and how the DOS keyboard layout works. To change what a key does in a game, see [Keyboard Mapper](Keyboard-Mapper).
+
+## Keys Go to the PC
+
+While the Geardox window has the focus, and no menu or dialog is open, every key you press goes to the PC, including combinations such as `Ctrl+C` that DOS programs use.
+
+Geardox keeps only its **hotkeys**, its own shortcuts. They use `Ctrl+Shift`, `Ctrl` with a function key or a digit, and `Alt+Enter`.
+
+On macOS, `Cmd` replaces `Ctrl` in the hotkeys, and `Option` replaces `Alt`. On a Mac keyboard, the function keys may need the `Fn` key.
+
+## Hotkeys
+
+These are the default hotkeys:
+
+| Hotkey | What it does |
+| --- | --- |
+| `Ctrl+F11` | Capture Mouse on and off |
+| `Ctrl+F10` | Game Focus on and off |
+| `Alt+Enter` | Fullscreen |
+| `Ctrl+F1` | Keyboard mapper |
+| `Ctrl+F2` | Key changes on and off |
+| `Ctrl+Shift+N` | Power on |
+| `Ctrl+Shift+K` | Power off |
+| `Ctrl+Shift+R` | Reset |
+| `Ctrl+Shift+P` | Pause |
+| `Ctrl+Shift+F` | Fast forward |
+| `Ctrl+Shift+B`, held | Rewind, once it is on |
+| `Ctrl+Shift+T` | Turbo |
+| `Ctrl+Shift+S` | Save state |
+| `Ctrl+Shift+L` | Load state |
+| `Ctrl+1` to `Ctrl+5` | Choose the save state slot |
+| `Ctrl+Shift+X` | Screenshot |
+| `Ctrl+Shift+V` | Video recording |
+| `Ctrl+Shift+U` | Mute all audio |
+| `Ctrl+Shift+O` | Insert a CD-ROM image |
+| `Ctrl+Shift+M` | Show the menu in fullscreen |
+| `Ctrl+F9` | Quit. On macOS, it is `Cmd+Q`. |
+
+The debugger has hotkeys of its own. See [Debugger](Debugger#debug-hotkeys).
+
+## Changing the Hotkeys
+
+**Emulator → Hotkeys** lists every hotkey. To change one:
+
+1. Click the button next to its name.
+2. Press the new combination. It must use `Ctrl`, `Alt` or `Cmd`, with `Shift` if you like.
+
+If another hotkey had that combination, it loses it. The **X** button next to a hotkey removes it. **Reset to Defaults**, at the bottom of the list, brings back the defaults.
+
+Your gamepad can also have shortcuts. See [Gamepads, Joysticks and Mouse](Gamepads-Joysticks-and-Mouse#gamepad-shortcuts).
+
+## Capture Mouse
+
+Some games need the mouse to move freely, without stopping at the edge of the window. **Input → Capture Mouse** (`Ctrl+F11`) locks the mouse inside the window. Every hotkey keeps working, so save states and rewind stay at hand. Press `Ctrl+F11` again to release the mouse.
+
+Going fullscreen with `Alt+Enter` captures the mouse too, when the PC has a mouse.
+
+## Game Focus
+
+Some games use `Ctrl` and function key combinations of their own, such as `Ctrl+F1`. Normally, Geardox would take them as hotkeys.
+
+**Input → Game Focus** (`Ctrl+F10`) solves this. It locks the mouse, when the PC has one, and turns off every keyboard hotkey except these:
+
+- `Ctrl+F10`, to leave Game Focus.
+- `Alt+Enter`, for fullscreen.
+- `Ctrl+F1` and `Ctrl+F2`, for the keyboard mapper.
+
+All other combinations then reach the game. Gamepad shortcuts keep working.
+
+Press `Ctrl+F10` again to leave Game Focus. In fullscreen, you go back to the captured mouse. The window title shows whether Game Focus or Capture Mouse is on.
+
+Switching to another window, opening a menu or leaving fullscreen releases both.
+
+## Paste as Keystrokes
+
+**Input → Keyboard → Paste as Keystrokes** types the text in your clipboard on the PC's keyboard, as if you typed it. It uses the keys of a United States keyboard, so with another DOS keyboard layout, some characters may come out differently. Characters that the PC keyboard can't type are skipped. Text longer than 4096 characters isn't pasted.
+
+While it types, the item becomes **Stop Pasting**.
+
+## Your Keyboard Layout
+
+Geardox sends the position of each key to the PC, not the character printed on it. DOS expects a United States keyboard by default. On another keyboard, some symbols, such as `:`, `/` and `-`, are then on different keys.
+
+To fix this, choose your layout in **DOS → Keyboard Layout**. Geardox then sets up DOS for that layout in the games you open, and in a built-in disk made after the change. See [Built-in DOS and MS-DOS](Built-in-DOS-and-MS-DOS#keyboard-layout).
+
+Games that read the keys directly, such as most action games, use the same keys whatever the layout.
+
+## RetroArch
+
+In RetroArch, turn on RetroArch's own Game Focus, `Scroll Lock` by default, to send the keyboard to the PC. See [Libretro Core](Libretro-Core).

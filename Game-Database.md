@@ -94,8 +94,8 @@ A game can be listed more than once, when different releases start differently.
 | Albion | `ALBION.EXE` |  |  |  | General MIDI | `SETUP.EXE` |  |
 | Alien Breed | `ALIEN.EXE` | 386SX-20 |  |  | MT-32 | `CONFIG.EXE` |  |
 | Alien Breed 2 | `TA.EXE` |  |  |  |  | `INSTALL.EXE` |  |
-| Alien Breed: Tower Assault | `TA.EXE` | 386SX-20 | 16 MB |  |  | `SETSOUND.EXE` |  |
 | Alien Breed: Tower Assault | `TA.EXE` |  |  |  |  | `INSTALL.EXE` |  |
+| Alien Breed: Tower Assault | `TA.EXE` | 386SX-20 | 16 MB |  |  | `SETSOUND.EXE` |  |
 | Alien Cabal | `ACABAL.EXE` | Pentium 90 | 16 MB |  |  |  |  |
 | Alien Rampage (Shareware) | `RAMPAGE.EXE` |  |  |  |  |  |  |
 | Alien Trilogy | `ACCLAIM\TRILOGY\TRILOGY.EXE` | Pentium 75 | 16 MB |  |  |  |  |
@@ -263,7 +263,7 @@ A game can be listed more than once, when different releases start differently.
 | Dark Sun: Shattered Lands | `DSUN.EXE` | 386DX-33 | EMS 1024 KB |  | MT-32 | `SOUND_DS.EXE` |  |
 | Dark Sun: Wake of the Ravager | `DSUN.EXE` | 486SX-33 | EMS 1024 KB |  | General MIDI | `SOUND.BAT` |  |
 | Darklands | `DARKLAND.EXE` | 386DX-33 | EMS 176 KB |  | MT-32 | `INSTALL.EXE` |  |
-| Das Boot German U-Boat Simulation | `DASBOOT.EXE` |  | No memory manager |  |  |  |  |
+| Das Boot German U-Boat Simulation | `DASBOOT.EXE` |  |  |  |  |  |  |
 | Day of the Tentacle | `DOTT.EXE` |  |  |  |  |  |  |
 | Day of the Tentacle | `TENTACLE.EXE` |  | EMS 2048 KB |  |  |  |  |
 | Death Knights of Krynn | `START.EXE` |  |  |  |  |  |  |
@@ -345,8 +345,8 @@ A game can be listed more than once, when different releases start differently.
 | F-14 Tomcat | `TC.EXE` |  |  |  |  |  |  |
 | F-19 Stealth Fighter | `F19.COM` |  |  |  |  |  |  |
 | F-22 Lightning II | `F22\F22.EXE` |  |  |  |  |  |  |
-| Fallout | `FALLOUT.EXE` | Pentium 90 | 32 MB |  |  | `SOUND.EXE` |  |
 | Fallout | `FALLOUT.EXE` | Pentium 75 | 32 MB |  |  | `SOUND.EXE` |  |
+| Fallout | `FALLOUT.EXE` | Pentium 90 | 32 MB |  |  | `SOUND.EXE` |  |
 | Family Feud | `MENU.EXE` |  |  |  |  |  |  |
 | Fantasy Empires | `FANTASY.EXE` | 386DX-33 |  |  |  | `SOUND.EXE` |  |
 | Fantasy General | `EXE\BARENA.EXE` |  |  |  |  | `EXE\SETSOUND.EXE` |  |
@@ -478,7 +478,7 @@ A game can be listed more than once, when different releases start differently.
 | Jimmy Connors Pro Tennis Tour | `PTT2.EXE` |  |  |  |  |  |  |
 | John Madden Football | `MFB.EXE` |  |  |  |  |  |  |
 | Jones in the Fast Lane | `D:\SCIDHUV.EXE` |  |  |  |  |  |  |
-| Jordan vs Bird - One on One | `1ON1.EXE` |  | No memory manager |  |  |  |  |
+| Jordan vs Bird - One on One | `1ON1.EXE` |  |  |  |  |  |  |
 | Joust | `JOUST.COM` | 386SX-20 | No memory manager | CGA |  |  | Turbo off |
 | JRR Tolkien's War in Middle Earth | `LORD.EXE` |  |  | EGA |  |  |  |
 | Jump 'n Bump | `JUMPBUMP.EXE` |  |  |  |  |  |  |
@@ -678,8 +678,8 @@ A game can be listed more than once, when different releases start differently.
 | Prehistorik 2 | `PRE2.EXE` |  |  |  |  |  |  |
 | Press Your Luck | `PSI_PYLP.EXE` | 386SX-20 |  | CGA |  |  | Turbo off |
 | The Price is Right | `PRICE.EXE` |  |  |  |  |  |  |
-| Prince of Persia | `PRINCE.EXE` | 486SX-33 |  |  | MT-32 | `SETUP.EXE` |  |
 | Prince of Persia | `PRINCE.EXE` |  |  |  | MT-32 |  |  |
+| Prince of Persia | `PRINCE.EXE` | 486SX-33 |  |  | MT-32 | `SETUP.EXE` |  |
 | Prince of Persia 2: The Shadow and the Flame | `PRINCE.EXE` |  |  |  |  | `SETUP.EXE` |  |
 | Princess Maker 2 | `PM2.EXE` |  |  |  |  | `DOSINST.EXE` |  |
 | Privateer 2: The Darkening | `DARK.EXE` | Pentium 90 |  |  | General MIDI | `SETSOUND.EXE` |  |
@@ -777,13 +777,13 @@ A game can be listed more than once, when different releases start differently.
 | Silent Service | `SSERVICE.EXE` | 386SX-20 |  | VGA |  |  | Turbo off |
 | Silent Service II | `SILENT.BAT` |  |  |  | MT-32 |  |  |
 | SimAnt | `SIMANT.EXE` |  |  |  |  | `INSTALL.EXE` |  |
-| SimCity | `SIMCITY.EXE` |  |  |  |  | `SETTINGS.EXE` |  |
 | SimCity | `SIMCITY.EXE` |  |  |  |  |  |  |
+| SimCity | `SIMCITY.EXE` |  |  |  |  | `SETTINGS.EXE` |  |
 | SimCity 2000 | `SC2K.EXE` |  |  |  |  | `INSTALL.EXE` |  |
 | SimCity 2000 Special Edition | `SC2K.EXE` | 486SX-33 |  |  |  | `INSTALL.EXE` |  |
 | SimCity 2000 Urban Renewal Kit | `SCURK.COM` | 486SX-33 |  |  |  | `INSTALL.EXE` |  |
-| SimCity Classic | `SIMCITY.EXE` |  |  |  | General MIDI | `SETTINGS.EXE` |  |
 | SimCity Classic | `SIMCITY.EXE` |  |  |  |  | `SETTINGS.EXE` |  |
+| SimCity Classic | `SIMCITY.EXE` |  |  |  | General MIDI | `SETTINGS.EXE` |  |
 | SimCity Enhanced CD-ROM | `SCCD.EXE` |  |  |  |  | `SCSETUP.EXE` |  |
 | SimEarth: The Living Planet | `SIMEARTH.EXE` |  |  |  |  |  |  |
 | SimFarm | `SIMFARM.EXE` |  |  |  |  | `INSTALL.EXE` |  |
@@ -792,13 +792,13 @@ A game can be listed more than once, when different releases start differently.
 | Simon the Sorcerer | `DOS\RUNVGA.EXE` |  |  |  |  |  |  |
 | The Simpsons Arcade Game | `PRG\SIMPSONS.EXE` |  |  |  |  |  |  |
 | SimRefinery | `SIMREF.EXE` |  |  |  |  |  |  |
-| Ski or Die | `SKI.EXE` |  | No memory manager |  |  |  |  |
+| Ski or Die | `SKI.EXE` |  |  |  |  |  |  |
 | The Smurfs | `SMURFS.EXE` |  |  |  |  |  |  |
 | Snood | `SNOOD.EXE` |  |  |  |  |  |  |
 | The Software Toolworks' Star Wars Chess | `SWC.EXE` |  |  |  | MT-32 |  |  |
 | Sokoban | `SKB.EXE` |  |  | CGA |  |  |  |
-| Solitile | `SOLITILE.EXE` |  |  | EGA |  |  |  |
 | Solitile | `SOLITILE.EXE` |  |  |  |  |  |  |
+| Solitile | `SOLITILE.EXE` |  |  | EGA |  |  |  |
 | Sonic PC | `SONICPC.EXE` |  |  |  |  | `SETUP.EXE` |  |
 | Sonic Robo Blast 2 | `SRB2DOS.EXE` | Pentium 200 | 32 MB |  |  |  |  |
 | Sopwith | `SOPWITH.EXE` | 386SX-20 |  | CGA |  |  | Turbo off |
@@ -892,7 +892,7 @@ A game can be listed more than once, when different releases start differently.
 | The Terminator | `TERM.EXE` |  |  |  |  |  |  |
 | The Terminator - Future Shock | `SHOCK.EXE` |  |  |  |  |  |  |
 | Terminator 2 - Judgment Day | `TERM.EXE` |  |  |  |  |  |  |
-| Test Drive | `TD.EXE` |  | No memory manager |  |  |  |  |
+| Test Drive | `TD.EXE` |  |  |  |  |  |  |
 | Test Drive II - The Collection | `TD2EGA.EXE` |  |  |  |  |  |  |
 | Test Drive III The Passion | `TD3.EXE` |  |  |  | MT-32 |  |  |
 | Tetris Classic | `TETRISC.EXE` |  |  |  |  |  |  |
@@ -958,8 +958,8 @@ A game can be listed more than once, when different releases start differently.
 | Warcraft: Orcs and Humans | `WAR.EXE` |  |  |  | General MIDI | `SETUP.EXE` | Network card |
 | Warlords II Deluxe | `WAR2.BAT` |  | EMS 5120 KB |  |  | `INSTALL.EXE` |  |
 | Wasteland | `WL.EXE` | 486SX-33 |  | EGA |  |  |  |
-| Waxworks | `RUNVGA.EXE` | 386DX-33 |  |  | MT-32 | `SETUP.EXE` |  |
 | Waxworks | `RUNVGA.EXE` |  |  |  | MT-32 | `SETUP.EXE` |  |
+| Waxworks | `RUNVGA.EXE` | 386DX-33 |  |  | MT-32 | `SETUP.EXE` |  |
 | Welltris | `WELLTRIS.EXE` |  |  | EGA |  |  |  |
 | Wheel of Fortune | `MENU.EXE` |  |  |  |  |  |  |
 | Where in Europe is Carmen Sandiego | `CARMEN.EXE` |  |  |  |  |  |  |

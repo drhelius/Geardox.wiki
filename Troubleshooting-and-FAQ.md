@@ -52,6 +52,10 @@ Raise **Emulator → Machine → Main RAM**, or set `ram_mb` under `[machine]` i
 
 Save a descriptor for the game with **Game → Game Files → Save Descriptor...**, and add `ems_kb` under `[dos]` with the amount it needs, in KB. See [DOS Memory and Startup Files](DOS-Memory-and-Startup-Files#expanded-memory).
 
+### DOS says "Packed file is corrupt"
+
+The game was packed with an early version of EXEPACK, and it loaded its packed program into the first 64 KB by itself. Save a descriptor for the game with **Game → Game Files → Save Descriptor...**, and add `memory = none` under `[dos]`. See [DOS Memory and Startup Files](DOS-Memory-and-Startup-Files#free-conventional-memory).
+
 ### The game asks for its CD
 
 Insert the CD image with **Drives → CD-ROM → Insert Image...**, or add it to the game's descriptor with `cdrom` under `[drives]`. A CUE sheet needs all its track files. See [CD-ROM](CD-ROM).

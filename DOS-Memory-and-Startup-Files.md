@@ -37,7 +37,7 @@ These are examples of free conventional memory, with the mouse and CD-ROM driver
 
 When DOS loads high, GDXPAD, a small tool of Geardox, keeps the memory below 32 KB in use, so that DOS extenders load above that address.
 
-Some games from the late 1980s were packed with an early version of EXEPACK. When DOS loads high and such a game lands in the first 64 KB, it stops with "Packed file is corrupt". MS-DOS, and GDXEXEP on FreeDOS, take care of this when DOS loads the game's programs. A game that loads its packed program by itself still needs `memory = none`, as it needed `LOADFIX` on a real PC.
+Some games from the late 1980s were packed with an early version of EXEPACK. When DOS loads high and such a game lands in the first 64 KB, it stops with "Packed file is corrupt". MS-DOS, and GDXTSR on FreeDOS, take care of this when DOS loads the game's programs. A game that loads its packed program by itself still needs `memory = none`, as it needed `LOADFIX` on a real PC.
 
 ## Expanded Memory
 
@@ -88,7 +88,7 @@ On MS-DOS, `C:\GEARDOX` holds the mouse and CD-ROM drivers, the network drivers 
 - **GDXDBG** runs programs for debugging. See [MS-DOS Development](MS-DOS-Development).
 - **Enhanced DOSKEY** remembers commands at the DOS prompt.
 
-On FreeDOS, Geardox's tools are in `C:\FREEDOS\BIN`. FreeDOS has its own command history and idle handling, so it doesn't need GDXIDLE or Enhanced DOSKEY. FreeDOS also gets **GDXEXEP**, which lets games packed with early EXEPACK run when DOS loads them low, as MS-DOS does on its own.
+On FreeDOS, Geardox's tools are in `C:\FREEDOS\BIN`. FreeDOS has its own command history and idle handling, so it doesn't need GDXIDLE or Enhanced DOSKEY. FreeDOS also gets **GDXTSR**, which does two things MS-DOS does on its own: it lets games packed with early EXEPACK run when DOS loads them low, and it gives a CD's volume label of exactly eight characters the dot MS-DOS puts after it, which some games look for to find their CD.
 
 ### Hiding the System Files
 

@@ -72,10 +72,12 @@ A game can be listed more than once, when different releases start differently.
 | Game | Program | Model | Memory | Video | Sound and MIDI | Setup | Other |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1869 | `1869.EXE` |  |  |  |  |  |  |
+| 1942: The Pacific Air War | `1942.EXE` |  | EMS 1536 KB |  |  |  |  |
+| 1942: The Pacific Air War Gold | `1942.EXE` |  | EMS 1600 KB |  |  | `INSTALL.EXE` |  |
 | 2400 A.D. | `2400AD.EXE` | 386SX-20 |  | EGA |  |  | Turbo off |
 | 3 Point Basketball | `BBALL.EXE` |  |  |  |  |  |  |
 | 3 Skulls of the Toltecs | `PICTURE.EXE` |  |  |  |  |  |  |
-| 3D Lemmings Winterland | `L3D.EXE` |  | EMS 2800 KB, EMS |  |  |  |  |
+| 3D Lemmings Winterland | `LEMMI3D\L3D.EXE` |  | EMS 2800 KB, EMS |  |  |  |  |
 | 3D World Boxing | `BCVGA.EXE` |  |  |  |  |  |  |
 | 4x4 Team | `4X4TEAM.EXE` | 386SX-20 |  |  |  |  |  |
 | 688 Attack Sub | `688.BAT` |  |  |  |  |  |  |
@@ -89,6 +91,7 @@ A game can be listed more than once, when different releases start differently.
 | Abadia del Crimen, La | `ABADIA.EXE` |  |  |  |  |  |  |
 | Abuse | `ABUSE.EXE` |  |  |  | General MIDI | `SETUP.EXE` |  |
 | Aces of the Deep | `DYNAMIX\AODCD\AODCD.EXE` |  |  |  |  |  |  |
+| Aces of the Pacific | `GCD.COM` |  | EMS 1024 KB |  |  |  |  |
 | Advanced Civilization | `AC_MAIN.EXE` |  |  |  |  |  |  |
 | Advanced Tactical Air Command | `GAME.EXE` |  |  |  |  |  |  |
 | Adventure Fun-Pack | `ADV-MENU.COM` |  |  |  |  |  |  |
@@ -113,6 +116,7 @@ A game can be listed more than once, when different releases start differently.
 | Alone in the Dark 3 | `INDARK3\AITD3.EXE` | 486SX-33 | 32 MB, EMS 1024 KB |  |  | `INDARK3\INSTALL.EXE` |  |
 | Al-Qadim - the Genie's Curse | `GENIER.EXE` |  |  |  | MT-32 |  |  |
 | The Amazing Spider-Man | `SPIDEY.EXE` |  |  |  |  |  |  |
+| The Amazing Spider-Man and Captain America in Dr. Doom's Revenge! | `MARVEL.COM` |  |  | EGA |  |  |  |
 | The Amazon Trail | `AMAZON.EXE` |  |  |  |  |  |  |
 | Amberstar | `AMBERSTA.EXE` |  |  |  |  |  |  |
 | American Gladiators | `GLAD.EXE` |  |  |  |  |  |  |
@@ -214,6 +218,7 @@ A game can be listed more than once, when different releases start differently.
 | Cannon Fodder | `CF_ENG.EXE` | 386DX-33 |  |  | MT-32 |  |  |
 | Cannon Fodder 2 | `CANNON.EXE` |  |  |  |  | `INSTALL.EXE` |  |
 | Capitalism | `CAPMAIN.EXE` |  |  |  |  |  |  |
+| Capture the Flag (Shareware) | `CAPFLAG.EXE` |  |  |  |  |  |  |
 | Car & Driver | `C&D.EXE` |  |  |  |  |  |  |
 | Card Sharks | `CARDS.EXE` |  |  | CGA |  |  |  |
 | Carmageddon | `VOODO2C.EXE` | Pentium 133 | 64 MB | 3dfx program |  | `SNDSETUP.EXE` | Network card |
@@ -241,6 +246,7 @@ A game can be listed more than once, when different releases start differently.
 | Championship Manager 93-94 | `CMEXE.EXE` |  |  |  |  |  |  |
 | Championship Manager 96-97 | `_CM2.EXE` |  |  |  |  |  |  |
 | Championship Manager 97-98 | `LAUNCH.EXE` |  |  |  |  |  |  |
+| The Chaos Engine | `CHAOS.EXE` |  |  |  |  |  |  |
 | Charlie the Duck (Shareware) | `CHARLIE.EXE` |  |  |  |  |  |  |
 | Chasm - The Rift | `CHASM\CHASM.EXE` | Pentium 90 | 16 MB |  |  |  |  |
 | Chex Quest | `CHEX.EXE` |  |  |  | General MIDI | `SETUP.EXE` |  |
@@ -266,11 +272,15 @@ A game can be listed more than once, when different releases start differently.
 | Conan - The Cimmerian | `CONAN.EXE` |  |  |  |  |  |  |
 | Conflict | `CONFLICT.EXE` |  |  |  |  |  |  |
 | Conflict in Vietnam | `VIETNAM.COM` |  |  |  |  |  |  |
+| Conquest of the New World | `CNWMAIN.EXE` |  | 16 MB |  |  |  |  |
+| Conquest of the New World Deluxe Edition | `CNWMAIN.EXE` |  | 16 MB |  |  |  |  |
 | Conquests of the Longbow - The Legend of Robin Hood | `SCIDHUV.EXE` |  |  |  |  |  |  |
 | Constructor | `GAME.EXE` | Pentium 75 | 32 MB |  |  | `SETSOUND.BAT` |  |
 | Contra | `GRYZOR.EXE` | 386SX-20 |  | CGA |  |  | Turbo off |
 | Cool Spot | `SPOT.EXE` |  |  |  |  |  |  |
 | Cool World | `COOLWRLD.EXE` |  |  |  |  |  |  |
+| Corncob 3D Deluxe | `CORNCOB.BAT` |  |  |  |  |  |  |
+| Corncob 3-D: The Other Worlds Campaign | `CORNCOB.BAT` |  |  |  |  |  |  |
 | Corporation | `CORP.EXE` |  |  |  |  |  |  |
 | Cosmo's Cosmic Adventure 1 | `COSMO1.EXE` |  |  |  |  |  |  |
 | Cosmo's Cosmic Adventure 2 | `COSMO2.EXE` |  |  |  |  |  |  |
@@ -371,6 +381,7 @@ A game can be listed more than once, when different releases start differently.
 | Earthworm Jim | `EWJ1.EXE` |  |  |  |  |  |  |
 | ECHELON | `ECHELON.EXE` |  |  | EGA |  |  |  |
 | Ecstatica | `ECST8MEG.EXE` |  |  |  |  |  |  |
+| Eddy & Co | `EISMANN.EXE` |  |  |  |  |  |  |
 | EF2000 | `EF2000V2\EF2000.EXE` | Pentium 75 | 16 MB |  |  |  |  |
 | The Elder Scrolls Adventures: Redguard | `REDGUARD\RGFX.EXE` | Pentium 133 | 64 MB | 3dfx Voodoo |  | `REDGUARD\SOUND\SETSOUND.EXE` | No joystick |
 | The Elder Scrolls: Arena | `D:\ACD.EXE` | 486SX-33 | 32 MB, EMS 2048 KB |  | General MIDI |  |  |
@@ -383,6 +394,7 @@ A game can be listed more than once, when different releases start differently.
 | Entity | `ENTITE.EXE` |  |  |  |  |  |  |
 | Epic Pinball | `D:\PINBALL\PINBALL.EXE` |  |  |  |  |  |  |
 | Epic Pinball: The Complete Collection | `PINBALL.EXE` |  |  |  |  | `SETUP.EXE` |  |
+| Eric the Unready | `ERIC.EXE` |  |  |  |  |  |  |
 | European Championship 1992 | `FOOTBALL.EXE` |  |  |  |  |  |  |
 | Eye of the Beholder | `START.EXE` |  |  |  |  |  |  |
 | Eye of the Beholder II: The Legend of Darkmoon | `START.EXE` |  | EMS 1024 KB |  |  | `SETUP.EXE` |  |
@@ -432,6 +444,8 @@ A game can be listed more than once, when different releases start differently.
 | The Four Crystals of Trazere | `LBOOT.EXE` |  |  |  |  |  |  |
 | Fragile Allegiance | `FRAGILE.EXE` |  |  |  |  |  |  |
 | Freddy Pharkas, Frontier Pharmacist | `SIERRA.EXE` |  |  |  |  |  |  |
+| Frederik Pohl's Gateway | `GATE.EXE` |  |  |  |  |  |  |
+| Frontier: Elite II | `FRONTIER.EXE` |  | EMS 768 KB |  |  |  |  |
 | Full Throttle | `THROTTLE\THROTTLE.EXE` |  |  |  |  |  |  |
 | Fury of the Furries | `FURY.EXE` |  |  |  |  |  |  |
 
@@ -480,7 +494,7 @@ A game can be listed more than once, when different releases start differently.
 | Harpoon II - Admiral's Edition | `HARPOON2.EXE` |  |  |  |  |  |  |
 | Harrier Jump Jet | `HARR.COM` |  |  |  |  |  |  |
 | Heart of China | `HOC.EXE` |  |  |  |  |  |  |
-| Heimdall | `HEIMDALL.EXE` |  |  |  |  |  |  |
+| Heimdall | `HEIMDALL.EXE` |  |  |  | MT-32 |  |  |
 | Helious | `HELIUS.EXE` |  |  |  |  |  |  |
 | Helious 2 | `HELIUS2.EXE` |  |  |  |  |  |  |
 | Hell - A Cyberpunk Thriller | `HELL\HELL.COM` |  | EMS |  |  |  |  |
@@ -519,6 +533,7 @@ A game can be listed more than once, when different releases start differently.
 | Game | Program | Model | Memory | Video | Sound and MIDI | Setup | Other |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | I Have No Mouth, and I Must Scream | `S.EXE` |  |  |  | General MIDI | `DRIVERS\SETSOUND.EXE` |  |
+| Igor - Objective Uikokahonia | `IGOR.EXE` |  |  |  |  |  |  |
 | Ikari Warriors | `IKARI.COM` |  |  | EGA |  |  |  |
 | The Immortal | `IMMORTAL.COM` |  |  |  |  |  |  |
 | Imperium Galactica | `IMPERIUM.EXE` | Pentium 75 |  |  |  | `INSTALL.EXE` |  |
@@ -576,6 +591,7 @@ A game can be listed more than once, when different releases start differently.
 | Jumpman | `JUMPMAN.EXE` |  |  | CGA |  |  |  |
 | Jumpman Lives | `JL.EXE` |  |  |  |  |  |  |
 | Jumpman Lives | `JMAN2.EXE` | 386DX-33 |  |  |  |  |  |
+| Jungle Strike | `JUNGLE.EXE` |  | EMS |  |  |  |  |
 | Jurassic Park | `JP\JP.EXE` |  | EMS |  |  |  |  |
 
 ### K
@@ -712,6 +728,7 @@ A game can be listed more than once, when different releases start differently.
 | Moonmist | `MOONMIST.COM` |  |  |  |  | `SETUP.EXE` |  |
 | Moonstone: A Hard Days Knight | `MS.EXE` | 386DX-33 |  |  | MT-32 |  |  |
 | Mortal Kombat | `MK1\MK1.EXE` |  |  |  |  |  |  |
+| Mortal Kombat 3 | `MK3\MK3.EXE` |  |  |  |  |  |  |
 | Motocross | `MOTO.EXE` |  |  |  |  |  |  |
 | Mozaik | `MOZAIK.EXE` |  |  |  |  |  |  |
 | Ms. Pac-Man | `MSPACMAN.COM` |  |  |  |  |  |  |
@@ -851,6 +868,9 @@ A game can be listed more than once, when different releases start differently.
 | Red Storm Rising | `REDSTORM.COM` |  |  |  |  |  |  |
 | Redneck Rampage | `REDNECK\RR.EXE` |  | 16 MB |  |  |  |  |
 | Redneck Rampage Rides Again | `RIDES\RA.EXE` |  | 16 MB |  |  |  |  |
+| Renegade - Battle for Jacob's Star | `RENEGADE\R.EXE` |  |  |  |  |  |  |
+| Rescue Rover | `ROVER.EXE` |  |  | EGA |  |  |  |
+| Rescue Rover 2 | `ROVER2.EXE` |  |  | EGA |  |  |  |
 | Return of the Phantom | `OPERA.COM` |  | EMS |  |  |  |  |
 | Return To Kroz | `RETURN.EXE` |  |  |  |  |  |  |
 | Return to Zork | `MADECD.EXE` |  |  |  |  |  |  |
@@ -904,6 +924,7 @@ A game can be listed more than once, when different releases start differently.
 | Shinobi | `SH.EXE` |  |  |  |  |  |  |
 | Shufflepuck Cafe | `SHUFFLE.COM` |  |  | EGA |  |  |  |
 | Shuttle The Space Flight Simulator | `SHUTTLE.EXE` |  |  |  | MT-32 |  |  |
+| Sid & Al's Incredible Toons | `TOONS.EXE` |  | EMS 720 KB |  | MT-32 |  |  |
 | Sid Meier's Colonization | `COLONIZE\OPENING.EXE` | 386DX-33 | 32 MB, EMS 1024 KB |  |  |  |  |
 | Sid Meier's Covert Action | `COVERT.EXE` | 386DX-33 |  |  | MT-32 |  |  |
 | Sid Meier's Railroad Tycoon | `RAILS.BAT` |  |  | EGA | MT-32 | `INSTALL.EXE` |  |
@@ -966,6 +987,7 @@ A game can be listed more than once, when different releases start differently.
 | Star Control 2 Super-Melee | `MELEE.COM` | 386SX-20 |  |  | MT-32 | `KEYS.EXE` |  |
 | Star Control III | `SC3.EXE` | Pentium 75 | 32 MB |  | General MIDI | `SETSOUND.EXE` |  |
 | Star General | `SGDOS.EXE` |  | 16 MB |  |  | `SOUND.EXE` |  |
+| Star Trek: 25th Anniversary Enhanced CD-ROM | `STARTREK.EXE` |  | EMS 1024 KB |  |  | `SETUP.EXE` |  |
 | Star Trek The Next Generation - A Final Unity | `STTNG\STTNG.EXE` |  |  |  |  |  |  |
 | Star Trek TNG Trivia | `NGT1.EXE` |  |  |  |  |  |  |
 | Star Trek Trivia 1 | `Trek1.exe` |  |  |  |  |  |  |
@@ -1161,6 +1183,7 @@ A game can be listed more than once, when different releases start differently.
 | Wing Commander: The Secret Missions 2 - Crusade | `SM2.EXE` | 386SX-20 | EMS 1024 KB |  | MT-32 |  | Standard joystick |
 | Wings of Fury | `WOFE.EXE` |  |  |  |  |  |  |
 | Wings of Glory | `WINGS\WG.EXE` |  | EMS |  |  |  |  |
+| Wingstar | `WINGSTAR\WINGSTAR.EXE` |  |  |  |  | `WINGSTAR\SETUP.EXE` |  |
 | Winter Games | `WINTER.COM` |  |  |  |  |  |  |
 | Witchaven | `WH.EXE` |  |  |  | General MIDI | `SETUP.EXE` |  |
 | Witchaven (Enhanced) | `EGWH1.EXE` |  |  |  | General MIDI | `EGSETUP.EXE` |  |

@@ -87,7 +87,7 @@ See [Network Play](Network-Play).
 
 PCs of the time had a **Turbo** button, to slow the CPU down for older games. **Turbo** off runs the CPU at a third of its speed. Use it for games that run too fast.
 
-`Ctrl+Shift+T` turns it on and off, and it applies at once. While it is off, a **TURBO OFF** badge shows in the corner of the picture, when **Emulator → Notifications → Drive Activity** is on.
+`Ctrl+Shift+T` turns it on and off, and it applies at once. A notification tells you when it changes, and when the PC starts with **Turbo** off.
 
 ## BIOS Boot Menu
 

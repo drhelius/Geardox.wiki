@@ -1,5 +1,3 @@
-Welcome to the **Geardox** wiki.
-
 Geardox is a cross-platform emulator of the MS-DOS PCs of the 1990s, made for playing games. It emulates 386, 486 and Pentium PCs, with their sound cards, graphics cards, floppy drives, hard disks and CD-ROM drive. It runs on Windows, macOS, Linux and BSD, and as a [RetroArch core](Libretro-Core) on many more platforms.
 
 You don't need to find a BIOS or install DOS. Geardox comes with a BIOS and with FreeDOS built in, so you can open a game and play. If you own MS-DOS, you can import it once, and games will run on it by default. Geardox also runs Windows 3.1, Windows for Workgroups 3.11 and Windows 95.

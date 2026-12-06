@@ -523,7 +523,7 @@ A game can be listed more than once, when different releases start differently.
 | The Immortal | `IMMORTAL.COM` |  |  |  |  |  |  |
 | Imperium Galactica | `IMPERIUM.EXE` | Pentium 75 |  |  |  | `INSTALL.EXE` |  |
 | Impossible Mission II | `IM.COM` |  |  |  |  |  |  |
-| The Incredible Machine | `TIM.EXE` |  |  |  |  |  |  |
+| The Incredible Machine | `TIM.EXE` |  |  |  |  |  | Serial mouse |
 | The Incredible Machine 2 | `TIM2.EXE` |  | EMS 256 KB |  | MT-32 |  |  |
 | Indiana Jones and the Fate of Atlantis | `ATLANTIS.EXE` |  |  |  | MT-32 |  |  |
 | Indiana Jones and the Last Crusade | `INDY256.EXE` |  |  |  |  |  |  |

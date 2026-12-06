@@ -258,9 +258,9 @@ A game can be listed more than once, when different releases start differently.
 | Commander Keen 1: Marooned on Mars | `KEEN1.EXE` | 486SX-33 |  | EGA |  |  |  |
 | Commander Keen 2: The Earth Explodes | `KEEN2.EXE` | 486SX-33 |  | EGA |  |  |  |
 | Commander Keen 3: Keen Must Die! | `KEEN3.EXE` | 486SX-33 |  | EGA |  |  |  |
-| Commander Keen 4: Secret of the Oracle | `KEEN4E.EXE` | 486SX-33 |  | EGA |  |  |  |
-| Commander Keen 5: The Armageddon Machine | `KEEN5E.EXE` | 486SX-33 |  | EGA |  |  |  |
-| Commander Keen in Aliens Ate My Babysitter! | `KEEN6.EXE` | 486SX-33 |  | EGA |  |  |  |
+| Commander Keen 4: Secret of the Oracle | `KEEN4E.EXE` | 486SX-33 |  |  |  |  |  |
+| Commander Keen 5: The Armageddon Machine | `KEEN5E.EXE` | 486SX-33 |  |  |  |  |  |
+| Commander Keen in Aliens Ate My Babysitter! | `KEEN6.EXE` | 486SX-33 |  |  |  |  |  |
 | Commander Keen in Invasion of the Vorticons | `KEEN1.EXE` | 486SX-33 |  | EGA |  |  |  |
 | Commander Keen in Keen Dreams | `KDREAMS.EXE` | 486SX-33 |  | EGA |  |  |  |
 | Conan - The Cimmerian | `CONAN.EXE` |  |  |  |  |  |  |
@@ -624,7 +624,7 @@ A game can be listed more than once, when different releases start differently.
 | Leisure Suit Larry in the Land of the Lounge Lizards | `SIERRA.COM` | 386SX-20 |  | EGA |  |  |  |
 | Leisure Suit Larry's Casino | `SCIDHUV.EXE` | 486SX-33 |  |  |  |  |  |
 | Lemmings | `VGALEMMI.EXE` |  |  |  |  |  |  |
-| Lemmings 2 – The Tribes | `L2.EXE` |  |  |  |  |  |  |
+| Lemmings 2 – The Tribes | `L2.EXE` |  | EMS 1024 KB |  |  |  |  |
 | LHX Attack Chopper | `LHX.EXE` |  |  |  |  |  |  |
 | Liberty or Death | `KOEI.COM` |  |  |  |  |  |  |
 | Liero | `LIERO.EXE` |  |  |  |  |  |  |
@@ -700,9 +700,9 @@ A game can be listed more than once, when different releases start differently.
 | Mixed-Up Mother Goose | `SCIDHUV.EXE` |  |  |  |  |  |  |
 | Monkey Island 2: LeChuck Revenge | `MONKEY2.EXE` |  |  |  | MT-32 |  |  |
 | Monkey Island 2: LeChuck's Revenge | `MONKEY2.EXE` | 486SX-33 |  |  | MT-32 |  |  |
-| Monster Bash 1 | `BASH1.EXE` |  |  |  |  |  |  |
-| Monster Bash 2 | `BASH2.EXE` |  |  |  |  |  |  |
-| Monster Bash 3 | `BASH3.EXE` |  |  |  |  |  |  |
+| Monster Bash 1 | `BASH1.EXE` |  | EMS 128 KB |  |  |  |  |
+| Monster Bash 2 | `BASH2.EXE` |  | EMS 128 KB |  |  |  |  |
+| Monster Bash 3 | `BASH3.EXE` |  | EMS 128 KB |  |  |  |  |
 | Monty Python's Flying Circus | `PEGA.EXE` |  |  |  |  |  |  |
 | Monuments Of Mars 1 | `MARS1.EXE` |  |  |  |  |  | Turbo off |
 | Monuments Of Mars 2 | `MARS2.EXE` |  |  |  |  |  | Turbo off |
@@ -983,7 +983,7 @@ A game can be listed more than once, when different releases start differently.
 | Star Wars: TIE Fighter | `TIE.EXE` |  | EMS 2048 KB |  | General MIDI | `INSTALL.EXE` |  |
 | Star Wars: TIE Fighter Collector's CD | `TIE.EXE` |  |  |  | General MIDI | `INSTALL.EXE` | Standard joystick |
 | Star Wars: X-Wing | `BWING.EXE` |  | EMS 1024 KB |  |  | `INSTALL.EXE` |  |
-| Star Wars: X-Wing Collector's CD | `BWING.EXE` |  |  |  |  | `INSTALL.EXE` |  |
+| Star Wars: X-Wing Collector's CD | `BWING.EXE` |  | EMS 2500 KB |  |  | `INSTALL.EXE` |  |
 | Starflight | `PLAY\STARFLT.COM` | 386SX-20 |  | CGA, Composite |  |  |  |
 | Starflight | `PLAY\STARFLT.COM` | 386SX-20 |  | EGA |  |  | Turbo off |
 | Starflight 2 | `SF2.BAT` |  |  |  |  |  |  |
@@ -1171,7 +1171,7 @@ A game can be listed more than once, when different releases start differently.
 | Wizardry V - Heart of the Maelstrom | `WIZDOS.COM` |  |  | CGA |  |  |  |
 | Wizardry VII - Crusaders of the Dark Savant | `DS.EXE` |  |  |  |  |  |  |
 | Wizard's Crown | `WC.EXE` | 386SX-20 |  | EGA |  |  | Turbo off |
-| Wizball | `WIZBALL.EXE` |  |  | CGA |  |  |  |
+| Wizball | `WIZBALL.EXE` | 386SX-20 |  | CGA |  |  | Turbo off |
 | Wolfenstein 3D | `WOLF3D.EXE` | 486SX-33 |  |  |  |  |  |
 | WolfPack | `WOLFPACK.EXE` |  |  |  |  |  |  |
 | Wonderland | `GAME.EXE` |  |  |  | MT-32 |  |  |

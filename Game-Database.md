@@ -387,6 +387,7 @@ A game can be listed more than once, when different releases start differently.
 | Gettysburg | `GETBRG.EXE` |  |  |  |  |  |  |
 | Ghostbusters II | `GBII.COM` |  |  |  |  |  |  |
 | Ghosts 'N Goblins | `GHOST.EXE` |  |  | EGA |  |  |  |
+| Giana Sisters | `GIANA.EXE` |  |  |  |  |  |  |
 | God of Thunder | `GOT.EXE` |  |  |  |  |  |  |
 | Golden Axe | `GOLD.EXE` |  |  |  |  |  |  |
 | Gorillas | `QBASIC.EXE` |  |  |  |  |  |  |

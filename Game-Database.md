@@ -330,6 +330,7 @@ A game can be listed more than once, when different releases start differently.
 | Defender of the Crown | `DEFENDER.COM` |  |  | EGA |  |  |  |
 | Deja Vu: A Nightmare Comes True | `DEJAVU.EXE` |  |  | CGA |  |  |  |
 | Deja Vu II: Lost in Las Vegas | `DEJAVUII.EXE` | 386SX-20 |  |  |  |  |  |
+| Delta V | `D:\D.EXE` |  | EMS 2560 KB |  |  |  |  |
 | Demon's Winter | `DEMON.EXE` |  |  | EGA |  |  |  |
 | Descent | `DESCENT.BAT` |  |  |  | General MIDI | `SETUP.EXE` | Network card |
 | Descent | `DESCENTR.EXE` |  |  |  | General MIDI | `SETUP.EXE` | Network card |

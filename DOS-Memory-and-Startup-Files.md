@@ -32,8 +32,8 @@ These are examples of free conventional memory, with the mouse and CD-ROM driver
 | --- | --- | --- | --- |
 | `none` | 497 KB | 567 KB | 568 KB |
 | `xms` | 598 KB | 576 KB | 598 KB |
-| `umb` | 601 KB | 608 KB | 602 KB |
-| `ems` | 601 KB | 608 KB | 608 KB |
+| `umb` | 607 KB | 608 KB | 608 KB |
+| `ems` | 607 KB | 608 KB | 608 KB |
 
 When DOS loads high, GDXPAD, a small tool of Geardox, keeps the memory below 32 KB in use, so that DOS extenders load above that address.
 

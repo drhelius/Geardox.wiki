@@ -57,6 +57,7 @@
 
 - [Debugger](Debugger)
 - [MS-DOS Development](MS-DOS-Development)
+- [Debugging in VS Code](Debugging-in-VS-Code)
 - [MCP Server and Agent Skills](MCP-Server-and-Agent-Skills)
 - [Building From Source](https://github.com/drhelius/Geardox#build-instructions)
 

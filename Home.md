@@ -51,6 +51,7 @@ If you have never used DOS, [DOS Basics](DOS-Basics) explains the few commands y
 
 - [Debugger](Debugger): breakpoints, memory, tracing, profiling and hardware inspection.
 - [MS-DOS Development](MS-DOS-Development): build DOS programs on your computer, then run, test and debug them in Geardox.
+- [Debugging in VS Code](Debugging-in-VS-Code): a step-by-step tour of building, testing and debugging a DOS program in VS Code.
 - [MCP Server and Agent Skills](MCP-Server-and-Agent-Skills): let AI agents drive and debug Geardox.
 
 ## Help and Support

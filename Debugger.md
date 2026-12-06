@@ -271,7 +271,7 @@ Its **Settings** menu has two options for your own programs:
 
 Geardox can serve **gdb**, the GNU debugger, and editors that use it, such as VS Code. **Debug → GDB Server → Start Server** starts it on port 1234, or the one you set. It only listens on your own computer, at `127.0.0.1`. The menu bar shows when gdb is connected.
 
-From the command line, use `--gdb`, `--gdb-port` and `--gdb-wait`. See [MS-DOS Development](MS-DOS-Development#debugging).
+From the command line, use `--gdb`, `--gdb-port` and `--gdb-wait`. See [MS-DOS Development](MS-DOS-Development#7-gdb-in-a-terminal).
 
 ## MCP Server
 

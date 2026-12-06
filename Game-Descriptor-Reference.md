@@ -87,7 +87,7 @@ Program paths start from `folder`, unless they name another drive. For example, 
 | --- | --- | --- |
 | `exe` | A DOS program, such as `ORION.EXE`, starts the game. | The DOS prompt |
 | `args` | Command-line arguments for `exe`, such as `-nosound`. | No arguments |
-| `cwd` | A folder inside `folder`, such as `DATA`, where `exe` and `voodoo_exe` run. `setup_exe`, and programs on another drive, always run from their own folder. | The program's folder |
+| `cwd` | A folder inside `folder`, such as `DATA`, where `exe` and `voodoo_exe` run, even from another drive, such as `D:\GAME.EXE` run from `C:\GAME\DATA`. `setup_exe` always runs from its own folder. | The program's folder |
 | `voodoo_exe` | A DOS program, such as `GTAFX.EXE`, is the game's 3dfx version. | No 3dfx program |
 | `voodoo_args` | Command-line arguments for `voodoo_exe`. | No arguments |
 | `program` | `game` runs `exe`.<br>`voodoo` runs `voodoo_exe`, with the 3dfx Voodoo fitted. | `game` |

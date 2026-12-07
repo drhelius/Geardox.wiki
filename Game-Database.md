@@ -407,7 +407,7 @@ A game can be listed more than once, when different releases start differently.
 | F-117A Nighthawk Stealth Fighter 2.0 | `F117.COM` | 386DX-33 |  |  | MT-32 | `SETUP.EXE` |  |
 | F-14 Tomcat | `TC.EXE` |  |  |  |  |  |  |
 | F-15 Strike Eagle |  | 386SX-20 |  | EGA |  |  | Turbo off |
-| F-15 Strike Eagle III | `F15CD\F15.EXE` |  |  |  |  |  |  |
+| F-15 Strike Eagle III | `F15CD\F15.EXE` |  | EMS 768 KB |  |  |  |  |
 | F-19 Stealth Fighter | `F19.COM` |  |  |  |  |  |  |
 | F-22 Lightning II | `F22\F22.EXE` |  |  |  |  |  |  |
 | F40 Pursuit Simulator | `CC2EGA.EXE` |  |  | EGA |  |  |  |
@@ -614,7 +614,7 @@ A game can be listed more than once, when different releases start differently.
 | King's Quest V: Absence Makes the Heart Go Yonder | `SIERRA.EXE` |  | EMS 1024 KB |  | MT-32 |  |  |
 | King's Quest VI: Heir Today, Gone Tomorrow | `SIERRA.EXE` |  |  |  |  |  |  |
 | King's Quest VII - The Princeless Bride | `SIERRA.EXE` |  |  |  |  |  |  |
-| KKND - Krush, Kill 'N' Destroy | `KKND\KKND.EXE` |  |  |  |  |  |  |
+| KKND - Krush, Kill 'N' Destroy | `KKND\KKND.EXE` |  | 16 MB |  |  |  |  |
 | Klax | `KLAX.EXE` |  |  |  |  |  |  |
 | Knights of the Sky | `KNIGHTS.COM` |  |  |  |  |  |  |
 

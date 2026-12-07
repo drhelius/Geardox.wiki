@@ -90,7 +90,7 @@ Both DOS versions include these tools.
 
 For MS-DOS, **GDXIDLE** lets the emulated CPU idle while DOS waits for keyboard input, and **Enhanced DOSKEY** lets you recall and edit previous commands at the DOS prompt. FreeDOS handles both itself.
 
-On FreeDOS, **GDXTSR** helps older games that expect MS-DOS behavior. It lets programs packed with early versions of EXEPACK run when DOS loads them below 64 KB. It also adds a trailing period when reporting a CD volume label that is exactly eight characters long. Some games look for that period when checking for their CD. Programs started from the prompt also get the old CP/M field in their PSP filled in as MS-DOS does. Some games read it as the memory size and stop with a "not enough memory" message when they find the FreeDOS value.
+On FreeDOS, **GDXTSR** helps older games that expect MS-DOS behavior. It lets programs packed with early versions of EXEPACK run when DOS loads them below 64 KB. It also adds a trailing period when reporting a CD volume label that is exactly eight characters long. Some games look for that period when checking for their CD. Programs started from the prompt also get the old CP/M field in their PSP filled in as MS-DOS does. Some games read it as the memory size and stop with a "not enough memory" message when they find the FreeDOS value. Finally, it returns CD directory entries in the form MSCDEX gives them, which FreeDOS's CD extension lacks. F-15 Strike Eagle III needs that form to find its CD.
 
 ### Hiding the System Files
 

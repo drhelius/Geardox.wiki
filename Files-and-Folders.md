@@ -77,7 +77,7 @@ Hover over a choice to see the folder it uses.
 
 ## Single Instance
 
-With **Emulator → Single Instance** on, files you open while Geardox is running go to the running Geardox, instead of starting a second one. This applies after a restart.
+With **Emulator → Single Instance** on, files you open while Geardox is running go to the running Geardox, instead of starting a second one. This applies after a restart. A folder given to `--cd` can't go to the running Geardox, so Geardox prints an error and quits.
 
 ## The .gdox File Type
 

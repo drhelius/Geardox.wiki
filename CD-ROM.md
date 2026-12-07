@@ -10,7 +10,7 @@ On macOS, use `Cmd` instead of `Ctrl` in the shortcuts on this page.
 | `.iso` | A data disc. |
 | `.chd` | A compressed image of the whole disc. |
 | `.ins`, `.gog` | CUE sheets and disc images that some digital stores use, recognized by their contents. |
-| `.m3u` | A playlist, a text file with one disc per line, for games with several discs. |
+| `.m3u` | A playlist, a text file with one disc per line, for games with several discs. A line can name a folder, which is then a data CD. |
 | `.zip` | A ZIP that holds a CUE sheet and its tracks, when a game descriptor or an `.m3u` playlist names it as a CD. |
 
 A CUE sheet needs all the track files it lists, at the paths it names. Backslashes in those paths are fine. For a relative path, Geardox also finds a file whose name differs only in letter case. Audio tracks must be 44100 Hz and stereo, and WAV and FLAC tracks must also be 16-bit.
@@ -24,6 +24,7 @@ The **Drives → CD-ROM** menu has more:
 | Item | What it does |
 | --- | --- |
 | **Insert Image...** | Inserts a disc image. The hotkey is `Ctrl+Shift+O`. |
+| **Insert Folder...** | Inserts a folder of your computer as a data CD. See [A Folder as a CD](#a-folder-as-a-cd). |
 | **Insert Physical Disc...** | Uses a real CD in a drive of your computer. See [Real Discs](#real-discs). |
 | **Eject** | Takes the disc out. |
 | **Disc in Playlist** | Chooses the disc of a playlist. |
@@ -48,7 +49,11 @@ On Windows, macOS and Linux, **Insert Physical Disc...** uses a CD in a real dri
 
 ## A Folder as a CD
 
-A game's descriptor can use a folder as a data CD, with `cdrom = DATA/` under `[drives]`. If the game checks the volume label of its CD, set it with `cdrom_label`. See [Game Descriptor Reference](Game-Descriptor-Reference#drives).
+A folder of your computer can go in the drive as a data CD. Use **Drives → CD-ROM → Insert Folder...**, or give the folder to `--cd` on the [command line](Command-Line). The PC reads the files in the folder, and nothing is copied to your disk. The volume label of the CD comes from the folder's name, in capital letters.
+
+A game's descriptor can use a folder as a data CD too, with `cdrom = DATA/` under `[drives]`. If the game checks the volume label of its CD, set it with `cdrom_label`. See [Game Descriptor Reference](Game-Descriptor-Reference#drives).
+
+A folder dropped on the window, or opened with **Game → Open Game Folder...**, opens as a game, not as a CD. See [Playing Games](Playing-Games).
 
 ## Drive Settings
 

@@ -5,7 +5,7 @@ Geardox can be started from a terminal, with the files to open and options for t
 `geardox --help` prints this:
 
 ```
-geardox [options] [media_file] [symbol_file]
+Usage: geardox [options] [media_file] [symbol_file]
 
 Arguments:
   media_file                Game descriptor (.gdox, or a folder or ZIP with
@@ -16,7 +16,7 @@ Arguments:
   symbol_file               Symbol file for debugging
 
 Media:
-      --cd FILE             CD-ROM image or .m3u playlist
+      --cd FILE             CD-ROM image, .m3u playlist, or folder as a data CD
       --fd1 FILE            Floppy image in drive 1
       --fd2 FILE            Floppy image in drive 2
       --load-state SLOT     Load save state slot 1-5, or a state file, once the
@@ -60,7 +60,8 @@ Development (Debug turns on for this run only):
       --boot-speed SPEED    max runs unthrottled until the program starts,
                             normal (default) doesn't
       --speed SPEED         max runs unthrottled throughout, normal doesn't
-                            (default normal, max for headless runs)
+                            (default normal, max for headless --run and
+                            --target debug)
       --e9                  Port E9h prints the program's characters to the
                             program console
       --magic-break         XCHG BX,BX stops in the debugger
@@ -80,7 +81,8 @@ Options:
       --mcp-pretty          Indent MCP tool results as readable JSON
       --mcp-http-address A  HTTP bind address (default: 127.0.0.1)
       --mcp-http-port N     HTTP port for MCP server (default: 7777)
-      --headless            Run without GUI (requires MCP, --run or --gdb)
+      --headless            Run without GUI (requires MCP, --gdb, --run or
+                            --target debug)
       --portable            Store configuration and user data beside the
                             application
   -v, --version             Display version information
@@ -101,7 +103,7 @@ The second argument is an optional symbol file for the [debugger](Debugger#debug
 
 ## Media
 
-- `--cd`, `--fd1` and `--fd2` insert a CD image and floppy images, together with what you open.
+- `--cd`, `--fd1` and `--fd2` insert a CD image and floppy images, together with what you open. `--cd` also takes a folder, which goes in the drive as a data CD. See [CD-ROM](CD-ROM#a-folder-as-a-cd).
 - `--load-state` loads a save state slot, from 1 to 5, or a state file, once the media is loaded. See [Save States, Rewind and Run-Ahead](Save-States-Rewind-and-Run-Ahead).
 - `--target` chooses what a game descriptor runs: `game`, the default, `voodoo` for its 3dfx program, `setup`, `prompt` for the DOS prompt, or `debug`, which runs its program through GDXDBG, Geardox's DOS loader for debugging. See [Playing Games](Playing-Games#boot-to).
 
@@ -136,7 +138,7 @@ These options run a DOS program for development and testing. They turn the debug
 - `--stop-at-entry` stops in the debugger at the program's first instruction.
 - `--exit-on-exit` quits Geardox when the program exits, with its exit code. The program's console output goes to the terminal.
 - `--timeout` quits with exit code 124 when the program hasn't exited after a number of seconds.
-- `--boot-speed max` runs at full speed until the program starts. `--speed max` runs at full speed throughout. A development run without a window uses `--speed max` unless you say `--speed normal`.
+- `--boot-speed max` runs at full speed until the program starts. `--speed max` runs at full speed throughout. Without a window, `--run` and `--target debug` use `--speed max` unless you say `--speed normal`.
 - `--e9` prints the characters the program writes to port E9h.
 - `--magic-break` stops in the debugger at `XCHG BX,BX`.
 - `--no-write-back` keeps the changes to the game's own drive in the save folder, instead of the game's folder.

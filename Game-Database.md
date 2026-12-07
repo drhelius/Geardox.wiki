@@ -938,6 +938,7 @@ A game can be listed more than once, when different releases start differently.
 | SimCity | `SIMCITY.EXE` |  |  |  |  |  |  |
 | SimCity | `SIMCITY.EXE` |  |  |  |  | `SETTINGS.EXE` |  |
 | SimCity 2000 | `SC2K.EXE` |  |  |  |  | `INSTALL.EXE` |  |
+| SimCity 2000 CD-ROM Collection | `SC2000.EXE` |  |  |  |  | `INSTALL.EXE` |  |
 | SimCity 2000 Special Edition | `SC2K.EXE` | 486SX-33 |  |  |  | `INSTALL.EXE` |  |
 | SimCity 2000 Urban Renewal Kit | `SCURK.COM` | 486SX-33 |  |  |  | `INSTALL.EXE` |  |
 | SimCity Classic | `SIMCITY.EXE` |  |  |  |  | `SETTINGS.EXE` |  |

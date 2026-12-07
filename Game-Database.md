@@ -242,7 +242,7 @@ A game can be listed more than once, when different releases start differently.
 | Champions of Krynn | `START.EXE` |  |  | EGA | MT-32 |  |  |
 | Championship Baseball | `BASEBALL.BAT` |  |  | CGA |  |  |  |
 | Championship Manager | `EUROPE.EXE` |  |  |  |  |  |  |
-| Championship Manager 2 | `CM2.EXE` |  |  |  |  |  |  |
+| Championship Manager 2 | `CM2.EXE` |  |  |  |  | `SETSOUND.EXE` |  |
 | Championship Manager 93-94 | `CMEXE.EXE` |  |  |  |  |  |  |
 | Championship Manager 96-97 | `_CM2.EXE` |  |  |  |  |  |  |
 | Championship Manager 97-98 | `LAUNCH.EXE` |  |  |  |  |  |  |
@@ -254,7 +254,7 @@ A game can be listed more than once, when different releases start differently.
 | Chip 'n Dale Rescue Rangers: The Adventures in Nimnul's Castle | `RR.EXE` | 486SX-33 |  | EGA |  |  |  |
 | Chuck Yeager's Advanced Flight Trainer | `AFT.EXE` |  |  | CGA |  |  |  |
 | Civilization | `CIV.EXE` |  |  |  | MT-32 |  |  |
-| Clash of Steel - World War 2 - Europe 1939-45 | `COS2.EXE` |  | EMS |  |  |  |  |
+| Clash of Steel - World War 2 - Europe 1939-45 | `COS.BAT` |  | EMS |  |  |  |  |
 | Classic Concentration | `CLASSIC.EXE` |  |  | CGA |  |  |  |
 | Coaster | `COASTER.EXE` |  |  |  |  |  |  |
 | The Colonel's Bequest | `SCIV.EXE` | 386DX-33 |  | EGA | MT-32 | `INSTALL.EXE` |  |
@@ -278,7 +278,6 @@ A game can be listed more than once, when different releases start differently.
 | Constructor | `GAME.EXE` | Pentium 75 | 32 MB |  |  | `SETSOUND.BAT` |  |
 | Contra | `GRYZOR.EXE` | 386SX-20 |  | CGA |  |  | Turbo off |
 | Cool Spot | `SPOT.EXE` |  |  |  |  |  |  |
-| Cool World | `COOLWRLD.EXE` |  |  |  |  |  |  |
 | Corncob 3D Deluxe | `CORNCOB.BAT` |  |  |  |  |  |  |
 | Corncob 3-D: The Other Worlds Campaign | `CORNCOB.BAT` |  |  |  |  |  |  |
 | Corporation | `CORP.EXE` |  |  |  |  |  |  |
@@ -441,7 +440,7 @@ A game can be listed more than once, when different releases start differently.
 | The Fool's Errand (Finale) | `FINALE.EXE` | 386SX-20 |  |  |  | `INSTALL.EXE` | Turbo off |
 | The Fool's Errand (Prologue) | `PROLOGUE.EXE` | 386SX-20 |  |  |  | `INSTALL.EXE` | Turbo off |
 | Forgotten Realms: Unlimited Adventures | `CKIT.EXE` |  |  |  | MT-32 | `INSTALL.EXE` |  |
-| Formula One | `F1.EXE` |  |  |  |  |  |  |
+| Formula One | `F1.EXE` |  |  |  |  |  | No joystick |
 | The Four Crystals of Trazere | `LBOOT.EXE` |  |  |  |  |  |  |
 | Fragile Allegiance | `FRAGILE.EXE` |  |  |  |  |  |  |
 | Freddy Pharkas, Frontier Pharmacist | `SIERRA.EXE` |  |  |  |  |  |  |

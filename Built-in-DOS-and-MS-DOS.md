@@ -21,7 +21,7 @@ When DOS boots, it reads two **startup files**: `CONFIG.SYS`, which loads driver
 
 - The mouse driver and the CD-ROM driver load at every boot.
 - The `BLASTER` variable is set for the default Sound Blaster 16, as `A220 I5 D1 H5 P330`.
-- Extended memory and upper memory are on, and the drivers load high, so they take little of the memory that games need. About 601 KB of conventional memory is free on FreeDOS, 608 KB on MS-DOS 6.22 and 602 KB on MS-DOS 5.0. See [DOS Memory and Startup Files](DOS-Memory-and-Startup-Files).
+- Extended, expanded and upper memory are on, and the drivers load high, so they take little of the memory that games need. About 607 KB of conventional memory is free on FreeDOS and MS-DOS 5.0, and 608 KB on MS-DOS 6.22. See [DOS Memory and Startup Files](DOS-Memory-and-Startup-Files).
 - The keyboard driver loads your layout from **DOS → Keyboard Layout**, when it isn't United States. A disk takes the layout chosen when it is made.
 - The Up and Down keys bring back what you typed, and Tab completes file names. On MS-DOS, this is Enhanced DOSKEY, which also completes program names, lists your commands with F7 and keeps macros. To leave it out, remove its line from `AUTOEXEC.BAT`.
 - The PC rests while DOS waits for a key, so an idle prompt doesn't keep your computer busy.

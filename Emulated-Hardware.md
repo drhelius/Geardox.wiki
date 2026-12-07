@@ -2,17 +2,19 @@ This page describes the PC that Geardox emulates: the models, the cards, the dri
 
 ## The Models
 
-Geardox emulates ten PC models, from the late 1980s to 1996:
+Geardox emulates twelve PC models, from the late 1980s to 1996:
 
 | Model | CPU | Clock | Bus | RAM choices | FPU |
 | --- | --- | --- | --- | --- | --- |
 | 386SX-20 | 80386SX | 20 MHz | ISA | 1, 2, 4, 8, 16 MB | Optional 80387 |
 | 386DX-33 | 80386DX | 33 MHz | ISA | 1, 2, 4, 8, 16 MB | Optional 80387 |
+| 486DX-33 | 80486DX | 33 MHz | ISA and VL-Bus | 4, 8, 16, 32, 64 MB | Built in |
 | 486SX-33 | 80486SX | 33 MHz | ISA and VL-Bus | 4, 8, 16, 32, 64 MB | Optional 487SX |
 | **486DX2-66** | 80486DX2 | 66 MHz | ISA and VL-Bus | 4, 8, 16, 32, 64 MB | Built in |
 | 486DX4-100 | 80486DX4 | 100 MHz | ISA and VL-Bus | 4, 8, 16, 32, 64 MB | Built in |
 | Pentium 75 | Pentium | 75 MHz | ISA and PCI | 8, 16, 32, 64, 128 MB | Built in |
 | Pentium 90 | Pentium | 90 MHz | ISA and PCI | 8, 16, 32, 64, 128 MB | Built in |
+| Pentium 100 | Pentium | 100 MHz | ISA and PCI | 8, 16, 32, 64, 128 MB | Built in |
 | Pentium 133 | Pentium | 133 MHz | ISA and PCI | 8, 16, 32, 64, 128 MB | Built in |
 | Pentium 166 | Pentium | 166 MHz | ISA and PCI | 8, 16, 32, 64, 128 MB | Built in |
 | Pentium 200 | Pentium | 200 MHz | ISA and PCI | 8, 16, 32, 64, 128 MB | Built in |

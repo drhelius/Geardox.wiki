@@ -165,8 +165,8 @@ These options set up the PC, as **Emulator → Machine** does on the desktop app
 
 | Option | Choices | Default |
 | --- | --- | --- |
-| **Model (restart)** | 386SX-20, 386DX-33, 486SX-33, 486DX2-66, 486DX4-100, Pentium 75, 90, 133, 166 and 200 | 486DX2-66 |
-| **CPU Speed (restart)** | Model Default, or 16, 20, 25, 33, 40, 50, 66, 75, 90, 100, 133, 166 or 200 MHz | Model Default |
+| **Model (restart)** | 386SX-20, 386DX-33, 486DX-33, 486SX-33, 486DX2-66, 486DX4-100, Pentium 75, 90, 100, 133, 166 and 200 | 486DX2-66 |
+| **CPU Speed (restart)** | Model Default, or 16, 20, 25, 33, 40, 50, 60, 66, 75, 90, 100, 120, 133, 166 or 200 MHz | Model Default |
 | **Main RAM (restart)** | 1, 2, 4, 8, 16, 32, 64 or 128 MB. A size the model doesn't have uses the next one up, or its largest. | 8 MB |
 | **FPU (restart)** | 80387, None | 80387 |
 | **Floppy A Drive (restart)**, **Floppy B Drive (restart)** | Auto, 360 KB 5.25, 1.2 MB 5.25, 720 KB 3.5, 1.44 MB 3.5, 2.88 MB 3.5 | Auto |

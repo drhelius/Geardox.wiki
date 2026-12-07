@@ -26,11 +26,11 @@ Media:
                             through GDXDBG)
 
 Machine (for this run only, the saved settings stay):
-      --model MODEL         386sx_20, 386dx_33, 486sx_33, 486dx2_66,
-                            486dx4_100, pentium_75, pentium_90, pentium_133,
-                            pentium_166, pentium_200
-      --cpu-mhz MHZ         auto, 16, 20, 25, 33, 40, 50, 66, 75, 90, 100, 133,
-                            166, 200
+      --model MODEL         386sx_20, 386dx_33, 486dx_33, 486sx_33, 486dx2_66,
+                            486dx4_100, pentium_75, pentium_90, pentium_100,
+                            pentium_133, pentium_166, pentium_200
+      --cpu-mhz MHZ         auto, 16, 20, 25, 33, 40, 50, 60, 66, 75, 90, 100,
+                            120, 133, 166, 200
       --ram MB              1, 2, 4, 8, 16, 32, 64, 128
       --fpu FPU             none, 80387
       --sound CARD          none, adlib, sb15, sb20, sbpro, sbpro2, sb16
@@ -113,7 +113,7 @@ These options set up the PC for this run only. Your saved settings stay as they 
 
 | Option | Values |
 | --- | --- |
-| `--model` | `386sx_20`, `386dx_33`, `486sx_33`, `486dx2_66`, `486dx4_100`, `pentium_75`, `pentium_90`, `pentium_133`, `pentium_166`, `pentium_200` |
+| `--model` | `386sx_20`, `386dx_33`, `486dx_33`, `486sx_33`, `486dx2_66`, `486dx4_100`, `pentium_75`, `pentium_90`, `pentium_100`, `pentium_133`, `pentium_166`, `pentium_200` |
 | `--cpu-mhz` | `auto`, `16`, `20`, `25`, `33`, `40`, `50`, `66`, `75`, `90`, `100`, `133`, `166` or `200` |
 | `--ram` | `1`, `2`, `4`, `8`, `16`, `32`, `64` or `128`, in MB |
 | `--fpu` | `none`, `80387` |

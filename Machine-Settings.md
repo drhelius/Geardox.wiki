@@ -40,7 +40,7 @@ Each model has its own memory sizes. If you choose a size the model doesn't have
 
 ## FPU
 
-The math coprocessor. The 386 models can have an 80387 and the 486SX a 487SX, which are fitted by default. **None** leaves the socket empty. The 486DX2, the 486DX4 and the Pentiums have the FPU built in.
+The math coprocessor. The 386 models can have an 80387 and the 486SX a 487SX, which are fitted by default. **None** leaves the socket empty. The 486DX, the 486DX2, the 486DX4 and the Pentiums have the FPU built in.
 
 A few games need an FPU, and a few behave differently with one.
 

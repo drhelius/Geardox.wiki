@@ -128,8 +128,8 @@ On the desktop app, most of these settings are also in **Emulator → Machine**.
 
 | Key | Values and effects | Default |
 | --- | --- | --- |
-| `model` | The PC model and its usual CPU clock.<br>386: `386sx_20`, `386dx_33`.<br>486: `486sx_33`, `486dx2_66`, `486dx4_100`.<br>Pentium with PCI: `pentium_75`, `pentium_90`, `pentium_133`, `pentium_166`, `pentium_200`. | Your setting (`486dx2_66`) |
-| `cpu_mhz` | `16`, `20`, `25`, `33`, `40`, `50`, `66`, `75`, `90`, `100`, `133`, `166` or `200` sets the CPU clock in MHz, on any model. | Your setting (the model's usual clock) |
+| `model` | The PC model and its usual CPU clock.<br>386: `386sx_20`, `386dx_33`.<br>486: `486dx_33`, `486sx_33`, `486dx2_66`, `486dx4_100`.<br>Pentium with PCI: `pentium_75`, `pentium_90`, `pentium_100`, `pentium_133`, `pentium_166`, `pentium_200`. | Your setting (`486dx2_66`) |
+| `cpu_mhz` | `16`, `20`, `25`, `33`, `40`, `50`, `60`, `66`, `75`, `90`, `100`, `120`, `133`, `166` or `200` sets the CPU clock in MHz, on any model. | Your setting (the model's usual clock) |
 | `turbo` | `on` runs the CPU at its full clock.<br>`off` runs it at a third of that. | Your setting (`on`) |
 | `ram_mb` | The RAM in MB.<br>386: `1`, `2`, `4`, `8`, `16`.<br>486: `4`, `8`, `16`, `32`, `64`.<br>Pentium: `8`, `16`, `32`, `64`, `128`. | Your setting (8 MB), raised when needed for EMS |
 | `fpu` | `none` leaves the coprocessor socket empty.<br>`80387` adds a 387 to a 386, or a 487SX to a 486SX. | Your setting (`80387`) |

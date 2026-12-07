@@ -630,7 +630,7 @@ A game can be listed more than once, when different releases start differently.
 | Laura Bow 1 - The Colonel's Bequest | `SIERRA.COM` |  |  | EGA |  |  |  |
 | Laura Bow in The Dagger of Amon Ra | `SIERRA.EXE` | 486SX-33 |  |  |  | `INSTALL.EXE` |  |
 | Leather Goddesses of Phobos 2 | `MADE.EXE` |  |  |  |  |  |  |
-| Legacy - Realm of Terror | `LEGSHIP.EXE` |  | EMS 2048 KB, EMS |  |  |  |  |
+| Legacy - Realm of Terror | `LEGSHIP.EXE` |  | EMS 2048 KB, EMS |  | MT-32 |  |  |
 | Legacy of the Ancients | `MENU.EXE` |  |  |  |  |  |  |
 | Leisure Suit Larry 1: In the Land of the Lounge Lizards | `SCIDHUV.EXE` | 386DX-33 |  |  | General MIDI | `INSTALL.EXE` |  |
 | Leisure Suit Larry 3: Passionate Patti in Pursuit of the Pulsating Pectorals | `SCIV.EXE` | 386DX-33 |  | EGA | MT-32 | `INSTALL.EXE` |  |

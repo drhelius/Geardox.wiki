@@ -624,6 +624,7 @@ A game can be listed more than once, when different releases start differently.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Lakers versus Celtics and the NBA Playoffs | `BBALL.EXE` |  |  | EGA |  |  |  |
 | Lamborghini - American Challenge | `LAC.EXE` |  |  |  |  |  |  |
+| Lands of Lore: Guardians of Destiny | `LOLG.EXE` | Pentium 133 | 32 MB |  |  | `SETUP.EXE` |  |
 | Lands of Lore: The Throne of Chaos | `LOLCD.EXE` |  | EMS 1024 KB |  | MT-32 | `SETUP.EXE` |  |
 | Laser Squad | `LASER.EXE` |  |  |  | MT-32 |  |  |
 | Last Ninja 2 - Back with a Vengeance | `NINJA.COM` |  |  | EGA |  |  |  |

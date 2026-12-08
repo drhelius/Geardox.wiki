@@ -25,6 +25,7 @@ The game's own files, such as its saves, go to one of two places:
 | --- | --- |
 | Desktop app, a game in a folder you can write to | Back into that folder |
 | Desktop app, a game in a ZIP or a read-only folder | The `Saves` folder of the game, in Save Files |
+| Desktop app, a game whose descriptor keeps files off C: with `leave_out`, or plays its own folder as its CD | The `Saves` folder of the game, in Save Files |
 | RetroArch | The `Saves` folder of the game, in RetroArch's save directory, by default |
 
 On the desktop app, **Game → Save Games To → The Save Files Folder** keeps the changes in `Saves` also for folders you can write to. In RetroArch, the **Game Saves (restart)** core option chooses between **Save Directory**, the default, and **Game Folder**, which writes back into a game folder you can write to. These settings apply the next time you open a game.

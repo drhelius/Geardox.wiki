@@ -113,8 +113,9 @@ CD and floppy paths can also point to files inside the game's ZIP.
 | `floppy_a`, `floppy_b` | A floppy image, a list of images separated by commas, or an `.m3u` playlist, for A: or B:. Geardox inserts the first disk, and you can swap in the others. | Empty drive |
 | `hdd_primary_slave` | A folder, ZIP or hard disk image attached as an extra hard disk, D:. | No extra disk |
 | `hdd_secondary_slave` | A folder, ZIP or hard disk image attached as an extra hard disk, E:, or D: if it is the only extra disk. | No extra disk |
-| `cdrom` | A disc image, or a list of them separated by commas, for the CD-ROM drive. A folder becomes a data CD. In RetroArch, an `.m3u` playlist also works. | No disc |
+| `cdrom` | A disc image, or a list of them separated by commas, for the CD-ROM drive. A folder becomes a data CD, and `.` is the game's own folder. In RetroArch, an `.m3u` playlist also works. | No disc |
 | `cdrom_label` | The volume label of a folder used as the game's first CD, on the desktop app. | The folder's name |
+| `leave_out` | Folders or files in the game's folder, separated by commas, that stay off C:. For a game whose folder also holds its CD's data, with `cdrom = .`: the data stays on the CD. | Nothing left out |
 
 The floppy formats are `.img`, `.ima`, `.vfd`, `.flp`, `.dsk`, `.xdf`, `.mfm`, `.d77`, `.d88` and `.hdm`, a raw `.bin` of a floppy's size, and a ZIP of floppy images. For the CD formats, see [CD-ROM](CD-ROM#image-formats).
 

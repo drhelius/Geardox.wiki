@@ -134,7 +134,7 @@ Press `Ctrl+F11` to capture the mouse. It then moves freely, and stays in the wi
 
 ### The game doesn't see my joystick
 
-Set **Input → Host Gamepad 1 → Use As** to **Joystick**. Then choose the joystick in the game's setup. See [Gamepads, Joysticks and Mouse](Gamepads-Joysticks-and-Mouse#the-gamepad-as-a-joystick).
+The game port is empty by default. Choose a joystick in **Input → Emulated Joystick**, usually **Gravis GamePad**, and set **Input → Host Gamepad 1 → Use As** to **Joystick**. Then choose the joystick in the game's setup. See [Gamepads, Joysticks and Mouse](Gamepads-Joysticks-and-Mouse#the-gamepad-as-a-joystick).
 
 ## Network
 

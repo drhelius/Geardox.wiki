@@ -142,7 +142,7 @@ Options whose name ends with **(restart)** need the content to start again. Some
 
 | Option | Choices | Default |
 | --- | --- | --- |
-| **Joystick** | None, Joystick, Gravis GamePad, CH FlightStick Pro. See [Gamepads, Joysticks and Mouse](Gamepads-Joysticks-and-Mouse#the-gamepad-as-a-joystick). | Gravis GamePad |
+| **Joystick** | None, Joystick, Gravis GamePad, CH FlightStick Pro. See [Gamepads, Joysticks and Mouse](Gamepads-Joysticks-and-Mouse#the-gamepad-as-a-joystick). | None |
 | **Mouse Sensitivity** | 1 to 15 | 7 |
 | **Gamepad 1 Moves Mouse With** | Left Stick, Right Stick, D-Pad, Off | Left Stick |
 | **Gamepad 1 Mouse Buttons** | B and A, Y and X, L and R, L2 and R2, Off. The first button is the left click. | B and A |
@@ -220,7 +220,7 @@ The other buttons press no keys until you give them one. Assign keyboard keys to
 
 ### PC Joystick
 
-A gamepad on **PC Joystick** drives the PC's game port, as the joystick chosen with the **Joystick** option:
+A gamepad on **PC Joystick** drives the PC's game port, as the joystick chosen with the **Joystick** option. That option is **None** by default, so choose a joystick first:
 
 | Button | Joystick |
 | --- | --- |

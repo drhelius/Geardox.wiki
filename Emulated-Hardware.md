@@ -93,7 +93,7 @@ The CD-ROM drive takes one IDE position, so there is room for three hard disks n
 
 - **The keyboard**, a standard PC keyboard. See [Keyboard](Keyboard).
 - **The mouse**: a PS/2 mouse, the default, or a Microsoft serial mouse on COM1. Both have two buttons.
-- **The game port**, with one of three joysticks: a joystick with two buttons, a Gravis GamePad, or a CH FlightStick Pro. See [Gamepads, Joysticks and Mouse](Gamepads-Joysticks-and-Mouse).
+- **The game port**, empty by default, or with one of three joysticks: a joystick with two buttons, a Gravis GamePad, or a CH FlightStick Pro. See [Gamepads, Joysticks and Mouse](Gamepads-Joysticks-and-Mouse).
 
 ## Communication
 

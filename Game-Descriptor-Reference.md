@@ -222,7 +222,7 @@ Some choices clash with other devices:
 | Key | Values and effects | Default |
 | --- | --- | --- |
 | `mouse` | `none` leaves out the mouse, and its DOS driver.<br>`ps2` is a PS/2 mouse.<br>`serial` is a serial mouse on COM1. | Your setting (`ps2`) |
-| `joystick` | `none` leaves out the joystick.<br>`standard` is a joystick with two buttons.<br>`gamepad` is a Gravis GamePad.<br>`flightstick` is a CH FlightStick Pro. | Your setting (`gamepad`) |
+| `joystick` | `none` leaves out the joystick.<br>`standard` is a joystick with two buttons.<br>`gamepad` is a Gravis GamePad.<br>`flightstick` is a CH FlightStick Pro. | Your setting (`none`) |
 
 To drive the joystick with your first gamepad, set `use = joystick` under `[pad1]`. See [Gamepads, Joysticks and Mouse](Gamepads-Joysticks-and-Mouse).
 

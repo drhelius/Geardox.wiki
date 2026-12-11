@@ -74,16 +74,16 @@ Buttons you leave out keep your own settings. **Game → Game Files → Save Des
 
 ## The Gamepad as a Joystick
 
-For a joystick game, set **Input → Host Gamepad 1 → Use As** to **Joystick**. The first gamepad then drives the PC's game port.
+For a joystick game, set **Input → Host Gamepad 1 → Use As** to **Joystick**, and choose a joystick in **Input → Emulated Joystick**. The first gamepad then drives the PC's game port.
 
 **Input → Emulated Joystick** chooses what the game sees on the port:
 
 | Choice | What it is |
 | --- | --- |
 | **Joystick** | A joystick with an analog stick and two buttons. |
-| **Gravis GamePad** | A gamepad with an 8-way D-pad and four buttons. The D-pad or the left stick drives it. This is the default. |
+| **Gravis GamePad** | A gamepad with an 8-way D-pad and four buttons. The D-pad or the left stick drives it. |
 | **CH FlightStick Pro** | A flight stick with four buttons, a throttle and a hat. The right stick is the throttle, and the D-pad is the hat. |
-| **None** | Nothing on the game port. |
+| **None** | Nothing on the game port. This is the default, because some games switch to the joystick when they find one and then ignore the keyboard. |
 
 In the game's setup, choose the joystick and calibrate it if the game asks.
 

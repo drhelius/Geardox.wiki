@@ -756,6 +756,7 @@ A game can be listed more than once, when different releases start differently.
 | No Greater Glory - The American Civil War | `BCOF.EXE` |  | EGA |
 | Nobunaga's Ambition II | `MAIN.EXE` |  | EGA |
 | North & South | `NORTH.COM` |  | 386SX-20, EGA, Turbo off |
+| noVGA | `DA-NOVGA.EXE` |  | 386DX-33, EGA, No mouse |
 | Nuclear War | `NUKEWAR.EXE` |  |  |
 | Number Munchers | `NM.EXE` |  |  |
 

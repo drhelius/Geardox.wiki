@@ -98,7 +98,7 @@ When the game closes, Geardox writes back what DOS changed. The game's saves go 
 
 **Geardox → Power Off** only turns the PC off. The game stays open, and its changes wait until it closes. If Geardox stops without closing the game, it writes the changes back the next time you open that game.
 
-**Game → Last Save Report...** shows how many files were saved, deleted or not saved when the last game closed, with any notes.
+**Game → Last Save Report...** lists the files the game saved, deleted or couldn't write, with the reason. If a file can't be written, Geardox keeps the change and tries again the next time the game opens. See [Game Saves](Game-Saves#when-something-goes-wrong).
 
 ## Settings for One Game
 

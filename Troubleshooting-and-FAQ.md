@@ -86,6 +86,10 @@ Change the settings in the menus, or save a descriptor with **Save Descriptor...
 
 The saves of a game in a ZIP, a read-only folder, or with **Game → Save Games To → The Save Files Folder**, go to the game's folder in Save Files. **Game → Game Files → Show Saves Folder** opens it. **Game → Last Save Report...** shows what was saved when the game closed. See [Game Saves](Game-Saves).
 
+### A game won't open because its saves are waiting
+
+The last time the game closed, a file couldn't be written, and Geardox kept the change. It writes it back before the game opens, and the message names the file that is still in the way. Close the program that has that file open, such as an antivirus or a sync app, and open the game again. To give up those saves, use **Discard Waiting Saves** in **Game → Last Save Report...**. See [Game Saves](Game-Saves#when-something-goes-wrong).
+
 ### The games I installed are missing
 
 A game opened from a folder has its own C: drive, so the built-in disk isn't there. Close the game, and use **Geardox → Power On**. With no hard disk attached, the default disk comes back.

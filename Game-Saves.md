@@ -13,7 +13,7 @@ While the game runs, DOS writes to the C: drive that Geardox built for the game.
 
 If Geardox stops without closing the game, for example after a crash, it keeps the writes that DOS made so far. The next time you open that game, Geardox tries to write them back. The very last writes before a crash may be lost.
 
-**Game → Last Save Report...** shows how many files were saved, deleted or not saved when the last game closed, with any notes.
+**Game → Last Save Report...** lists the files the game saved or deleted the last time it closed or opened, and the ones that couldn't be written, with the reason. With a game open, it shows that game's report. With none open, the last game's. **Show Folder** opens the place where the game's saves go.
 
 A game that boots its own [hard disk image](Game-Descriptors#a-hard-disk-image-as-c) works differently. Its writes go into the image, or its working copy, as the game runs.
 
@@ -71,7 +71,11 @@ Geardox reads the game's files from your folder while the game runs. Edit that f
 
 ## When Something Goes Wrong
 
-The `Disk` folder holds the writes that are waiting to go back. If Geardox stops unexpectedly, or a file can't be read or written when the game closes, Geardox keeps them. It tries again the next time you open the game.
+The `Disk` folder holds the writes that are waiting to go back. If Geardox stops unexpectedly, or a file can't be written or deleted when the game closes, Geardox keeps them, and names the file and the reason, such as "in use by another program" or "the disk is full". It tries again the next time you open the game.
+
+Until the waiting writes go back, the game doesn't open, and Geardox says which file is in the way. Close the program that has it open, such as an antivirus or a sync app, and open the game again. To give up those saves instead, use **Discard Waiting Saves** in **Game → Last Save Report...**. In RetroArch, delete the `Changes` file in the game's `Disk` folder.
+
+If some of the files were written and others weren't, Geardox can't keep the rest for the next time. It tells you which files weren't saved.
 
 If DOS left its file system in an unfinished state, for example because you closed the game while it was saving, Geardox keeps the whole drive, with its waiting writes, and tells you. The next time, the game goes on from that drive as it was left, when Geardox can rebuild it.
 

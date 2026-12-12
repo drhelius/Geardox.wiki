@@ -41,4 +41,4 @@ When the card is on, the built-in disks set it up at IRQ 7 and DMA 3, which suit
 
 ## RetroArch
 
-In RetroArch, turn the card on with the **Gravis UltraSound (restart)** core option. Put the install disks, a ZIP of them, or an installed UltraSound folder, in `geardox/ultrasnd` inside RetroArch's system directory. Geardox imports the software the next time content loads. See [Libretro Core](Libretro-Core).
+In RetroArch, turn the card on with the **Gravis UltraSound (restart)** core option. Put the install disks, a ZIP of them, or an installed UltraSound folder, in `geardox/ultrasnd` inside RetroArch's system directory. Geardox imports the software the next time content loads. The **GUS Volume** core option sets its volume. See [Libretro Core](Libretro-Core).

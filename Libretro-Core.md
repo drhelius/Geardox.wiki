@@ -136,7 +136,7 @@ Options whose name ends with **(restart)** need the content to start again. Some
 
 ### Audio
 
-**FM Volume**, **PCM Volume**, **CD-DA Volume**, **Buzzer Volume**, **Built-in MT-32 Volume** and **Built-in General MIDI Volume** each go from 0 to 200, in percent, with 100 as the default. PCM is the digital sound of the Sound Blaster, and Buzzer is the PC speaker.
+**FM Volume**, **PCM Volume**, **CD-DA Volume**, **Buzzer Volume**, **GUS Volume**, **Built-in MT-32 Volume** and **Built-in General MIDI Volume** each go from 0 to 200, in percent, with 100 as the default. PCM is the digital sound of the Sound Blaster, Buzzer is the PC speaker, and GUS is the Gravis UltraSound.
 
 ### Input
 
@@ -273,6 +273,6 @@ These features are only in the desktop app:
 - Changing hard disks while the content runs.
 - The network sessions of the desktop app. Use RetroArch's netplay instead.
 - The VGM recorder.
-- The master and UltraSound volumes, and the mutes.
+- The master volume and the mutes.
 
 RetroArch provides its own screenshots, recording, save states, rewind, shaders and scaling.

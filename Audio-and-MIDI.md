@@ -111,4 +111,4 @@ Geardox can record videos with their sound, and the FM music as VGM files. See [
 
 ## RetroArch
 
-In RetroArch, the core options set the volumes, except the master and UltraSound volumes. **MIDI Out** chooses the built-in synths or RetroArch's MIDI output. The built-in synths look for their files in the system directory. See [Libretro Core](Libretro-Core#midi).
+In RetroArch, the core options set the volumes, except the master volume. **MIDI Out** chooses the built-in synths or RetroArch's MIDI output. The built-in synths look for their files in the system directory. See [Libretro Core](Libretro-Core#midi).

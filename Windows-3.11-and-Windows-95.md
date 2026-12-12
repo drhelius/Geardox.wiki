@@ -19,7 +19,7 @@ Set the PC up in **Emulator → Machine** before you start. See [Machine Setting
 | Windows | Model | Main RAM | Video Card |
 | --- | --- | --- | --- |
 | Windows for Workgroups 3.11 | 486DX2-66 | 16 MB | Model Default, the GD5428 VL-Bus |
-| Windows 95 | A Pentium, such as the Pentium 133 | 32 MB | VGA during Setup, then Model Default, the GD5446 PCI |
+| Windows 95 | A Pentium, such as the Pentium 133 | 64 MB | VGA during Setup, then Model Default, the GD5446 PCI |
 
 Keep the default sound card, the Sound Blaster 16, and the default PS/2 mouse.
 
@@ -89,7 +89,7 @@ Windows 95 brings its own DOS, so you don't install MS-DOS first. You need a Win
 
 ### Step 1: Create the Hard Disk
 
-1. Set up the machine as in [Machine Settings](#machine-settings): a Pentium with 32 MB. Set **Video Card** to **VGA** for now, so that Setup installs the standard VGA driver.
+1. Choose a Pentium and set **Main RAM** to **64 MB** in [Machine Settings](#machine-settings). Set **Video Card** to **VGA** for now, so that Setup installs the standard VGA driver.
 2. Open **Drives → Hard Disks → Primary Master → New Blank Disk...**.
 3. Choose **2000 MB**, turn **Formatted** off, click **Create...**, and choose where to save the image.
 

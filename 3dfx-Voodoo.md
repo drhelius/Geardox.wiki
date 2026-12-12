@@ -46,6 +46,8 @@ When a game's normal program needs Glide, Geardox tells you about the missing dr
 
 The Voodoo also works in Windows 95, with 3dfx's own driver for Windows. See [Windows 3.11 and Windows 95](Windows-3.11-and-Windows-95#3dfx-voodoo).
 
+For Windows 95, we recommend **64 MB** under **Emulator → Machine → Main RAM**. With less RAM, games such as GLQuake can pause briefly while Windows reads textures back from the swap file.
+
 ## RetroArch
 
 In RetroArch:

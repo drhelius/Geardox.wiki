@@ -164,7 +164,9 @@ Raise **Audio → Buffer Size**. See [Audio and MIDI](Audio-and-MIDI#buffer-size
 
 ### Rewind does nothing
 
-Rewind is off by default. Turn it on in **Geardox → Rewind → Enabled**, then hold `Ctrl+Shift+B`.
+In the desktop app, rewind is off by default. Turn it on in **Geardox → Rewind → Enabled**, then hold `Ctrl+Shift+B`.
+
+In RetroArch, turn on **Rewind Support** in **Quick Menu → Rewind**. If it's already on, try a [larger rewind buffer](Libretro-Core#rewind).
 
 ## RetroArch
 

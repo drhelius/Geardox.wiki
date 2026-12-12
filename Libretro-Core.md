@@ -116,6 +116,15 @@ Save states in the core hold the PC, but not the contents of its disks. Unlike t
 - A state must come from the same PC: the same model, memory, cards and drives. Only the CPU speed may differ, and the state brings back its Turbo setting.
 - States of the desktop app don't load in the core, and states of the core don't load in the desktop app.
 
+### Rewind
+
+RetroArch needs enough room in its rewind buffer for a whole save state, even though it stores only the differences between states. The more RAM you give the PC, the larger its states get. With 32 MB of RAM and 3dfx Voodoo enabled, a state takes about 39 MB. RetroArch's default 20 MB buffer is too small to record any rewind history for that PC.
+
+1. With a game running, open **Quick Menu → Rewind** and turn on **Rewind Support**.
+2. Set **Rewind Buffer Size (MB)** to **250** to start with. Increase it if you want to go back further.
+3. Turn **Rewind Support** off and back on to apply the new size.
+4. To keep these settings for Geardox, choose **Quick Menu → Overrides → Save Core Overrides**.
+
 ### Run-Ahead
 
 Use RetroArch's single instance mode, or its preemptive frames. Second instance mode isn't supported. Both instances would use the same disks, and the game's files could be damaged.

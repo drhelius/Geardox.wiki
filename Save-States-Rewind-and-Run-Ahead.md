@@ -87,7 +87,7 @@ Geardox also pauses when you switch to another window. **Emulator → Pause When
 
 ## RetroArch
 
-In RetroArch, use its own save states, rewind and run-ahead.
+RetroArch has its own save states, rewind and run-ahead. If rewind is on but you can't go back, the default 20 MB buffer may be too small for the PC you're emulating. See [how to increase the rewind buffer](Libretro-Core#rewind).
 
 For run-ahead, use RetroArch's single instance mode or its preemptive frames. Second instance mode isn't supported. Both instances would use the same disks, and the game's files could be damaged.
 

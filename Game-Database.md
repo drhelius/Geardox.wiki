@@ -34,7 +34,7 @@ For each game, the database holds a descriptor of its own. It names the game's f
 
 For some releases, the database also adapts the PC to the game:
 
-- Some releases expect a particular sound card, or come with their sound setup already done, as many store releases do. For those, the database sets the sound card or its IRQ to match, so you don't have to run the setup program. For some of them, it first checks the setup files of your copy. The notification then says so.
+- Some releases come with the sound already set up. Geardox uses the Sound Blaster IRQ for that release, even if you have changed the game's setup files. Other settings, such as the card type or MIDI synth, can depend on which setup files you have.
 - Some store releases include their CD as an image file inside the game's folder. The database puts that image in the CD-ROM drive.
 - When a release includes a 3dfx version of the game, **Game → Boot To → 3dfx Voodoo** starts it, on a Pentium model. See [3dfx Voodoo](3dfx-Voodoo).
 
@@ -58,7 +58,8 @@ The tables list every game the database knows.
 
 - **Program** is what starts the game.
 - **Setup** is the program that **Game → Boot To → Setup** runs. An empty cell means the entry names no setup program.
-- **Settings** lists what the entry sets for the game: the PC model, the memory, the video, the sound and MIDI, and the rest. Anything it doesn't list is left to your own settings, which start at the defaults: a 486DX2-66 with 8 MB of RAM, Cirrus Logic SVGA graphics and a Sound Blaster 16, with MIDI music detected by itself.
+- **Settings** lists the main settings the database chooses for the game. For other settings, Geardox uses your preferences. The defaults include a 486DX2-66 with 8 MB of RAM, Cirrus Logic SVGA graphics and a Sound Blaster 16 with automatic MIDI detection.
+- **IRQ 7 (some releases)** means other releases keep your own IRQ setting. **IRQ 5 or 7** means Geardox selects one of the two for your release. With the game open, check **Emulator → Machine → Sound Card → IRQ** for the current value.
 - **3dfx program** means the game has a 3dfx version. See [3dfx Voodoo](3dfx-Voodoo).
 - **MS-DOS** means the game needs your imported MS-DOS. See [Built-in DOS and MS-DOS](Built-in-DOS-and-MS-DOS#importing-ms-dos).
 
@@ -91,31 +92,31 @@ A game can be listed more than once, when different releases start differently.
 | A320 Airbus | `A320.COM` |  |  |
 | Abadia del Crimen, La | `ABADIA.EXE` |  |  |
 | Abuse | `ABUSE.EXE` | `SETUP.EXE` | General MIDI |
-| Aces of the Deep | `DYNAMIX\AODCD\AODCD.EXE` |  |  |
+| Aces of the Deep | `DYNAMIX\AODCD\AODCD.EXE` |  | IRQ 7 |
 | Aces of the Pacific | `GCD.COM` |  | EMS 1024 KB |
 | Advanced Civilization | `AC_MAIN.EXE` |  |  |
 | Advanced Tactical Air Command | `GAME.EXE` |  |  |
 | Adventure Fun-Pack | `ADV-MENU.COM` |  |  |
 | The Adventure of Tipi: The Legend of Meda | `TIPI.EXE` |  |  |
 | The Adventures of Maddog Williams | `MDWVGA.EXE` |  |  |
-| Afterlife | `AFTERDOS.BAT` | `SETUPDOS.EXE` | Pentium 75, 16 MB, General MIDI |
+| Afterlife | `AFTERDOS.BAT` | `SETUPDOS.EXE` | Pentium 75, 16 MB, IRQ 7, General MIDI |
 | Air Duel 80 Years of Dogfighting | `DOG.EXE` |  |  |
 | Airborne Ranger | `AR.EXE` |  |  |
 | A.J.'s World of Discovery | `GO.EXE` |  |  |
 | Albion | `ALBION.EXE` | `SETUP.EXE` | General MIDI |
-| Alien Breed | `ALIEN.EXE` | `CONFIG.EXE` | 386SX-20, MT-32 |
+| Alien Breed | `ALIEN.EXE` | `CONFIG.EXE` | 386SX-20, IRQ 7, MT-32 |
 | Alien Breed 2 | `TA.EXE` | `INSTALL.EXE` |  |
 | Alien Breed: Tower Assault | `TA.EXE` | `INSTALL.EXE` |  |
 | Alien Breed: Tower Assault | `TA.EXE` | `SETSOUND.EXE` | 386SX-20, 16 MB |
-| Alien Cabal | `ACABAL.EXE` |  | Pentium 90, 16 MB |
+| Alien Cabal | `ACABAL.EXE` |  | Pentium 90, 16 MB, IRQ 7 |
 | Alien Rampage (Shareware) | `RAMPAGE.EXE` |  |  |
 | Alien Syndrome | `ALIEN.EXE` |  |  |
 | Alien Trilogy | `ACCLAIM\TRILOGY\TRILOGY.EXE` |  | Pentium 75, 16 MB |
 | Alley Cat | `CAT.EXE` |  |  |
 | Alone in the Dark | `INDARK\INDARK.EXE` | `INDARK\INSTALL.EXE` | 386DX-33 |
-| Alone in the Dark 2 | `INDARK2\AITD2.EXE` | `INDARK2\INSTALL.EXE` | 486SX-33, 32 MB, EMS 1024 KB |
-| Alone in the Dark 3 | `INDARK3\AITD3.EXE` | `INDARK3\INSTALL.EXE` | 486SX-33, 32 MB, EMS 1024 KB |
-| Al-Qadim - the Genie's Curse | `GENIER.EXE` |  | MT-32 |
+| Alone in the Dark 2 | `INDARK2\AITD2.EXE` | `INDARK2\INSTALL.EXE` | 486SX-33, 32 MB, EMS 1024 KB, IRQ 7 |
+| Alone in the Dark 3 | `INDARK3\AITD3.EXE` | `INDARK3\INSTALL.EXE` | 486SX-33, 32 MB, EMS 1024 KB, IRQ 7 |
+| Al-Qadim - the Genie's Curse | `GENIER.EXE` |  | IRQ 7, MT-32 |
 | The Amazing Spider-Man | `SPIDEY.EXE` |  |  |
 | The Amazing Spider-Man and Captain America in Dr. Doom's Revenge! | `MARVEL.COM` |  | EGA |
 | The Amazon Trail | `AMAZON.EXE` |  |  |
@@ -125,7 +126,7 @@ A game can be listed more than once, when different releases start differently.
 | Ancient Art of War | `WARET.EXE` |  |  |
 | Ancient Art of War in the Skies | `SKIES.EXE` |  |  |
 | Antarctic Adventure | `ANTADV.EXE` |  |  |
-| Anvil of Dawn | `ANVIL.EXE` | `SETUP.EXE` | General MIDI |
+| Anvil of Dawn | `ANVIL.EXE` | `SETUP.EXE` | IRQ 7, General MIDI |
 | Apache Longbow | `APACHE.EXE` |  | Pentium 133, 32 MB |
 | Apache Strike | `APACHE.EXE` |  |  |
 | Archer Maclean's Pool | `POOL256.EXE` |  | EMS |
@@ -157,13 +158,13 @@ A game can be listed more than once, when different releases start differently.
 | The Bard's Tale - Tales of the Unknown | `BARD.EXE` |  | EGA |
 | The Bard's Tale 2 - The Destiny Knight | `DK.EXE` |  |  |
 | The Bard's Tale III - Thief of Fate | `THIEF.EXE` |  | EGA |
-| Baryon | `GO.COM` |  |  |
+| Baryon | `GO.COM` |  | IRQ 7 |
 | Batman - The Movie | `BATMAN.EXE` |  |  |
 | Batman Returns | `BATMAN.EXE` |  |  |
-| Battle Arena Toshinden | `TSD\TSD.EXE` |  |  |
-| Battle Chess Enhanced | `CDCHESS.EXE` |  | EMS |
+| Battle Arena Toshinden | `TSD\TSD.EXE` |  | IRQ 7 |
+| Battle Chess Enhanced | `CDCHESS.EXE` |  | EMS, IRQ 7 |
 | Battle Isle | `BI.EXE` |  |  |
-| Battle Isle 2 | `BATTLE2.EXE` |  | EMS |
+| Battle Isle 2 | `BATTLE2.EXE` |  | EMS, IRQ 7 |
 | Battlehawks 1942 | `BH.EXE` |  |  |
 | BattleTech - The Crescent Hawk's Inception | `INCEPTIO\BTECH.EXE` |  |  |
 | BattleTech - The Crescent Hawk's Revenge | `REVENGE\REVENGE.EXE` |  |  |
@@ -179,13 +180,13 @@ A game can be listed more than once, when different releases start differently.
 | Bio Menace 1 - Dr. Mangle's Lab | `BMENACE1.EXE` |  |  |
 | Bio Menace 2 - The Hidden Lab | `BMENACE2.EXE` |  |  |
 | Bio Menace 3 - Master Cain | `BMENACE3.EXE` |  |  |
-| BioForge | `BIOFORGE.EXE` | `INSTALL.EXE` |  |
+| BioForge | `BIOFORGE.EXE` | `INSTALL.EXE` | IRQ 7 |
 | The Black Cauldron | `SIERRA.EXE` |  | 386SX-20, EGA |
-| Blackthorne | `BTHORNE.EXE` | `SETUP.EXE` | EMS 2048 KB, General MIDI |
+| Blackthorne | `BTHORNE.EXE` | `SETUP.EXE` | EMS 2048 KB, IRQ 7, General MIDI |
 | Blake Stone: Aliens of Gold | `BS_AOG.EXE` |  |  |
 | Blake Stone: Planet Strike | `BS_FIRE.EXE` | `SETBLAST.EXE` |  |
 | Blockout | `BL.EXE` |  | EGA |
-| Blood | `BLOOD.EXE` | `SETUP.EXE` | Pentium 133, 64 MB, 3dfx program, General MIDI, Network card |
+| Blood | `BLOOD.EXE` | `SETUP.EXE` | Pentium 133, 64 MB, 3dfx program, IRQ 7, General MIDI, Network card |
 | Blood: Cryptic Passage | `PLAY.BAT` | `SETUP.EXE` | Pentium 133, 16 MB, General MIDI, Network card |
 | Bloodnet | `BLOODNET.COM` |  | EMS |
 | Blue Max - Aces of the Great War | `BLUEMAX.EXE` |  |  |
@@ -198,7 +199,7 @@ A game can be listed more than once, when different releases start differently.
 | Boulder Dash II | `BD2PC.COM` |  | 386SX-20, CGA, Turbo off |
 | Brokeout | `BROKEOUT.COM` |  |  |
 | Bruce Lee | `BRUCELEE.EXE` |  | 386SX-20, CGA, Composite, Turbo off |
-| Brutal - Paws of Fury | `BRUTAL.EXE` |  |  |
+| Brutal - Paws of Fury | `BRUTAL.EXE` |  | IRQ 7 |
 | Bubble Bobble | `BUBBLE.EXE` |  | 386DX-33 |
 | Bubble Jeopardy | `BUBBA.EXE` |  |  |
 | Buck Rogers: Countdown to Doomsday | `START.EXE` |  | 386SX-20 |
@@ -274,11 +275,11 @@ A game can be listed more than once, when different releases start differently.
 | Conflict | `CONFLICT.EXE` |  |  |
 | Conflict in Vietnam | `VIETNAM.COM` |  |  |
 | Conquest of the New World | `CNWMAIN.EXE` |  | 16 MB |
-| Conquest of the New World Deluxe Edition | `CNWMAIN.EXE` |  | 16 MB |
+| Conquest of the New World Deluxe Edition | `CNWMAIN.EXE` |  | 32 MB |
 | Conquests of the Longbow - The Legend of Robin Hood | `SCIDHUV.EXE` |  |  |
 | Constructor | `GAME.EXE` | `SETSOUND.BAT` | Pentium 75, 32 MB |
 | Contra | `GRYZOR.EXE` |  | 386SX-20, CGA, Turbo off |
-| Cool Spot | `SPOT.EXE` |  |  |
+| Cool Spot | `SPOT.EXE` |  | IRQ 7 |
 | Corncob 3D Deluxe | `CORNCOB.BAT` |  |  |
 | Corncob 3-D: The Other Worlds Campaign | `CORNCOB.BAT` |  |  |
 | Corporation | `CORP.EXE` |  |  |
@@ -314,8 +315,8 @@ A game can be listed more than once, when different releases start differently.
 | Dark Ages 2 | `DA2.EXE` |  | 386DX-33 |
 | Dark Ages 3 | `DA3.EXE` |  | 386DX-33 |
 | Dark Castle | `DC.EXE` |  | EGA |
-| The Dark Queen of Krynn | `DQK.EXE` | `INSTALL.EXE` | MT-32 |
-| Dark Sun: Shattered Lands | `DSUN.EXE` | `SOUND_DS.EXE` | 386DX-33, EMS 1024 KB, MT-32 |
+| The Dark Queen of Krynn | `DQK.EXE` | `INSTALL.EXE` | IRQ 7, MT-32 |
+| Dark Sun: Shattered Lands | `DSUN.EXE` | `SOUND_DS.EXE` | 386DX-33, EMS 1024 KB, IRQ 5 or 7, MT-32 |
 | Dark Sun: Wake of the Ravager | `DSUN.EXE` | `SOUND.BAT` | 486SX-33, EMS 1024 KB, General MIDI |
 | Darklands | `DARKLAND.EXE` | `INSTALL.EXE` | 386DX-33, EMS 176 KB, MT-32 |
 | Das Boot German U-Boat Simulation | `DASBOOT.EXE` |  |  |
@@ -330,44 +331,44 @@ A game can be listed more than once, when different releases start differently.
 | Defender of the Crown | `DEFENDER.COM` |  | EGA |
 | Deja Vu: A Nightmare Comes True | `DEJAVU.EXE` |  | CGA |
 | Deja Vu II: Lost in Las Vegas | `DEJAVUII.EXE` |  | 386SX-20 |
-| Delta V | `D:\D.EXE` |  | EMS 2560 KB |
+| Delta V | `D:\D.EXE` |  | EMS 2560 KB, IRQ 7 |
 | Demon's Winter | `DEMON.EXE` |  | EGA |
 | Descent | `DESCENT.BAT` | `SETUP.EXE` | General MIDI, Network card |
 | Descent | `DESCENTR.EXE` | `SETUP.EXE` | General MIDI, Network card |
-| Descent 2 | `DESCENT2.EXE` | `SETUP.EXE` | Pentium 75, 32 MB, 3dfx program, General MIDI, Network card |
+| Descent 2 | `DESCENT2.EXE` | `SETUP.EXE` | Pentium 75, 32 MB, 3dfx program, IRQ 7, General MIDI, Network card |
 | Descent: Anniversary Edition | `DESCENTR.EXE` | `SETUP.EXE` | Network card |
 | Descent: Levels of the World | `DESCENTR.EXE` | `SETUP.EXE` | Network card |
 | Destruction Derby 2 | `DD2\DD2.EXE` |  | Pentium 90, 16 MB |
 | D-Generation | `DGEN.EXE` |  | 486SX-33 |
 | Dig Dug | `DIGDUG.COM` |  | CGA |
 | Digger | `DIGGER.COM` |  | 386SX-20, CGA, Turbo off |
-| Dinopark Tycoon | `DINOPARK.EXE` |  |  |
+| Dinopark Tycoon | `DINOPARK.EXE` |  | IRQ 7 |
 | Discworld | `DISC.BAT` | `CONFIG.BAT` | General MIDI |
 | Disney's Aladdin | `ALADDIN.EXE` |  | EMS |
 | Disney's Duck Tales - The Quest for Gold | `DUCKTALE.EXE` |  | EGA |
 | Donald Duck's Playground | `SIERRA.EXE` |  | EGA |
 | Donkey Kong PC | `DKONG.EXE` | `SETUP.EXE` |  |
-| Doom | `DOOM.EXE` | `SETUP.EXE` | General MIDI, Network card |
-| DOOM II: Hell on Earth | `DOOM2.EXE` | `SETUP.EXE` | General MIDI, Network card |
-| DOOM II: Hell on Earth | `DOOM2\DOOM2.EXE` | `SETUP.EXE` | General MIDI, Network card |
-| DOOM II: Master Levels | `MASTER\DOOMIT.BAT` | `DOOM2\SETUP.EXE` | General MIDI, Network card |
+| Doom | `DOOM.EXE` | `SETUP.EXE` | IRQ 7 (some releases), General MIDI, Network card |
+| DOOM II: Hell on Earth | `DOOM2.EXE` | `SETUP.EXE` | IRQ 7 (some releases), General MIDI, Network card |
+| DOOM II: Hell on Earth | `DOOM2\DOOM2.EXE` | `SETUP.EXE` | IRQ 7, General MIDI, Network card |
+| DOOM II: Master Levels | `MASTER\DOOMIT.BAT` | `DOOM2\SETUP.EXE` | IRQ 7, General MIDI, Network card |
 | Double Dragon | `DDMAIN.EXE` |  | 386SX-20, EGA, Turbo off |
 | Double Dragon II - The Revenge | `DRAGON.EXE` |  |  |
-| Dragon Lore: The Legend Begins | `TALES.EXE` |  | 386DX-33, General MIDI |
+| Dragon Lore: The Legend Begins | `TALES.EXE` |  | 386DX-33, IRQ 7, General MIDI |
 | Dragon Wars | `DRAGON.COM` |  | EGA |
 | Dragon's Lair | `DRAGON.EXE` |  | EMS 4000 KB |
 | Dragons of Flame | `START.COM` |  | 386SX-20, EGA, Turbo off |
-| Dragonsphere | `DRAGON\DRAGON.BAT` | `DRAGON\INSTALL.EXE` | 386DX-33, EMS 2048 KB, MT-32 |
+| Dragonsphere | `DRAGON\DRAGON.BAT` | `DRAGON\INSTALL.EXE` | 386DX-33, EMS 2048 KB, IRQ 7, MT-32 |
 | DragonStrike | `DS\DSTRIKE.EXE` |  | 386DX-33 |
 | Duke Nukem 1 | `DN1.EXE` |  |  |
 | Duke Nukem 2 | `DN2.EXE` |  |  |
 | Duke Nukem 3 | `DN3.EXE` |  |  |
-| Duke Nukem 3D | `DUKE3D.EXE` | `SETUP.EXE` | Pentium 133, General MIDI, Network card |
+| Duke Nukem 3D | `DUKE3D.EXE` | `SETUP.EXE` | Pentium 133, IRQ 7 (some releases), General MIDI, Network card |
 | Duke Nukem 3D: Atomic Edition | `DUKE3D.EXE` | `SETUP.EXE` | Pentium 133, General MIDI, Network card |
 | Duke Nukem II | `NUKEM2.EXE` |  |  |
 | Dune | `DUNEPRG.EXE` | `INSTALL.EXE` | EMS, MT-32 |
 | Dune 2 - The Building of a Dynasty | `DUNE2.EXE` |  |  |
-| Dungeon Hack | `HACK.BAT` | `SOUND.EXE` | 386DX-33, EMS 1024 KB, MT-32 |
+| Dungeon Hack | `HACK.BAT` | `SOUND.EXE` | 386DX-33, EMS 1024 KB, IRQ 7, MT-32 |
 | Dungeon Keeper Gold | `KEEPER.EXE` | `SOUND\SETSOUND.EXE` | Pentium 90, 32 MB |
 | Dungeon Keeper Gold: Deeper Dungeons | `DEEPER.EXE` | `SOUND\SETSOUND.EXE` | Pentium 90, 32 MB |
 | Dungeon Master | `DM.EXE` |  |  |
@@ -379,27 +380,27 @@ A game can be listed more than once, when different releases start differently.
 | Game | Program | Setup | Settings |
 | --- | --- | --- | --- |
 | Earl Weaver Baseball | `WEAVER.EXE` |  |  |
-| Earthworm Jim | `EWJ1.EXE` |  |  |
+| Earthworm Jim | `EWJ1.EXE` |  | IRQ 7 |
 | ECHELON | `ECHELON.EXE` |  | EGA |
-| Ecstatica | `ECST8MEG.EXE` |  |  |
-| Eddy & Co | `EISMANN.EXE` |  |  |
+| Ecstatica | `ECST8MEG.EXE` |  | IRQ 7 |
+| Eddy & Co | `EISMANN.EXE` |  | IRQ 7 |
 | EF2000 | `EF2000V2\EF2000.EXE` |  | Pentium 75, 16 MB |
-| The Elder Scrolls Adventures: Redguard | `REDGUARD\RGFX.EXE` | `REDGUARD\SOUND\SETSOUND.EXE` | Pentium 133, 64 MB, 3dfx Voodoo, No joystick |
+| The Elder Scrolls Adventures: Redguard | `REDGUARD\RGFX.EXE` | `REDGUARD\SOUND\SETSOUND.EXE` | Pentium 133, 64 MB, 3dfx Voodoo, IRQ 7, No joystick |
 | The Elder Scrolls: Arena | `D:\ACD.EXE` |  | 486SX-33, 32 MB, EMS 2048 KB, General MIDI |
-| The Elder Scrolls II: Daggerfall | `FALL.EXE` | `SETUP.EXE` | Pentium 75, 64 MB, General MIDI |
+| The Elder Scrolls II: Daggerfall | `FALL.EXE` | `SETUP.EXE` | Pentium 75, 64 MB, IRQ 7, General MIDI |
 | Elite | `ELITE.EXE` |  |  |
 | Elvira - Mistress of the Dark | `RUNVGA.EXE` |  |  |
 | Elvira 2 - The Jaws of Cerberus | `RUNIT.EXE` |  |  |
 | Empire - Wargame of the Century | `EMPIRE.EXE` |  |  |
 | Empire Deluxe | `EMPIRE.EXE` |  | MT-32 |
 | Entity | `ENTITE.EXE` |  |  |
-| Epic Pinball | `D:\PINBALL\PINBALL.EXE` |  |  |
-| Epic Pinball: The Complete Collection | `PINBALL.EXE` | `SETUP.EXE` |  |
+| Epic Pinball | `D:\PINBALL\PINBALL.EXE` |  | IRQ 7 |
+| Epic Pinball: The Complete Collection | `PINBALL.EXE` | `SETUP.EXE` | IRQ 7 |
 | Eric the Unready | `ERIC.EXE` |  |  |
 | European Championship 1992 | `FOOTBALL.EXE` |  |  |
 | Eye of the Beholder | `START.EXE` |  |  |
-| Eye of the Beholder II: The Legend of Darkmoon | `START.EXE` | `SETUP.EXE` | EMS 1024 KB |
-| Eye of the Beholder III: Assault on Myth Drannor | `AESOP.EXE` | `SOUND.EXE` | 64 MB, MT-32 |
+| Eye of the Beholder II: The Legend of Darkmoon | `START.EXE` | `SETUP.EXE` | EMS 1024 KB, IRQ 7 (some releases) |
+| Eye of the Beholder III: Assault on Myth Drannor | `AESOP.EXE` | `SOUND.EXE` | 64 MB, IRQ 7, MT-32 |
 
 ### F
 
@@ -408,31 +409,31 @@ A game can be listed more than once, when different releases start differently.
 | F-117A Nighthawk Stealth Fighter 2.0 | `F117.COM` | `SETUP.EXE` | 386DX-33, MT-32 |
 | F-14 Tomcat | `TC.EXE` |  |  |
 | F-15 Strike Eagle |  |  | 386SX-20, EGA, Turbo off |
-| F-15 Strike Eagle III | `F15CD\F15.EXE` |  | EMS 768 KB |
+| F-15 Strike Eagle III | `F15CD\F15.EXE` |  | EMS 768 KB, IRQ 7 |
 | F-19 Stealth Fighter | `F19.COM` |  |  |
-| F-22 Lightning II | `F22\F22.EXE` |  |  |
+| F-22 Lightning II | `F22\F22.EXE` |  | IRQ 7 |
 | F40 Pursuit Simulator | `CC2EGA.EXE` |  | EGA |
 | Fallout | `FALLOUT.EXE` | `SOUND.EXE` | Pentium 75, 32 MB |
 | Fallout | `FALLOUT.EXE` | `SOUND.EXE` | Pentium 90, 32 MB |
 | Family Feud | `MENU.EXE` |  |  |
-| Fantasy Empires | `FANTASY.EXE` | `SOUND.EXE` | 386DX-33 |
+| Fantasy Empires | `FANTASY.EXE` | `SOUND.EXE` | 386DX-33, IRQ 7 |
 | Fantasy General | `EXE\BARENA.EXE` | `EXE\SETSOUND.EXE` |  |
 | Fellowship of the Ring, The - Part 1 | `FOR1.EXE` |  | CGA |
 | Ferrari Formula One | `F1.COM` |  |  |
 | Fields of Glory | `FOG32.EXE` |  |  |
-| FIFA International Soccer | `FIFA\FIFA.EXE` |  | Pentium 75 |
+| FIFA International Soccer | `FIFA\FIFA.EXE` |  | Pentium 75, IRQ 7 |
 | FIFA Soccer 96 | `FIFA96\FIFA96.EXE` |  |  |
 | Final Assault | `ASSAULT.COM` |  | 386SX-20, CGA, Turbo off |
 | The Final Crusade Of Kroz | `CRUSADE.EXE` |  |  |
-| Final DOOM: The Plutonia Experiment | `PLUTONIA\FINAL.EXE` | `SETUP.EXE` | General MIDI, Network card |
-| Final Doom: The Plutonia Experiment | `DOOM2.EXE` | `SETUP.EXE` | General MIDI, Network card |
-| Final DOOM: TNT Evilution | `TNT\FINAL.EXE` | `SETUP.EXE` | General MIDI, Network card |
-| Final Doom: TNT Evilution | `DOOM2.EXE` | `SETUP.EXE` | General MIDI, Network card |
+| Final DOOM: The Plutonia Experiment | `PLUTONIA\FINAL.EXE` | `SETUP.EXE` | IRQ 7, General MIDI, Network card |
+| Final Doom: The Plutonia Experiment | `DOOM2.EXE` | `SETUP.EXE` | IRQ 7 (some releases), General MIDI, Network card |
+| Final DOOM: TNT Evilution | `TNT\FINAL.EXE` | `SETUP.EXE` | IRQ 7, General MIDI, Network card |
+| Final Doom: TNT Evilution | `DOOM2.EXE` | `SETUP.EXE` | IRQ 7 (some releases), General MIDI, Network card |
 | Fire & Ice | `FIRE.EXE` |  |  |
 | Flames of Freedom | `FLAMES.EXE` |  |  |
 | Flashback | `PLAY.BAT` | `SETUP.EXE` |  |
-| Flashback - The Quest for Identity | `D:\FB.EXE` |  |  |
-| Fleet Defender | `F14.COM` |  | EMS |
+| Flashback - The Quest for Identity | `D:\FB.EXE` |  | IRQ 7 |
+| Fleet Defender | `F14.COM` |  | EMS, IRQ 7 |
 | Flight of the Intruder | `EFLIGHT.EXE` |  | EGA |
 | Flight Unlimited | `GENPILE\FLIGHT.EXE` | `D:\CDROM\UVCONFIG.EXE` |  |
 | Floor 13 | `FLOOR13.EXE` |  |  |
@@ -440,10 +441,10 @@ A game can be listed more than once, when different releases start differently.
 | The Fool's Errand | `F.EXE` | `INSTALL.EXE` | 386SX-20, Turbo off |
 | The Fool's Errand (Finale) | `FINALE.EXE` | `INSTALL.EXE` | 386SX-20, Turbo off |
 | The Fool's Errand (Prologue) | `PROLOGUE.EXE` | `INSTALL.EXE` | 386SX-20, Turbo off |
-| Forgotten Realms: Unlimited Adventures | `CKIT.EXE` | `INSTALL.EXE` | MT-32 |
-| Formula One | `F1.EXE` |  | No joystick |
+| Forgotten Realms: Unlimited Adventures | `CKIT.EXE` | `INSTALL.EXE` | IRQ 7, MT-32 |
+| Formula One | `F1.EXE` |  | IRQ 7, No joystick |
 | The Four Crystals of Trazere | `LBOOT.EXE` |  |  |
-| Fragile Allegiance | `FRAGILE.EXE` |  |  |
+| Fragile Allegiance | `FRAGILE.EXE` |  | IRQ 7 |
 | Freddy Pharkas, Frontier Pharmacist | `SIERRA.EXE` |  |  |
 | Frederik Pohl's Gateway | `GATE.EXE` |  |  |
 | Frontier: Elite II | `FRONTIER.EXE` |  | EMS 768 KB |
@@ -454,13 +455,13 @@ A game can be listed more than once, when different releases start differently.
 
 | Game | Program | Setup | Settings |
 | --- | --- | --- | --- |
-| Gabriel Knight: Sins of the Fathers | `SIERRA.EXE` |  | 486DX4-100 |
+| Gabriel Knight: Sins of the Fathers | `SIERRA.EXE` |  | 486DX4-100, IRQ 7 |
 | Galacta - The Battle for Saturn | `GAME.EXE` |  |  |
-| Galactix | `GX1.EXE` |  |  |
+| Galactix | `GX1.EXE` |  | IRQ 7 |
 | The Games - Summer Challenge | `SUMMER.EXE` |  |  |
 | The Games - Winter Challenge | `WINTER.EXE` |  |  |
-| Gary Grigsby's Pacific War | `PAC.EXE` |  |  |
-| Gary Grigsby's War in Russia | `WIR2.EXE` |  |  |
+| Gary Grigsby's Pacific War | `PAC.EXE` |  | IRQ 7 |
+| Gary Grigsby's War in Russia | `WIR2.EXE` |  | IRQ 7 |
 | Gateway to the Savage Frontier | `GO.BAT` |  |  |
 | GATO | `GATO1.EXE` |  | 386SX-20, CGA, Turbo off |
 | Gauntlet | `GAUNTLET.EXE` |  | EGA |
@@ -469,45 +470,45 @@ A game can be listed more than once, when different releases start differently.
 | Gettysburg - The Turning Point | `START.EXE` |  | CGA |
 | Ghostbusters II | `GBII.COM` |  |  |
 | Ghosts 'N Goblins | `GHOST.EXE` |  | EGA |
-| Giana Sisters | `GIANA.EXE` |  |  |
+| Giana Sisters | `GIANA.EXE` |  | IRQ 7 |
 | Global Conquest | `CONQUEST.EXE` |  |  |
 | Global Domination | `GLOBAL.EXE` |  | MT-32 |
 | God of Thunder | `GOT.EXE` |  |  |
 | Golden Axe | `GOLD.EXE` |  |  |
 | Gorillas | `QBASIC.EXE` |  |  |
-| Grand Prix 2 | `GP2\GP2.EXE` |  |  |
+| Grand Prix 2 | `GP2\GP2.EXE` |  | IRQ 7 |
 | Grand Prix Circuit | `GP.EXE` |  | EGA |
 | Grand Prix Unlimited | `GPU.EXE` |  |  |
 | Grand Theft Auto | `gtados\GTA8.EXE` | `gtados\K.EXE` | Pentium 133, 16 MB, 3dfx program |
-| Great Naval Battles Vol I - North Atlantic 1939-1943 | `GNBNA.BAT` |  |  |
-| Great Naval Battles Vol II - Guadalcanal 1942-43 | `GNBG.EXE` |  |  |
+| Great Naval Battles Vol I - North Atlantic 1939-1943 | `GNBNA.BAT` |  | IRQ 7 |
+| Great Naval Battles Vol II - Guadalcanal 1942-43 | `GNBG.EXE` |  | IRQ 7 |
 | Gunboat | `GB.EXE` |  |  |
 | Gunship | `GUNSHIP\GS\RUNGS.COM` |  | 486SX-33, EGA |
-| Gunship 2000 | `MPS\GS2000CD\GS2000.COM` | `MPS\GS2000CD\SETUP.EXE` | 386DX-33, MT-32 |
+| Gunship 2000 | `MPS\GS2000CD\GS2000.COM` | `MPS\GS2000CD\SETUP.EXE` | 386DX-33, IRQ 7, MT-32 |
 
 ### H
 
 | Game | Program | Setup | Settings |
 | --- | --- | --- | --- |
-| Halloween Harry | `HARRY.EXE` |  |  |
+| Halloween Harry | `HARRY.EXE` |  | IRQ 7 |
 | Hard Drivin' | `HARD.EXE` |  |  |
 | HardBall III | `HARDBALL.EXE` |  |  |
-| Harpoon II - Admiral's Edition | `HARPOON2.EXE` |  |  |
+| Harpoon II - Admiral's Edition | `HARPOON2.EXE` |  | IRQ 7 |
 | Harrier Jump Jet | `HARR.COM` |  |  |
 | Heart of China | `HOC.EXE` |  |  |
 | Heimdall | `HEIMDALL.EXE` |  | MT-32 |
 | Helious | `HELIUS.EXE` |  |  |
 | Helious 2 | `HELIUS2.EXE` |  |  |
-| Hell - A Cyberpunk Thriller | `HELL\HELL.COM` |  | EMS |
+| Hell - A Cyberpunk Thriller | `HELL\HELL.COM` |  | EMS, IRQ 7 |
 | Hellcat Ace |  |  | CGA |
 | Heretic | `HERETIC.EXE` | `SETUP.EXE` | General MIDI, Network card |
-| Heretic: Shadow of the Serpent Riders | `HERETIC.EXE` | `SETUP.EXE` | General MIDI, Network card |
+| Heretic: Shadow of the Serpent Riders | `HERETIC.EXE` | `SETUP.EXE` | IRQ 7, General MIDI, Network card |
 | Hero Quest | `HERO.EXE` |  |  |
 | Heroes of Might and Magic | `HEROES.EXE` | `SETUP.EXE` | General MIDI |
 | Heroes of Might and Magic 2: Gold | `HEROES2.EXE` | `INSTALL.EXE` | General MIDI |
 | Heroes of the Lance | `START.EXE` |  | 386SX-20, Turbo off |
-| Hexen: Beyond Heretic | `HEXEN.EXE` | `SETUP.EXE` | General MIDI, Network card |
-| Hexen: Deathkings of the Dark Citadel | `HEXENDK.EXE` | `SETUP.EXE` | General MIDI, Network card |
+| Hexen: Beyond Heretic | `HEXEN.EXE` | `SETUP.EXE` | IRQ 7, General MIDI, Network card |
+| Hexen: Deathkings of the Dark Citadel | `HEXENDK.EXE` | `SETUP.EXE` | IRQ 7, General MIDI, Network card |
 | Hexen II | `H2DOS.EXE` |  | Pentium 133, 64 MB |
 | Hexen II Mission Pack: Portal of Praevus | `H2DOS.EXE` |  | Pentium 133, 64 MB |
 | Hexxagon (Shareware) | `HEXX.EXE` |  |  |
@@ -524,7 +525,7 @@ A game can be listed more than once, when different releases start differently.
 | Hovertank 3-D | `START.EXE` |  |  |
 | Hoyle Classic Card Games | `SIERRA.EXE` |  |  |
 | Hoyle Official Book of Games: Volume 3 | `SIERRA.BAT` | `INSTALL.EXE` | MT-32 |
-| Hugo 3 |  |  |  |
+| Hugo 3 |  |  | IRQ 7 |
 | Hugo's House of Horrors | `HHH.EXE` |  | EGA |
 | The Hunt for Red October | `HFROVGA.EXE` |  |  |
 | Hyperspeed | `HYPERSPD.EXE` |  |  |
@@ -546,9 +547,9 @@ A game can be listed more than once, when different releases start differently.
 | Indiana Jones and the Last Crusade | `INDY3\INDY3.EXE` |  |  |
 | Indiana Jones and the Temple of Doom | `INDY.EXE` |  | EGA |
 | Indianapolis 500 The Simulation | `INDY.EXE` |  |  |
-| IndyCar Racing | `INDYCAR.EXE` |  |  |
-| IndyCar Racing II | `INDYCAR.EXE` |  |  |
-| International Sensible Soccer | `SOCCER\SOC_K.EXE` |  | 386DX-33 |
+| IndyCar Racing | `INDYCAR.EXE` |  | IRQ 7 |
+| IndyCar Racing II | `INDYCAR.EXE` |  | IRQ 7 |
+| International Sensible Soccer | `SOCCER\SOC_K.EXE` |  | 386DX-33, IRQ 7 |
 | Into the Eagle's Nest | `MAIN.EXE` |  | EGA |
 | Invaders 1978 | `INV78.EXE` |  |  |
 | Ironman Ivan Stewart's Super Off Road | `GAME.EXE` | `SETUP.EXE` |  |
@@ -565,12 +566,12 @@ A game can be listed more than once, when different releases start differently.
 | --- | --- | --- | --- |
 | Jack in the Dark | `JACK\INDARK2.EXE` | `JACK\INSTALL.EXE` | 386DX-33 |
 | Jack Nicklaus' Greatest 18 Holes of Major Championship Golf | `GOLFE.EXE` |  | EGA |
-| Jagged Alliance | `JA.EXE` | `SETSOUND.EXE` |  |
+| Jagged Alliance | `JA.EXE` | `SETSOUND.EXE` | IRQ 7 |
 | James Pond 2 - Codename - RoboCod | `ROBOCOD.EXE` |  |  |
 | Jazz Jackrabbit | `JAZZ.EXE` |  |  |
-| Jazz Jackrabbit CD-ROM Version | `JAZZ.EXE` | `SETUP.EXE` |  |
+| Jazz Jackrabbit CD-ROM Version | `JAZZ.EXE` | `SETUP.EXE` | IRQ 7 |
 | Jazz Jackrabbit: Holiday Hare | `JAZZ.EXE` | `SETUP.EXE` |  |
-| Jazz Jackrabbit Holiday Hare '95 | `JAZZ.EXE` | `SETUP.EXE` |  |
+| Jazz Jackrabbit Holiday Hare '95 | `JAZZ.EXE` | `SETUP.EXE` | IRQ 7 |
 | Jet Set Willy PC | `JSW.EXE` | `JSW.EXE` |  |
 | JetFighter II Operation Lighting Storm | `JF2.EXE` |  |  |
 | JetFighter The Adventure | `JF.EXE` |  |  |
@@ -586,7 +587,7 @@ A game can be listed more than once, when different releases start differently.
 | Jones in the Fast Lane | `D:\SCIDHUV.EXE` |  |  |
 | Jordan vs Bird - One on One | `1ON1.EXE` |  |  |
 | Joust | `JOUST.COM` |  | 386SX-20, No memory manager, CGA, Turbo off |
-| J.R.R. Tolkien's The Lord of the Rings Vol 1 | `LORD-CD\GAME\TITLE.EXE` |  | EMS |
+| J.R.R. Tolkien's The Lord of the Rings Vol 1 | `LORD-CD\GAME\TITLE.EXE` |  | EMS, IRQ 7 |
 | JRR Tolkien's War in Middle Earth | `LORD.EXE` |  | EGA |
 | Jump 'n Bump | `JUMPBUMP.EXE` |  |  |
 | Jumpman | `JUMPMAN.EXE` |  | CGA |
@@ -602,7 +603,7 @@ A game can be listed more than once, when different releases start differently.
 | Kampfgruppe | `START.EXE` |  | CGA |
 | Karateka | `KARATEKA.EXE` |  | CGA |
 | Ken's Labyrinth | `KENSBFIX.EXE` |  |  |
-| Kick Off 2 | `PROG.EXE` |  | EGA |
+| Kick Off 2 | `PROG.EXE` |  | EGA, IRQ 7 |
 | Kiloblaster Trilogy | `KILO.BAT` |  |  |
 | Kingdom Of Kroz | `KINGDOM.COM` |  |  |
 | Kingdom Of Kroz 2 | `KINGDOM.EXE` |  |  |
@@ -615,7 +616,7 @@ A game can be listed more than once, when different releases start differently.
 | King's Quest V: Absence Makes the Heart Go Yonder | `SIERRA.EXE` |  | EMS 1024 KB, MT-32 |
 | King's Quest VI: Heir Today, Gone Tomorrow | `SIERRA.EXE` |  |  |
 | King's Quest VII - The Princeless Bride | `SIERRA.EXE` |  |  |
-| KKND - Krush, Kill 'N' Destroy | `KKND\KKND.EXE` |  | 16 MB |
+| KKND - Krush, Kill 'N' Destroy | `KKND\KKND.EXE` |  | 16 MB, IRQ 7 |
 | Klax | `KLAX.EXE` |  |  |
 | Knights of the Sky | `KNIGHTS.COM` |  |  |
 
@@ -626,13 +627,13 @@ A game can be listed more than once, when different releases start differently.
 | Lakers versus Celtics and the NBA Playoffs | `BBALL.EXE` |  | EGA |
 | Lamborghini - American Challenge | `LAC.EXE` |  |  |
 | Lands of Lore: Guardians of Destiny | `LOLG.EXE` | `SETUP.EXE` | Pentium 133, 32 MB |
-| Lands of Lore: The Throne of Chaos | `LOLCD.EXE` | `SETUP.EXE` | EMS 1024 KB, MT-32 |
+| Lands of Lore: The Throne of Chaos | `LOLCD.EXE` | `SETUP.EXE` | EMS 1024 KB, IRQ 7, MT-32 |
 | Laser Squad | `LASER.EXE` |  | MT-32 |
 | Last Ninja 2 - Back with a Vengeance | `NINJA.COM` |  | EGA |
 | Laura Bow 1 - The Colonel's Bequest | `SIERRA.COM` |  | EGA |
 | Laura Bow in The Dagger of Amon Ra | `SIERRA.EXE` | `INSTALL.EXE` | 486SX-33 |
 | Leather Goddesses of Phobos 2 | `MADE.EXE` |  |  |
-| Legacy - Realm of Terror | `LEGSHIP.EXE` |  | EMS 2048 KB, EMS, MT-32 |
+| Legacy - Realm of Terror | `LEGSHIP.EXE` |  | EMS 2048 KB, EMS, IRQ 7, MT-32 |
 | Legacy of the Ancients | `MENU.EXE` |  |  |
 | Leisure Suit Larry 1: In the Land of the Lounge Lizards | `SCIDHUV.EXE` | `INSTALL.EXE` | 386DX-33, General MIDI |
 | Leisure Suit Larry 3: Passionate Patti in Pursuit of the Pulsating Pectorals | `SCIV.EXE` | `INSTALL.EXE` | 386DX-33, EGA, MT-32 |
@@ -642,17 +643,17 @@ A game can be listed more than once, when different releases start differently.
 | Leisure Suit Larry in the Land of the Lounge Lizards | `SIERRA.COM` |  | 386SX-20, EGA |
 | Leisure Suit Larry's Casino | `SCIDHUV.EXE` |  | 486SX-33 |
 | Lemmings | `VGALEMMI.EXE` |  |  |
-| Lemmings 2 – The Tribes | `L2.EXE` |  | EMS 1024 KB |
+| Lemmings 2 – The Tribes | `L2.EXE` |  | EMS 1024 KB, IRQ 7 |
 | LHX Attack Chopper | `LHX.EXE` |  |  |
 | Liberty or Death | `KOEI.COM` |  |  |
 | Liero | `LIERO.EXE` |  |  |
 | Life & Death | `L&D.EXE` |  |  |
 | Life & Death 2 - The Brain | `LD2.EXE` |  |  |
 | Lightspeed | `LIGHTSPD.EXE` |  |  |
-| Links 386 CD | `LINKSPRO\LCD.EXE` |  |  |
+| Links 386 CD | `LINKSPRO\LCD.EXE` |  | IRQ 7 |
 | Links 386 Pro | `GOLF.BAT` | `INSTALL.EXE` |  |
-| Links: The Challenge of Golf | `LINKS.BAT` |  |  |
-| The Lion King | `LIONKING.EXE` |  |  |
+| Links: The Challenge of Golf | `LINKS.BAT` |  | IRQ 7 |
+| The Lion King | `LIONKING.EXE` |  | IRQ 7 |
 | Little Big Adventure | `LBA.EXE` | `SETUP.EXE` |  |
 | Lode Runner | `LODERUN.COM` |  | 386SX-20, CGA, Turbo off |
 | Lombard RAC Rally | `RALLY.EXE` |  | EGA |
@@ -670,9 +671,9 @@ A game can be listed more than once, when different releases start differently.
 | Game | Program | Setup | Settings |
 | --- | --- | --- | --- |
 | M1 Tank Platoon | `TANK.COM` |  |  |
-| Machiavelli the Prince | `PRINCE.EXE` |  |  |
+| Machiavelli the Prince | `PRINCE.EXE` |  | IRQ 7 |
 | Mad TV | `D:\MTV\MTV.EXE` |  |  |
-| Magic Carpet Plus | `CARPET.EXE` |  |  |
+| Magic Carpet Plus | `CARPET.EXE` |  | IRQ 7 |
 | Magic Pockets | `GAME.EXE` |  |  |
 | Magiduck | `DUCK.EXE` |  |  |
 | Major Stryker | `STRYKER.EXE` |  |  |
@@ -683,8 +684,8 @@ A game can be listed more than once, when different releases start differently.
 | Mario Brothers VGA | `MARIO.EXE` |  | 386SX-20 |
 | Mario's Game Gallery | `MARIO.EXE` | `SETUP.EXE` | MT-32 |
 | Master of Magic | `MAGIC.EXE` |  | EMS 2765 KB |
-| Master of Orion | `ORION.EXE` | `INSTALL.EXE -S` | EMS 1040 KB |
-| Master of Orion II | `ORION2.EXE` | `SETSOUND.EXE` | 16 MB, Network card |
+| Master of Orion | `ORION.EXE` | `INSTALL.EXE -S` | EMS 1040 KB, IRQ 5 |
+| Master of Orion II | `ORION2.EXE` | `SETSOUND.EXE` | 16 MB, IRQ 7, Network card |
 | Math Rescue 1 | `MR1.EXE` |  |  |
 | Math Rescue 2 | `MR2.EXE` |  |  |
 | Math Rescue 3 | `MR3.EXE` |  |  |
@@ -695,24 +696,24 @@ A game can be listed more than once, when different releases start differently.
 | Mega Man X | `MMX.BAT` | `DRV\SETSOUND.EXE` |  |
 | Megafortress | `MEGA.EXE` |  |  |
 | MegaTraveller 1 - The Zhodani Conspiracy | `TRAV.COM` |  |  |
-| MegaTraveller 2 - Quest for the Ancients | `MT2.COM` |  |  |
-| Menzoberranzan | `M.EXE` | `SOUND_PM.EXE` | General MIDI |
+| MegaTraveller 2 - Quest for the Ancients | `MT2.COM` |  | IRQ 7 |
+| Menzoberranzan | `M.EXE` | `SOUND_PM.EXE` | IRQ 7, General MIDI |
 | Metal Gear | `PLAY.EXE` |  | 386SX-20, EGA, Turbo off |
 | Micro Machines | `MICRO.COM` |  |  |
 | Microprose Pro Soccer | `SOCCER.COM` |  | EGA |
-| Microsoft Flight Simulator | `FLTSIM5\FS5.COM` |  |  |
+| Microsoft Flight Simulator | `FLTSIM5\FS5.COM` |  | IRQ 7 |
 | Microsoft Space Simulator | `SPACESIM.EXE` | `SETUP.EXE` | EMS |
 | Midwinter | `MIDWINTR.EXE` |  |  |
 | MiG-29 - Deadly Adversary of Falcon 3.0 | `MIG29.EXE` |  | EMS |
 | MiG-29 Fulcrum | `MIG-29.EXE` |  |  |
 | MiG-29M Super Fulcrum | `MIG29M.EXE` |  |  |
-| Might and Magic - Swords of Xeen | `SWORDS.EXE` |  | 32 MB, EMS 1024 KB, MT-32 |
+| Might and Magic - Swords of Xeen | `SWORDS.EXE` |  | 32 MB, EMS 1024 KB, IRQ 7, MT-32 |
 | Might and Magic 2 - Gates to Another World | `MM2.EXE` |  | 386DX-33 |
 | Might and Magic: Book One | `MM.EXE` | `GRAPHSET.EXE` | 386SX-20, EGA, Turbo off |
-| Might and Magic III: Isles of Terra | `MM3.COM` | `INSTALL.EXE` | 386DX-33, MT-32 |
-| Might and Magic IV: Clouds of Xeen | `XEEN.EXE` |  | MT-32 |
-| Might and Magic: World of Xeen | `XEEN.EXE` | `INSTALL.EXE` | 486SX-33, MT-32 |
-| Might and Magic: World of Xeen (CD) | `WORLD\XEEN.EXE` | `WORLD\INSTALL.EXE` | 486SX-33, EMS 1024 KB, MT-32 |
+| Might and Magic III: Isles of Terra | `MM3.COM` | `INSTALL.EXE` | 386DX-33, IRQ 7, MT-32 |
+| Might and Magic IV: Clouds of Xeen | `XEEN.EXE` |  | IRQ 7, MT-32 |
+| Might and Magic: World of Xeen | `XEEN.EXE` | `INSTALL.EXE` | 486SX-33, IRQ 7, MT-32 |
+| Might and Magic: World of Xeen (CD) | `WORLD\XEEN.EXE` | `WORLD\INSTALL.EXE` | 486SX-33, EMS 1024 KB, IRQ 7, MT-32 |
 | Miner 2049er | `MINER.EXE` |  | CGA |
 | Mission Critical | `MISSION.EXE` | `SETSOUND.EXE` | General MIDI |
 | Mixed-Up Mother Goose | `SCIDHUV.EXE` |  |  |
@@ -734,7 +735,7 @@ A game can be listed more than once, when different releases start differently.
 | Motocross | `MOTO.EXE` |  |  |
 | Mozaik | `MOZAIK.EXE` |  |  |
 | Ms. Pac-Man | `MSPACMAN.COM` |  |  |
-| Museum Madness | `MUSEUM.COM` |  |  |
+| Museum Madness | `MUSEUM.COM` |  | IRQ 7 |
 | Mystic Towers | `TOWERS.EXE` |  |  |
 
 ### N
@@ -742,8 +743,8 @@ A game can be listed more than once, when different releases start differently.
 | Game | Program | Setup | Settings |
 | --- | --- | --- | --- |
 | 'Nam 1965-1975 | `NAM.EXE` |  | EGA |
-| NASCAR Racing | `NASCAR.EXE` |  |  |
-| NASCAR Racing 2 | `NASCAR50.EXE` |  | 16 MB |
+| NASCAR Racing | `NASCAR.EXE` |  | IRQ 7 |
+| NASCAR Racing 2 | `NASCAR50.EXE` |  | 16 MB, IRQ 7 |
 | The Need for Speed | `NFS\TNFS.EXE` |  | 16 MB |
 | The Need for Speed - Special Edition | `NFSSE\NFS.EXE` |  | Pentium 75, 16 MB |
 | NetHack | `NETHACK.EXE` |  |  |
@@ -778,7 +779,7 @@ A game can be listed more than once, when different releases start differently.
 
 | Game | Program | Setup | Settings |
 | --- | --- | --- | --- |
-| Pacific Strike | `PACIFIC.EXE` |  | EMS 4500 KB |
+| Pacific Strike | `PACIFIC.EXE` |  | EMS 4500 KB, IRQ 7 |
 | Pac-in-Time | `PAC.EXE` |  | EMS 256 KB |
 | Paganitzu 1 | `PAGA1.EXE` |  |  |
 | Paganitzu 2 | `PAGA2.EXE` |  |  |
@@ -787,7 +788,7 @@ A game can be listed more than once, when different releases start differently.
 | Pang | `BALL.EXE` |  |  |
 | Panzer Battles | `PZ.EXE` |  |  |
 | Paperboy 2 | `GAME.EXE` |  |  |
-| PC Basket 4.5 | `BASKET45.EXE` |  |  |
+| PC Basket 4.5 | `BASKET45.EXE` |  | IRQ 7 |
 | The Perfect General | `GENERAL.EXE` |  |  |
 | PGA Tour Golf | `GOLF.EXE` |  | EGA |
 | Phantasie | `PHANTASI.EXE` |  |  |
@@ -795,13 +796,13 @@ A game can be listed more than once, when different releases start differently.
 | Pharaoh's Tomb 2 | `PTOMB2.EXE` |  | Turbo off |
 | Pharaoh's Tomb 3 | `PTOMB3.EXE` |  | Turbo off |
 | Pharaoh's Tomb 4 | `PTOMB4.EXE` |  | Turbo off |
-| Pinball 2000 | `PD.EXE` |  |  |
+| Pinball 2000 | `PD.EXE` |  | IRQ 7 |
 | Pinball Dreams | `PD.EXE` |  |  |
 | Pinball Fantasies | `PF.EXE` |  |  |
 | Pipe Dream | `PIPE.EXE` |  | EGA |
 | Pirates! | `PIR.EXE` |  | EGA |
-| Pirates! Gold | `D:\PIRATESG.CD\PIRATESG.EXE` |  | 32 MB, MT-32 |
-| Pizza Tycoon | `PT.EXE` |  |  |
+| Pirates! Gold | `D:\PIRATESG.CD\PIRATESG.EXE` |  | 32 MB, IRQ 7, MT-32 |
+| Pizza Tycoon | `PT.EXE` |  | IRQ 7 |
 | Pole Position | `DRIVE.COM` |  | CGA |
 | Police Quest 1: In Pursuit of the Death Angel | `SCIDHUV.EXE` | `INSTALL.EXE` | 386DX-33 |
 | Police Quest 2: The Vengeance | `SCIV.EXE` |  | 386DX-33, EGA, MT-32 |
@@ -854,24 +855,24 @@ A game can be listed more than once, when different releases start differently.
 | Game | Program | Setup | Settings |
 | --- | --- | --- | --- |
 | Race Drivin' | `RACEVGA.EXE` |  |  |
-| Radix - Beyond the Void | `RADIX.EXE` |  |  |
+| Radix - Beyond the Void | `RADIX.EXE` |  | IRQ 7 |
 | Rampage | `RAMPAGE.EXE` |  | EGA |
-| Rampart | `RAMPART.EXE` |  |  |
+| Rampart | `RAMPART.EXE` |  | IRQ 7 |
 | Raptor - Call Of The Shadows | `RAP.EXE` | `SETUP.EXE` | General MIDI |
-| Ravenloft: Stone Prophet | `PROPHET\SP.EXE` | `PROPHET\SOUND_PM.EXE` | General MIDI |
-| Ravenloft: Strahd's Possession | `RLOFT\R.EXE` | `RLOFT\SINSTALL.EXE` | General MIDI |
+| Ravenloft: Stone Prophet | `PROPHET\SP.EXE` | `PROPHET\SOUND_PM.EXE` | IRQ 7, General MIDI |
+| Ravenloft: Strahd's Possession | `RLOFT\R.EXE` | `RLOFT\SINSTALL.EXE` | IRQ 7, General MIDI |
 | Rayman | `RAYMAN\RAYMAN.EXE` |  |  |
 | Reach for the Stars - The Conquest of the Galaxy | `RFTS.EXE` |  | EGA |
 | Realm of Thor | `REALM.EXE` |  | 386DX-33 |
 | Realms of Arkania 3: Shadows over Riva | `RIVA.EXE` | `DATA\SETUP.EXE` | 16 MB |
-| Realms of Arkania: Blade of Destiny | `BLADEM.EXE` | `SOUNDSET.EXE` | 486SX-33, EMS 1024 KB, MT-32 |
-| Realms of Arkania: Star Trail | `STAR.EXE` | `SOUND.BAT` | 486SX-33, EMS 1024 KB |
+| Realms of Arkania: Blade of Destiny | `BLADEM.EXE` | `SOUNDSET.EXE` | 486SX-33, EMS 1024 KB, IRQ 7, MT-32 |
+| Realms of Arkania: Star Trail | `STAR.EXE` | `SOUND.BAT` | 486SX-33, EMS 1024 KB, IRQ 5 |
 | Realms Of Chaos | `ROC.EXE` | `SETUP.EXE` | General MIDI |
 | Red Baron | `RB.EXE` | `INST.EXE` |  |
 | Red Storm Rising | `REDSTORM.COM` |  |  |
-| Redneck Rampage | `REDNECK\RR.EXE` |  | 16 MB |
-| Redneck Rampage Rides Again | `RIDES\RA.EXE` |  | 16 MB |
-| Renegade - Battle for Jacob's Star | `RENEGADE\R.EXE` |  |  |
+| Redneck Rampage | `REDNECK\RR.EXE` |  | 16 MB, IRQ 7 |
+| Redneck Rampage Rides Again | `RIDES\RA.EXE` |  | 16 MB, IRQ 7 |
+| Renegade - Battle for Jacob's Star | `RENEGADE\R.EXE` |  | IRQ 7 |
 | Rescue Rover | `ROVER.EXE` |  | EGA |
 | Rescue Rover 2 | `ROVER2.EXE` |  | EGA |
 | Return of the Phantom | `OPERA.COM` |  | EMS |
@@ -880,7 +881,7 @@ A game can be listed more than once, when different releases start differently.
 | Revenge of Thor | `REVENGE.EXE` |  | 386DX-33 |
 | Rick Dangerous | `RICK.COM` |  | No memory manager, EGA |
 | Rise of the Dragon | `DRAGON.EXE` |  |  |
-| Rise of the Triad - The Hunt Begins | `ROTT.EXE` |  |  |
+| Rise of the Triad - The Hunt Begins | `ROTT.EXE` |  | IRQ 7 |
 | Rise of the Triad: Dark War | `ROTT.EXE` | `SETUP.EXE` | General MIDI, Network card |
 | Road Runner | `ROAD.EXE` |  | EGA |
 | RoboCop | `ROBOCOP.EXE` |  | EGA |
@@ -910,14 +911,14 @@ A game can be listed more than once, when different releases start differently.
 | Secret Weapons of the Luftwaffe | `SWOTL.EXE` |  |  |
 | Sega Outrun PC DOS Version | `OUTRUN.EXE` |  | EGA |
 | Sensible World of Soccer | `SWOS\SWS.EXE` |  |  |
-| Serf City - Life is Feudal | `SETT.EXE` |  |  |
+| Serf City - Life is Feudal | `SETT.EXE` |  | IRQ 7 |
 | The Settlers II Gold Edition | `S2.EXE` | `SETUP.EXE` | 16 MB, General MIDI |
 | Seven Cities of Gold | `7CITIES.EXE` |  |  |
 | Shadow Sorcerer | `SS.BAT` |  | 386SX-20, MT-32 |
-| Shadow Warrior | `SW.EXE` | `SETUP.EXE` | Pentium 133, 32 MB, General MIDI, Network card |
-| Shadow Warrior: Twin Dragon | `DRAGON\SW.EXE` | `DRAGON\SETUP.EXE` | Pentium 133, 32 MB, General MIDI, Network card |
+| Shadow Warrior | `SW.EXE` | `SETUP.EXE` | Pentium 133, 32 MB, IRQ 7, General MIDI, Network card |
+| Shadow Warrior: Twin Dragon | `DRAGON\SW.EXE` | `DRAGON\SETUP.EXE` | Pentium 133, 32 MB, IRQ 7, General MIDI, Network card |
 | Shadow Warrior: Twin Dragon | `SW.EXE` | `SETUP.EXE` | Pentium 133, 32 MB, General MIDI, Network card |
-| Shadow Warrior: Wanton Destruction | `SW.EXE` | `SETUP.EXE` | Pentium 133, 32 MB, General MIDI, Network card |
+| Shadow Warrior: Wanton Destruction | `SW.EXE` | `SETUP.EXE` | Pentium 133, 32 MB, IRQ 7, General MIDI, Network card |
 | Shadowgate | `SGATE.EXE` |  | CGA |
 | Shadoworlds | `D:\SW.EXE` |  | EMS 1024 KB, MT-32 |
 | Shanghai II - Dragon's Eye | `DE.EXE` |  |  |
@@ -928,7 +929,7 @@ A game can be listed more than once, when different releases start differently.
 | Shufflepuck Cafe | `SHUFFLE.COM` |  | EGA |
 | Shuttle The Space Flight Simulator | `SHUTTLE.EXE` |  | MT-32 |
 | Sid & Al's Incredible Toons | `TOONS.EXE` |  | EMS 720 KB, MT-32 |
-| Sid Meier's Colonization | `COLONIZE\OPENING.EXE` |  | 386DX-33, 32 MB, EMS 1024 KB |
+| Sid Meier's Colonization | `COLONIZE\OPENING.EXE` |  | 386DX-33, 32 MB, EMS 1024 KB, IRQ 7 |
 | Sid Meier's Covert Action | `COVERT.EXE` |  | 386DX-33, MT-32 |
 | Sid Meier's Railroad Tycoon | `RAILS.BAT` | `INSTALL.EXE` | EGA, MT-32 |
 | Sid Meier's Railroad Tycoon Deluxe | `RRT.EXE` | `INSTALL.EXE` |  |
@@ -940,7 +941,7 @@ A game can be listed more than once, when different releases start differently.
 | SimAnt | `SIMANT.EXE` | `INSTALL.EXE` |  |
 | SimCity | `SIMCITY.EXE` |  |  |
 | SimCity | `SIMCITY.EXE` | `SETTINGS.EXE` |  |
-| SimCity 2000 | `SC2K.EXE` | `INSTALL.EXE` |  |
+| SimCity 2000 | `SC2K.EXE` | `INSTALL.EXE` | IRQ 7 |
 | SimCity 2000 CD-ROM Collection | `SC2000.EXE` | `INSTALL.EXE` |  |
 | SimCity 2000 Special Edition | `SC2K.EXE` | `INSTALL.EXE` | 486SX-33 |
 | SimCity 2000 Urban Renewal Kit | `SCURK.COM` | `INSTALL.EXE` | 486SX-33 |
@@ -957,7 +958,7 @@ A game can be listed more than once, when different releases start differently.
 | Ski or Die | `SKI.EXE` |  |  |
 | The Smurfs | `SMURFS.EXE` |  |  |
 | Snood | `SNOOD.EXE` |  |  |
-| The Software Toolworks' Star Wars Chess | `SWC.EXE` |  | MT-32 |
+| The Software Toolworks' Star Wars Chess | `SWC.EXE` |  | IRQ 7, MT-32 |
 | Sokoban | `SKB.EXE` |  | CGA |
 | Solitile | `SOLITILE.EXE` |  |  |
 | Solitile | `SOLITILE.EXE` |  | EGA |
@@ -982,7 +983,7 @@ A game can be listed more than once, when different releases start differently.
 | Speedball | `EGA.EXE` |  | EGA |
 | Speedball 2 - Brutal Deluxe | `SB2.EXE` |  |  |
 | Spellcross | `SPELCROS.EXE` |  | 16 MB |
-| Spelljammer: Pirates of Realmspace | `SPELLJAM\SJ.EXE` | `SPELLJAM\SOUND.EXE` | 386SX-20, EMS 1024 KB, MT-32 |
+| Spelljammer: Pirates of Realmspace | `SPELLJAM\SJ.EXE` | `SPELLJAM\SOUND.EXE` | 386SX-20, EMS 1024 KB, IRQ 7, MT-32 |
 | Spitfire Ace |  |  | CGA |
 | Spy Hunter | `SPYHUNT.COM` |  | 386SX-20, CGA, Turbo off |
 | SSN-21 Seawolf | `688II.EXE` |  | EMS |
@@ -992,7 +993,7 @@ A game can be listed more than once, when different releases start differently.
 | Star Control III | `SC3.EXE` | `SETSOUND.EXE` | Pentium 75, 32 MB, General MIDI |
 | Star General | `SGDOS.EXE` | `SOUND.EXE` | 16 MB |
 | Star Trek: 25th Anniversary Enhanced CD-ROM | `STARTREK.EXE` | `SETUP.EXE` | EMS 1024 KB |
-| Star Trek The Next Generation - A Final Unity | `STTNG\STTNG.EXE` |  |  |
+| Star Trek The Next Generation - A Final Unity | `STTNG\STTNG.EXE` |  | IRQ 7 |
 | Star Trek TNG Trivia | `NGT1.EXE` |  |  |
 | Star Trek Trivia 1 | `Trek1.exe` |  |  |
 | Star Trek Trivia 10 | `Trek10.exe` |  |  |
@@ -1005,11 +1006,11 @@ A game can be listed more than once, when different releases start differently.
 | Star Trek Trivia 8 | `Trek8.exe` |  |  |
 | Star Trek Trivia 9 | `Trek9.exe` |  |  |
 | Star Wars | `STARWARS.EXE` |  | CGA |
-| Star Wars: Dark Forces | `DARK.EXE` | `SETUP.EXE` |  |
+| Star Wars: Dark Forces | `DARK.EXE` | `SETUP.EXE` | IRQ 7 |
 | Star Wars: TIE Fighter | `TIE.EXE` | `INSTALL.EXE` | EMS 2048 KB, General MIDI |
-| Star Wars: TIE Fighter Collector's CD | `TIE.EXE` | `INSTALL.EXE` | General MIDI, Standard joystick |
+| Star Wars: TIE Fighter Collector's CD | `TIE.EXE` | `INSTALL.EXE` | IRQ 7, General MIDI, Standard joystick |
 | Star Wars: X-Wing | `BWING.EXE` | `INSTALL.EXE` | EMS 1024 KB |
-| Star Wars: X-Wing Collector's CD | `BWING.EXE` | `INSTALL.EXE` | EMS 2500 KB |
+| Star Wars: X-Wing Collector's CD | `BWING.EXE` | `INSTALL.EXE` | EMS 2500 KB, IRQ 7 |
 | Starflight | `PLAY\STARFLT.COM` |  | 386SX-20, CGA, Composite |
 | Starflight | `PLAY\STARFLT.COM` |  | 386SX-20, EGA, Turbo off |
 | Starflight 2 | `SF2.BAT` |  |  |
@@ -1022,17 +1023,17 @@ A game can be listed more than once, when different releases start differently.
 | Street Rod | `SR.EXE` |  |  |
 | Street Rod 2 The Next Generation | `SR.EXE` |  |  |
 | Strife | `STRIFE1.EXE` | `SETUP.EXE` | Network card |
-| Strike Commander | `SC\SCCD.EXE` |  | EMS, No joystick |
-| Striker | `STRIKER.EXE` |  |  |
+| Strike Commander | `SC\SCCD.EXE` |  | EMS, IRQ 7, No joystick |
+| Striker | `STRIKER.EXE` |  | IRQ 7 |
 | Stronghold: Kingdom Simulator | `STRONG.EXE` |  | 386DX-33, MT-32 |
 | S.T.U.N. Runner | `STUN.EXE` |  |  |
 | Stunt Driver | `STUNT.EXE` |  |  |
-| Stunt Island | `STUNT.EXE` | `INSTALL.EXE -S` | MT-32 |
+| Stunt Island | `STUNT.EXE` | `INSTALL.EXE -S` | IRQ 7, MT-32 |
 | Stunt Track Racer | `STUNTEGA.COM` |  | EGA |
 | Stunts | `STUNTS.COM` |  |  |
 | Su-27 Flanker | `SU27DOS.EXE` |  |  |
 | Suburban Commando | `COMMANDO.EXE` |  |  |
-| Subwar 2050 | `SUBWAR\SW.EXE` |  | EMS, MT-32 |
+| Subwar 2050 | `SUBWAR\SW.EXE` |  | EMS, IRQ 7, MT-32 |
 | The Summoning | `SUMMON.COM` | `SETUP.COM` | 386DX-33, MT-32 |
 | Supaplex | `SUPAPLEX.EXE` |  |  |
 | Super C | `PLAY.BAT` |  | 386DX-33, EGA |
@@ -1054,7 +1055,7 @@ A game can be listed more than once, when different releases start differently.
 | Sword of Aragon | `SWORD.EXE` |  | EGA, MT-32 |
 | Syndicate | `MAIN.EXE` |  |  |
 | Syndicate: American Revolt | `MAIN.EXE` |  | 386DX-33 |
-| Syndicate Plus | `SYND.EXE` |  | 386DX-33 |
+| Syndicate Plus | `SYND.EXE` |  | 386DX-33, IRQ 7 |
 | Syndicate Wars | `SWARS\MAIN.EXE` | `SWARS\SETSOUND.EXE` | General MIDI |
 | System Shock | `SSHOCK.EXE` | `INSTALL.EXE` | 32 MB, General MIDI |
 | System Shock (CD) | `SSHOCK\CDSHOCK.EXE` | `SSHOCK\INSTALL.EXE` | 32 MB, General MIDI |
@@ -1073,24 +1074,24 @@ A game can be listed more than once, when different releases start differently.
 | Temple Of Kroz | `TEMPLE.EXE` |  |  |
 | Terminal Velocity | `TV.EXE` | `SETUP.EXE` | Network card |
 | The Terminator | `TERM.EXE` |  |  |
-| The Terminator - Future Shock | `SHOCK.EXE` |  |  |
+| The Terminator - Future Shock | `SHOCK.EXE` |  | IRQ 7 |
 | Terminator 2 - Judgment Day | `TERM.EXE` |  |  |
 | Test Drive | `TD.EXE` |  |  |
 | Test Drive II - The Collection | `TD2EGA.EXE` |  |  |
 | Test Drive III The Passion | `TD3.EXE` |  | MT-32 |
 | Tetris Classic | `TETRISC.EXE` |  |  |
 | Theme Hospital | `HOSPITAL.EXE` | `SOUND\SETSOUND.EXE` | General MIDI, Network card |
-| Theme Park | `GAME\MAIN.EXE` | `CONFIG\MAIN.EXE` | 386DX-33, 16 MB, General MIDI |
+| Theme Park | `GAME\MAIN.EXE` | `CONFIG\MAIN.EXE` | 386DX-33, 16 MB, IRQ 7, General MIDI |
 | Thexder | `THEXDER.COM` |  | No memory manager |
 | Time Commando | `TIMECO.EXE` | `SETSOUND.BAT` | Pentium 75, 32 MB, General MIDI |
 | Titus the Fox - To Marrakech and Back | `FOX.COM` |  |  |
-| Tomb Raider | `TOMBRAID\TOMB.EXE` | `TOMBRAID\SETUP.EXE` | Pentium 75, 16 MB, 3dfx program |
+| Tomb Raider | `TOMBRAID\TOMB.EXE` | `TOMBRAID\SETUP.EXE` | Pentium 75, 16 MB, 3dfx program, IRQ 7 |
 | Tongue of the Fatman | `FATMAN.EXE` |  |  |
 | Toobin' | `TOOBIN.EXE` |  |  |
-| Toonstruck | `MAIN.EXE` | `SETUP.EXE` |  |
+| Toonstruck | `MAIN.EXE` | `SETUP.EXE` | IRQ 7 |
 | Top Gun | `TOPGUN.EXE` |  | CGA |
 | Top Gun Danger Zone | `TGIIPVGA.EXE` |  |  |
-| Top Gun: Fire at Will | `TOPGUN\TOPGUN.EXE` | `TOPGUN\SETUP.EXE` |  |
+| Top Gun: Fire at Will | `TOPGUN\TOPGUN.EXE` | `TOPGUN\SETUP.EXE` | IRQ 7 |
 | Tornado Operation Desert Storm | `D:\TORNADO.CD\AMP\AMP.EXE` |  | 16 MB, Upper memory, MT-32 |
 | Total Carnage | `CARNAGE.EXE` |  | EMS |
 | Tower Toppler | `NEBEGA.EXE` |  | EGA |
@@ -1107,7 +1108,7 @@ A game can be listed more than once, when different releases start differently.
 | Trivia Whiz 4 | `TW4.EXE` |  |  |
 | Trivia Whiz 5 | `TW5.EXE` |  |  |
 | Trolls | `TROLLS.EXE` |  |  |
-| Tunnel B1 | `D:\B1.EXE` |  | 16 MB |
+| Tunnel B1 | `D:\B1.EXE` |  | 16 MB, IRQ 7 |
 | Turbo Out Run | `OUTRUN.COM` |  |  |
 | Twilight - 2000 | `2000.COM` |  |  |
 | Tyrian 2000 | `TYRIAN.EXE` | `SETUP.EXE` | 32 MB, General MIDI |
@@ -1123,17 +1124,17 @@ A game can be listed more than once, when different releases start differently.
 | Ultima II: The Revenge of the Enchantress | `ULTIMAII.EXE` |  | 386SX-20, CGA, Turbo off |
 | Ultima III: Exodus | `ULTIMA.COM` |  | 386SX-20, CGA, Turbo off |
 | Ultima IV: Quest of the Avatar | `ULTIMA.COM` |  | 386SX-20, EGA, Turbo off |
-| Ultima Underworld II | `D:\UW2\UW2.EXE` | `D:\INSTALL2.EXE` | EMS 1024 KB, MT-32 |
+| Ultima Underworld II | `D:\UW2\UW2.EXE` | `D:\INSTALL2.EXE` | EMS 1024 KB, IRQ 7, MT-32 |
 | Ultima Underworld II: Labyrinth of Worlds | `UW2.EXE` | `UWSOUND.EXE` | EMS 1024 KB, MT-32 |
-| Ultima Underworld: The Stygian Abyss | `D:\UW\UW.EXE` |  | EMS 1024 KB, MT-32, No joystick |
+| Ultima Underworld: The Stygian Abyss | `D:\UW\UW.EXE` |  | EMS 1024 KB, IRQ 7, MT-32, No joystick |
 | Ultima Underworld: The Stygian Abyss | `UW.EXE` | `UWSOUND.EXE` | 486SX-33, EMS 1024 KB, MT-32, No joystick |
 | Ultima V: Warriors of Destiny | `ULTIMA.EXE` |  | 386SX-20, EGA |
 | Ultima VI: The False Prophet | `ULTIMA6.EXE` | `INSTALL.EXE` | 386SX-20, MT-32 |
-| Ultima VII - Serpent Isle | `SERPENT.COM` | `INSTALL.EXE` | 486SX-33, MT-32, MS-DOS |
-| Ultima VII: The Black Gate + The Forge of Virtue | `ULTIMA7.COM` | `INSTALL.EXE` | 486SX-33, MT-32, MS-DOS |
+| Ultima VII - Serpent Isle | `SERPENT.COM` | `INSTALL.EXE` | 486SX-33, IRQ 7, MT-32, MS-DOS |
+| Ultima VII: The Black Gate + The Forge of Virtue | `ULTIMA7.COM` | `INSTALL.EXE` | 486SX-33, IRQ 7, MT-32, MS-DOS |
 | Ultima VIII: Pagan | `U8.EXE` | `INSTALL.EXE` | General MIDI |
-| Ultima Worlds of Adventure 2: Martian Dreams | `MARTIAN.EXE` | `INSTALL.EXE` | EMS 1024 KB, MT-32 |
-| The Ultimate DOOM | `DOOM.EXE` | `SETUP.EXE` | General MIDI, Network card |
+| Ultima Worlds of Adventure 2: Martian Dreams | `MARTIAN.EXE` | `INSTALL.EXE` | EMS 1024 KB, IRQ 7, MT-32 |
+| The Ultimate DOOM | `DOOM.EXE` | `SETUP.EXE` | IRQ 7, General MIDI, Network card |
 | Uncharted Waters | `KOEI.COM` |  |  |
 | Uncharted Waters 2 - New Horizons | `KOEI.COM` |  |  |
 | Uninvited | `UNINVITE.EXE` |  | CGA |
@@ -1151,11 +1152,11 @@ A game can be listed more than once, when different releases start differently.
 
 | Game | Program | Setup | Settings |
 | --- | --- | --- | --- |
-| Wacky Wheels | `WW.EXE` | `SETUP.EXE` | Pentium 75, General MIDI |
+| Wacky Wheels | `WW.EXE` | `SETUP.EXE` | Pentium 75, IRQ 7 (some releases), General MIDI |
 | War of the Lance | `WL\START.EXE` |  | 386SX-20, EGA, Turbo off |
 | Warcraft II - Tides of Darkness | `WAR2.EXE` |  | General MIDI, Network card |
-| Warcraft: Orcs and Humans | `WAR.EXE` | `SETUP.EXE` | General MIDI, Network card |
-| Warlords II Deluxe | `WAR2.BAT` | `INSTALL.EXE` | EMS 5120 KB |
+| Warcraft: Orcs and Humans | `WAR.EXE` | `SETUP.EXE` | IRQ 7, General MIDI, Network card |
+| Warlords II Deluxe | `WAR2.BAT` | `INSTALL.EXE` | EMS 5120 KB, IRQ 7 |
 | Wasteland | `WL.EXE` |  | 486SX-33, EGA |
 | Waxworks | `RUNVGA.EXE` | `SETUP.EXE` | 386DX-33, MT-32 |
 | Waxworks | `RUNVGA.EXE` | `SETUP.EXE` | MT-32 |
@@ -1175,7 +1176,7 @@ A game can be listed more than once, when different releases start differently.
 | Will Harvey's Zany Golf | `ZANY.COM` |  | EGA |
 | Williams Arcade Classics | `ARCADE.EXE` |  |  |
 | Wing Commander | `WC.EXE` |  | 386SX-20, EMS 1024 KB, MT-32, Standard joystick |
-| Wing Commander Armada | `ARMADA\ARMADA.EXE` |  | EMS |
+| Wing Commander Armada | `ARMADA\ARMADA.EXE` |  | EMS, IRQ 7 |
 | Wing Commander II - Special Operations 1 | `SO1.EXE` | `INSTALL1.EXE` | 386DX-33, EMS 1024 KB, MT-32 |
 | Wing Commander II - Special Operations 2 | `SO2.EXE` | `INSTALL2.EXE` | 386DX-33, EMS 1024 KB, MT-32 |
 | Wing Commander II - Vengeance of the Kilrathi | `WC2.EXE` | `INSTALL.EXE` | 386DX-33, EMS 1024 KB, MT-32 |
@@ -1186,13 +1187,13 @@ A game can be listed more than once, when different releases start differently.
 | Wing Commander: Privateer - Righteous Fire | `PRIV.EXE` |  | EMS 1024 KB, General MIDI |
 | Wing Commander: The Secret Missions 2 - Crusade | `SM2.EXE` |  | 386SX-20, EMS 1024 KB, MT-32, Standard joystick |
 | Wings of Fury | `WOFE.EXE` |  |  |
-| Wings of Glory | `WINGS\WG.EXE` |  | EMS |
-| Wingstar | `WINGSTAR\WINGSTAR.EXE` | `WINGSTAR\SETUP.EXE` |  |
+| Wings of Glory | `WINGS\WG.EXE` |  | EMS, IRQ 7 |
+| Wingstar | `WINGSTAR\WINGSTAR.EXE` | `WINGSTAR\SETUP.EXE` | IRQ 7 |
 | Winter Games | `WINTER.COM` |  |  |
-| Witchaven | `WH.EXE` | `SETUP.EXE` | General MIDI |
-| Witchaven (Enhanced) | `EGWH1.EXE` | `EGSETUP.EXE` | General MIDI |
-| Witchaven II: Blood Vengeance | `WH2.EXE` | `SETUP.EXE` | General MIDI |
-| Witchaven II: Blood Vengeance (Enhanced) | `EGWH2.EXE` | `EGSETUP.EXE` | General MIDI |
+| Witchaven | `WH.EXE` | `SETUP.EXE` | IRQ 7, General MIDI |
+| Witchaven (Enhanced) | `EGWH1.EXE` | `EGSETUP.EXE` | IRQ 7, General MIDI |
+| Witchaven II: Blood Vengeance | `WH2.EXE` | `SETUP.EXE` | IRQ 7, General MIDI |
+| Witchaven II: Blood Vengeance (Enhanced) | `EGWH2.EXE` | `EGSETUP.EXE` | IRQ 7, General MIDI |
 | Wizardry 6: Bane of the Cosmic Forge | `WROOT.EXE` |  | EGA |
 | Wizardry: Proving Grounds of the Mad Overlord | `WIZDOS.COM` |  |  |
 | Wizardry V - Heart of the Maelstrom | `WIZDOS.COM` |  | CGA |
@@ -1213,7 +1214,7 @@ A game can be listed more than once, when different releases start differently.
 | World Circuit | `GP.EXE` |  |  |
 | World Class Leader Board | `GOLF.EXE` |  |  |
 | World Games | `WORLD.COM` |  | CGA |
-| World Rally Fever - Born on the Road | `RALLY.EXE` |  |  |
+| World Rally Fever - Born on the Road | `RALLY.EXE` |  | IRQ 7 |
 | Worlds of Ultima: The Savage Empire | `SAVAGE.EXE` | `INSTALL.EXE` | MT-32 |
 | Worms United | `WORMS.BAT` |  | 486SX-33 |
 | WWF WrestleMania - The Arcade Game | `ACCLAIM\WMANIA\WWF4.EXE` |  |  |
@@ -1223,13 +1224,13 @@ A game can be listed more than once, when different releases start differently.
 | Game | Program | Setup | Settings |
 | --- | --- | --- | --- |
 | Xargon Trilogy | `XARGON.BAT` |  |  |
-| X-COM: Apocalypse | `XCOMAPOC.EXE` | `SETUP.EXE` | Pentium 75, General MIDI |
-| X-COM: Terror from the Deep | `TERROR.COM` | `SETUP.EXE` | 486SX-33 |
-| X-COM: UFO Defense | `GO.BAT` | `SETUP.EXE` | 486SX-33, General MIDI |
-| X-COM: UFO Defense | `UFO.BAT` | `SETUP.EXE` | MT-32 |
+| X-COM: Apocalypse | `XCOMAPOC.EXE` | `SETUP.EXE` | Pentium 75, IRQ 7, General MIDI |
+| X-COM: Terror from the Deep | `TERROR.COM` | `SETUP.EXE` | 486SX-33, IRQ 7 |
+| X-COM: UFO Defense | `GO.BAT` | `SETUP.EXE` | 486SX-33, IRQ 7, General MIDI |
+| X-COM: UFO Defense | `UFO.BAT` | `SETUP.EXE` | IRQ 7, MT-32 |
 | Xenon 2 - Megablast | `XENON2.EXE` |  |  |
 | XenoPhage - Alien Bloodsport | `XPR.BAT` | `SETUP.BAT` | General MIDI |
-| XF5700 Mantis Experimental Fighter | `MANTIS.COM` |  |  |
+| XF5700 Mantis Experimental Fighter | `MANTIS.COM` |  | IRQ 7 |
 | Xmas Lemmings | `LEMMINGS.EXE` |  |  |
 
 ### Y

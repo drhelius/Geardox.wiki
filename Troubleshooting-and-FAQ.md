@@ -28,9 +28,11 @@ The program isn't in the current folder, or its name is different. Type `DIR` to
 
 ### The game has no sound, or freezes when it plays sound
 
-Run the game's setup, and choose these: **Sound Blaster 16**, port 220, IRQ 5, DMA 1, and high DMA 5 if it asks. Use **Game → Boot To → Setup** when Geardox knows the setup program, or run it from the DOS prompt. See [Playing Games](Playing-Games#boot-to).
+Check the Sound Blaster IRQ and DMA, even if music plays. A mismatch can leave speech and sound effects silent. With the game open, look under **Emulator → Machine → Sound Card**. The defaults are IRQ 5 and DMA 1. The [game database](Game-Database) selects IRQ 7 for some releases.
 
-If the game only offers IRQ 7, set the Sound Blaster to IRQ 7 in **Emulator → Machine → Sound Card → IRQ**, and reset. A descriptor does the same with `irq = 7` under `[sound]`.
+Choose **Game → Boot To → Setup**, or run the game's setup program from the DOS prompt. Select the same card, IRQ and DMA you saw in Geardox. Use port 220 and, for a Sound Blaster 16, high DMA 5 if asked. See [Playing Games](Playing-Games#boot-to).
+
+You can also keep the game's saved setup and change the IRQ or DMA in Geardox to match. Reset the emulator after changing these settings. Geardox remembers them for this game. In a [game descriptor](Game-Descriptors), use `irq = 7` under `[sound]` for a game set up for IRQ 7.
 
 ### There is no MIDI music
 

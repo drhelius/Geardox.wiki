@@ -60,7 +60,7 @@ Many games need their setup program run once, to choose a sound card. **Game →
 
 When the setup program ends, you are back at the DOS prompt. Choose **Boot To → Game** to start the game with the choices you saved.
 
-With the default sound settings, choose these in the game's setup: **Sound Blaster 16**, port `220`, IRQ `5`, DMA `1`, and high DMA `5` if it asks.
+For Sound Blaster games, match the card, IRQ and DMA shown in **Emulator → Machine → Sound Card** while the game is open. The defaults are **Sound Blaster 16**, port `220`, IRQ `5`, DMA `1` and high DMA `5`. Some releases in the [game database](Game-Database) use IRQ `7`.
 
 ## When the Game Quits
 

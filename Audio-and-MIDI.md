@@ -76,6 +76,8 @@ Put it in one of these places, or choose a file with **Custom Location** in **Au
 
 Geardox looks in these places in order, and uses the first sound bank by name in the first place that has one.
 
+To use a different ROM folder or sound bank for one game, set `mt32_rom_dir` or `gm_soundfont_file` under `[sound]` in its descriptor. See [Synth Files for One Game](Game-Descriptor-Reference#synth-files-for-one-game).
+
 ### How the Built-in Synths Play
 
 With the files in place, MT-32 and General MIDI games play with no setup.

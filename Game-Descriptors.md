@@ -45,9 +45,9 @@ Geardox creates the DOS folder for you. Use a short DOS name such as `C:\ORION`,
 
 ### Paths on Your Computer
 
-Paths in `source`, and the disk images under `[drives]`, start from the descriptor's folder. For example, `source = Orion` in `Games/Orion.gdox` points to `Games/Orion`.
+Relative paths in `source`, `[drives]`, `mt32_rom_dir` and `gm_soundfont_file` start from the descriptor's folder. For example, `source = Orion` in `Games/Orion.gdox` points to `Games/Orion`.
 
-If the descriptor is inside a ZIP, these paths start from the folder that holds the ZIP. For floppy and CD images, Geardox also looks inside the game's ZIP when it can't find the file outside it.
+If the descriptor is inside a ZIP, these paths start from the folder that holds the ZIP. For floppy and CD images, MT-32 ROM folders and SoundFont files, Geardox also looks inside the game's ZIP if it can't find them outside it. Use `mt32_rom_dir = .` for ROMs at the top of the game's ZIP.
 
 Write paths with spaces as they are, without quotes.
 

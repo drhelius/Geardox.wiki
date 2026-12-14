@@ -161,6 +161,8 @@ Notes:
 | `midi_out` | `builtin` plays the music on Geardox's built-in MT-32 or General MIDI synth.<br>`external` sends it to the external MIDI port you set up. | Your output setting, or `external` when `midi_port` is set |
 | `midi_port` | The name of a MIDI port on your computer, such as `SC-55`, on the desktop app. | The port set up for the chosen synth |
 | `mt32_model` | `auto` prefers CM-32L ROMs when you have them, and then MT-32 ROMs.<br>`mt32_old` uses the ROMs of the first MT-32 (1.0x).<br>`mt32_new` uses the ROMs of the later MT-32 (2.0x).<br>`cm32l` uses the CM-32L ROMs, which add sound effects. | Your setting (`auto`) |
+| `mt32_rom_dir` | A folder containing the control and PCM ROMs for the built-in MT-32 synth. `mt32_model` selects a model from that folder. | Your MT-32 ROM location |
+| `gm_soundfont_file` | A SoundFont file (`.sf2` or `.sf3`) for the built-in General MIDI synth. | Your General MIDI sound bank |
 
 The Sound Blaster uses port 220. The Sound Blaster 16 also uses high DMA 5. The MPU-401 uses port 330. With the Sound Blaster 16, it shares the card's IRQ. With the other sound cards, it uses IRQ 2 (9).
 
@@ -174,6 +176,18 @@ Automatic MIDI detection starts on General MIDI, and switches to the MT-32 when 
 - To share a descriptor between computers, use `midi_out` without `midi_port`.
 
 In RetroArch, a descriptor with `midi_port` and no `midi_out` still selects the external output, and RetroArch always uses its own MIDI port. See [Audio and MIDI](Audio-and-MIDI).
+
+### Synth Files for One Game
+
+On the desktop and in RetroArch, you can choose either or both locations for one game.
+
+```ini
+[sound]
+mt32_rom_dir = ../ROMs/MT-32
+gm_soundfont_file = ../SoundFonts/GeneralUser GS.sf2
+```
+
+Use a full path or a [path relative to the descriptor](Game-Descriptors#paths-on-your-computer). If Geardox can't use a folder or file, it warns you and tries the usual location for that synth. These settings leave MIDI detection and external ports unchanged.
 
 ### Volumes
 

@@ -262,7 +262,7 @@ The core keeps the key changes in `geardox/Key Maps`, in the save directory:
 - **Built-in Synth**, the default, plays it inside the core. MT-32 music needs MT-32 ROMs in `geardox/mt32` in the system directory, or in the system directory itself. General MIDI music needs a sound bank in `geardox/soundfonts`. When only one of them is there, it plays both kinds of music. When neither is, the core tells you what to add.
 - **External Port** sends the music to RetroArch's MIDI output. Turn it on, and choose the port, in RetroArch's **Settings → Audio → MIDI**.
 
-See [Audio and MIDI](Audio-and-MIDI#midi-music).
+To choose a different ROM folder or SoundFont for one game, set `mt32_rom_dir` or `gm_soundfont_file` in its descriptor. See [Synth Files for One Game](Game-Descriptor-Reference#synth-files-for-one-game) and [Audio and MIDI](Audio-and-MIDI#midi-music).
 
 ## Netplay
 

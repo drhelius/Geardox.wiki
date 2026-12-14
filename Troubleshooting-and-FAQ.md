@@ -124,7 +124,7 @@ A state saved by an older version of Geardox may not load. Continue from the gam
 
 ### The hotkeys don't work
 
-Game Focus is on, as the window title says. Press `Ctrl+F10` to leave it. See [Keyboard](Keyboard#game-focus).
+If the window title shows Game Focus, press `Ctrl+F10` (`Cmd+F10` on macOS) to leave it. If only one shortcut fails, check for a [system keyboard shortcut](Keyboard#system-keyboard-shortcuts) that uses the same keys.
 
 ### The keyboard types the wrong characters
 
@@ -132,7 +132,9 @@ DOS expects a United States keyboard. Choose your layout in **DOS → Keyboard L
 
 ### A game needs keys that Geardox uses as hotkeys
 
-Turn on Game Focus with `Ctrl+F10`. The game then gets every key combination, except a few. See [Keyboard](Keyboard#game-focus).
+Turn on **Input → Game Focus** with `Ctrl+F10` (`Cmd+F10` on macOS). If the game needs one of the [hotkeys that stay active](Keyboard#game-focus), change it in **Emulator → Hotkeys**.
+
+If a key works on its own but fails while you hold `Ctrl`, check for [system keyboard shortcuts](Keyboard#system-keyboard-shortcuts).
 
 ### The mouse stops at the edge of the window
 

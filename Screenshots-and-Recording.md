@@ -10,7 +10,7 @@ Geardox can save screenshots, record videos with sound, and record the music of 
 
 ## Video Recording
 
-**Geardox → Video Recording → Start Recording** (`Ctrl+Shift+V`) records a video with sound. Press the same hotkey again, or use **Stop Recording**, to stop. **Start Recording As...** asks for a file name first. The menu bar shows **REC VIDEO** while a recording runs.
+**Geardox → Video Recording → Start Recording** (`Ctrl+Shift+C`, or `Cmd+Shift+C` on macOS) records a video with sound. Press the same hotkey again, or use **Stop Recording**, to stop. **Start Recording As...** asks for a file name first. The menu bar shows **REC VIDEO** while a recording runs.
 
 The videos are AVI files with stereo sound at 44.1 kHz. They are named and placed like screenshots, in the `Video Recordings` folder.
 

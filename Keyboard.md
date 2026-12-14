@@ -2,7 +2,7 @@ Geardox gives your keyboard to the PC. This page explains which keys Geardox kee
 
 ## Keys Go to the PC
 
-While the Geardox window has the focus, and no menu or dialog is open, every key you press goes to the PC, including combinations such as `Ctrl+C` that DOS programs use.
+When the Geardox window has focus and no menu or dialog is open, Geardox sends the keys it receives to the PC, including combinations such as `Ctrl+C` that DOS programs use.
 
 Geardox keeps only its **hotkeys**, its own shortcuts. They use `Ctrl+Shift`, `Ctrl` with a function key or a digit, and `Alt+Enter`.
 
@@ -30,7 +30,8 @@ These are the default hotkeys:
 | `Ctrl+Shift+L` | Load state |
 | `Ctrl+1` to `Ctrl+5` | Choose the save state slot |
 | `Ctrl+Shift+X` | Screenshot |
-| `Ctrl+Shift+V` | Video recording |
+| `Ctrl+Shift+V` | Paste as Keystrokes |
+| `Ctrl+Shift+C` | Video recording |
 | `Ctrl+Shift+U` | Mute all audio |
 | `Ctrl+Shift+O` | Insert a CD-ROM image |
 | `Ctrl+Shift+M` | Show the menu in fullscreen |
@@ -57,23 +58,33 @@ Going fullscreen with `Alt+Enter` captures the mouse too, when the PC has a mous
 
 ## Game Focus
 
-Some games use `Ctrl` and function key combinations of their own, such as `Ctrl+F1`. Normally, Geardox would take them as hotkeys.
-
-**Input → Game Focus** (`Ctrl+F10`) solves this. It locks the mouse, when the PC has one, and turns off every keyboard hotkey except these:
+If a game uses a Geardox hotkey such as `Ctrl+F11`, turn on **Input → Game Focus** (`Ctrl+F10`, or `Cmd+F10` on macOS). Game Focus locks the mouse if the PC has one. Only these Geardox keyboard hotkeys stay active.
 
 - `Ctrl+F10`, to leave Game Focus.
 - `Alt+Enter`, for fullscreen.
 - `Ctrl+F1` and `Ctrl+F2`, for the keyboard mapper.
 
-All other combinations then reach the game. Gamepad shortcuts keep working.
+If the game needs one of these combinations, change it in **Emulator → Hotkeys**. Gamepad shortcuts keep working.
 
 Press `Ctrl+F10` again to leave Game Focus. In fullscreen, you go back to the captured mouse. The window title shows whether Game Focus or Capture Mouse is on.
 
 Switching to another window, opening a menu or leaving fullscreen releases both.
 
+### System Keyboard Shortcuts
+
+Your operating system can intercept a key combination before it reaches Geardox, even with Game Focus on. For example, if you hold `Ctrl` to fire and press an arrow key to move, macOS may switch desktops instead.
+
+On macOS, open **System Settings → Keyboard → Keyboard Shortcuts** and check these categories.
+
+- **Keyboard** for `Ctrl+F1` and other function key shortcuts.
+- **Mission Control** for `Ctrl` with the arrow keys.
+- **Input Sources** for `Ctrl+Space`.
+
+Disable or reassign any shortcut that conflicts with the game.
+
 ## Paste as Keystrokes
 
-**Input → Keyboard → Paste as Keystrokes** types the text in your clipboard on the PC's keyboard, as if you typed it. It uses the keys of a United States keyboard, so with another DOS keyboard layout, some characters may come out differently. Characters that the PC keyboard can't type are skipped. Text longer than 4096 characters isn't pasted.
+**Input → Keyboard → Paste as Keystrokes** (`Ctrl+Shift+V`, or `Cmd+Shift+V` on macOS) types the text in your clipboard on the PC's keyboard, as if you typed it. It uses the keys of a United States keyboard, so with another DOS keyboard layout, some characters may come out differently. Characters that the PC keyboard can't type are skipped. Text longer than 4096 characters isn't pasted.
 
 While it types, the item becomes **Stop Pasting**.
 

@@ -1,5 +1,19 @@
 The **Video** menu controls how the PC's picture is shown in the window: its size and shape, the sync with your monitor, and its colors. It also adds effects, such as the scanlines of a CRT, through shaders, small programs that process the picture as it is drawn.
 
+## Video Settings for One Game
+
+Add a `[video]` section to the game's [descriptor](Game-Descriptor-Reference#video). For example, these settings keep a 4:3 picture, fill the window height and apply CRT Lottes to the game's original pixels.
+
+```ini
+[video]
+aspect_ratio = 4:3
+native_resolution = on
+scale = height
+shader = crt_lottes.gshader
+```
+
+Use `scale = 3` for a fixed 3× picture or `shader = off` for Pixel Perfect. When the game closes, your usual settings return.
+
 ## Window and Fullscreen
 
 - **Full Screen** switches to fullscreen. The hotkey is `Alt+Enter`.

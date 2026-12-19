@@ -18,6 +18,14 @@ You can save and load states while the PC is on. **Slot** shows the date and tim
 
 The slots belong to what is open. Each game has five of its own, and so does each disc or disk image opened without a game. A game's files are named after its folder in Save Files, as in `<name>.<id>.state1` to `<name>.<id>.state5`. An image's are named after the image without its extension, as in `<name>.state1`. Images with the same name share their slots, when their states go to the same folder. With nothing open, the files are `PC.state1` to `PC.state5`.
 
+### Automatic States
+
+**Game → Auto Save State** saves a separate state when you close a running game. **Game → Auto Load State** resumes from that state the next time you open the game. Both are off by default. Loading an older state can overwrite newer in-game saves.
+
+The automatic state uses `.state0`. It leaves the five manual slots free. Choosing a state on the command line takes priority. Setup, DOS prompt and debug launches skip automatic states.
+
+To choose a folder or turn these options on or off for one game, set `save_states_dir`, `auto_save_state` and `auto_load_state` in [`[game]`](Game-Descriptor-Reference#game).
+
 ### Files
 
 **Savestates → Save As...** writes a file of your choosing, with the `.state` extension. **Load From...** loads a `.state` file, or a slot file, `.state1` to `.state5`.

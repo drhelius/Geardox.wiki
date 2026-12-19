@@ -60,7 +60,7 @@ Games work as on the desktop app. The core reads a game's folder where it is, an
 
 The core hides the machine options that the game's descriptor sets, and shows them again when the game ends.
 
-In a descriptor, `on_exit = poweroff` and `on_exit = quit` both close the content. The `[pad1]` and `[pad2]` sections, and the volume and mute keys, are for the desktop app only.
+In a descriptor, `on_exit = poweroff` and `on_exit = quit` both close the content. The core uses `write_back`, `aspect_ratio`, `native_resolution`, `mouse_sensitivity` and each gamepad's `mouse_speed` and `mouse_dead_zone`. RetroArch handles save states, captures, scaling and shaders. The remaining `[pad1]` and `[pad2]` keys and the volume and mute keys apply to the desktop app only.
 
 ## DOS
 

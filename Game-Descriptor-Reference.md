@@ -19,10 +19,11 @@ On the desktop app, the changes you save for a game in the menus win over the de
 | Section | What it sets |
 | --- | --- |
 | [`[geardox]`](#geardox) | The format of the file |
-| [`[game]`](#game) | The game's name, files and free disk space |
+| [`[game]`](#game) | The game's files, saves and recording folders |
 | [`[run]`](#run) | The program that starts, the setup program and what happens on exit |
 | [`[drives]`](#drives) | CDs, floppies and extra hard disks |
 | [`[machine]`](#machine) | The PC model, processor, memory, drives and video |
+| [`[video]`](#video) | Picture shape, resolution, scale and shader |
 | [`[sound]`](#sound) | Sound cards, MIDI and volumes |
 | [`[network]`](#network) | The network card and the serial ports |
 | [`[input]`](#input) | The emulated mouse and joystick |
@@ -38,7 +39,7 @@ On the desktop app, the changes you save for a game in the menus win over the de
 - Letter case doesn't matter in section names, keys and choices such as `on` or `sb16`.
 - Write paths without quotes. See [Game Descriptors](Game-Descriptors#where-the-game-is-and-where-it-goes) for how paths are read.
 - Spaces at the ends of a value are removed. Spaces inside it are kept. Use commas to list disk images.
-- Leave a setting out to use its default. Only `ems_frame`, `cga_output` and `mt32_model` have an `auto` choice.
+- Leave a setting out to use its default.
 - A comment is a line of its own that starts with `;` or `#`. Text after a value on the same line becomes part of the value. In `[config_sys]` and `[autoexec]`, use `REM` for comments.
 - Save the file as plain UTF-8 text, with Windows or Unix line endings. The largest file allowed is 64 KB.
 
@@ -67,6 +68,16 @@ Invalid key and gamepad changes are handled differently. See [`[keys]`](#keys) a
 | `source` | A folder, a ZIP, or a folder inside a ZIP such as `Collection.zip/ORION`, holds the game's files. A [hard disk image](Game-Descriptors#a-hard-disk-image-as-c) becomes the whole C: drive. | The folder or ZIP that holds the descriptor |
 | `folder` | `C:\` puts the game's files at the top of C:. A path such as `C:\GAMES\ORION` puts them in a DOS folder of their own. | Required for a folder or ZIP |
 | `free_mb` | `16` to `1024` is the free space, in MB, left on the C: drive that Geardox builds. | `64` |
+| `write_back` | `folder` writes the game's changes back to its folder when possible.<br>`saves` keeps them in the game's folder in Save Files. | Your setting (`folder` on desktop, `saves` in RetroArch) |
+| `save_states_dir` | The folder for the five manual slots and the automatic state. | Your Save States folder |
+| `screenshots_dir` | The folder for automatically named screenshots. | Your Screenshots folder |
+| `video_recording_dir` | The folder for automatically named video recordings. | Your Video Recordings folder |
+| `auto_save_state` | `on` saves a separate state when you close a running game.<br>`off` leaves the previous automatic state alone. | Your setting (`off`) |
+| `auto_load_state` | `on` resumes from a compatible automatic state when you open the game.<br>`off` starts the game normally. | Your setting (`off`) |
+
+The three output folders and the two automatic state settings apply to the desktop app. You can use full paths or paths relative to the descriptor. For a descriptor inside a ZIP, paths start beside the ZIP. Choosing a new folder leaves existing files where they are. When you choose a file yourself, Geardox uses that location.
+
+`write_back = folder` still uses Save Files for ZIPs, read-only folders and games that keep files off C: or use their own folder as a CD. See [Game Saves](Game-Saves).
 
 Rules for `folder`:
 
@@ -140,6 +151,7 @@ On the desktop app, most of these settings are also in **Emulator → Machine**.
 | `video` | `cga` is the IBM CGA.<br>`ega` is the IBM EGA.<br>`vga` is VGA.<br>`gd5428` is the Cirrus Logic GD5428 SVGA on ISA.<br>`gd5428_vlb` is the GD5428 on VL-Bus, on a 486.<br>`gd5446` is the Cirrus Logic GD5446 SVGA on PCI, on a Pentium. | Your setting (`gd5428` on a 386, `gd5428_vlb` on a 486, `gd5446` on a Pentium) |
 | `cga_output` | `auto` shows composite colors for 640×200 with the color burst on, and RGB otherwise.<br>`rgb` is an RGB monitor.<br>`composite` is a composite monitor. | Your setting (`auto`) |
 | `voodoo` | `on` adds a 3dfx Voodoo Graphics card, on a Pentium.<br>`off` leaves it out. | Your setting (`off`) |
+| `glide_driver_file` | A `GLIDE2X.OVL` file to supply when the Voodoo card is on and the game needs a driver. | Your imported [3dfx driver](3dfx-Voodoo) |
 
 Notes:
 
@@ -147,6 +159,17 @@ Notes:
 - The 486DX2, the 486DX4 and the Pentiums have the FPU built in.
 - `drive_timing` doesn't change the transfer rate, which stays at the drive's normal speed.
 - If the model lacks the bus of the video card you ask for, Geardox uses `gd5428`.
+
+## `[video]`
+
+| Key | Values and effects | Default |
+| --- | --- | --- |
+| `aspect_ratio` | `1:1` uses square pixels.<br>`4:3`, `16:9` or `16:10` sets the shape of the picture. | Your setting (`4:3`) |
+| `native_resolution` | `on` outputs one pixel per game pixel.<br>`off` keeps the repeated pixels and lines of zoomed modes. | Your setting (`on`) |
+| `scale` | `auto` uses the largest whole multiple that fits the window, at least 1×.<br>`1` to `20` sets a fixed multiple.<br>`height` fills the window height and keeps the aspect ratio.<br>`stretch` fills the window in both directions and ignores the aspect ratio. | Your setting (`auto`) |
+| `shader` | `off` selects Pixel Perfect.<br>A preset file name such as `crt_lottes.gshader` selects that preset from the app's `shaders` folder. | Your shader (Pixel Perfect) |
+
+`scale` and `shader` apply to the desktop app. Scaling changes the picture inside the window. Shader variants and parameters stay with the preset. If the preset can't load, Geardox warns you and keeps your current shader. See [Video and Shaders](Video-and-Shaders).
 
 ## `[sound]`
 
@@ -156,6 +179,7 @@ Notes:
 | `irq` | `5` or `7` is the Sound Blaster's IRQ. | Your setting (`5`) |
 | `dma` | `1` or `3` is the Sound Blaster's 8-bit DMA channel. | Your setting (`1`) |
 | `gus` | `on` adds a Gravis UltraSound at port 240.<br>`off` leaves it out. | Your setting (`off`) |
+| `gus_software_file` | An `UltraSound.zip` created by Geardox's importer, used when the UltraSound is on. | Your imported [UltraSound software](Gravis-UltraSound) |
 | `mpu` | `on` turns on the MPU-401 with its intelligent mode, which some MT-32 games need.<br>`uart` turns on the MPU-401 in UART mode only.<br>`off` leaves out the MIDI port. | Your setting (`on`) |
 | `midi` | `gm` uses the General MIDI output, also for GS and XG music.<br>`mt32` uses the Roland MT-32 output. | Your setting (Auto) on the desktop app, automatic detection in RetroArch |
 | `midi_out` | `builtin` plays the music on Geardox's built-in MT-32 or General MIDI synth.<br>`external` sends it to the external MIDI port you set up. | Your output setting, or `external` when `midi_port` is set |
@@ -163,6 +187,8 @@ Notes:
 | `mt32_model` | `auto` prefers CM-32L ROMs when you have them, and then MT-32 ROMs.<br>`mt32_old` uses the ROMs of the first MT-32 (1.0x).<br>`mt32_new` uses the ROMs of the later MT-32 (2.0x).<br>`cm32l` uses the CM-32L ROMs, which add sound effects. | Your setting (`auto`) |
 | `mt32_rom_dir` | A folder containing the control and PCM ROMs for the built-in MT-32 synth. `mt32_model` selects a model from that folder. | Your MT-32 ROM location |
 | `gm_soundfont_file` | A SoundFont file (`.sf2` or `.sf3`) for the built-in General MIDI synth. | Your General MIDI sound bank |
+
+`gus_software_file` and `glide_driver_file` apply when Geardox builds C: from a folder or ZIP. If a file can't be used, Geardox warns you and tries the corresponding system import. The two keys leave the card settings unchanged.
 
 The Sound Blaster uses port 220. The Sound Blaster 16 also uses high DMA 5. The MPU-401 uses port 330. With the Sound Blaster 16, it shares the card's IRQ. With the other sound cards, it uses IRQ 2 (9).
 
@@ -236,6 +262,7 @@ Some choices clash with other devices:
 | Key | Values and effects | Default |
 | --- | --- | --- |
 | `mouse` | `none` leaves out the mouse, and its DOS driver.<br>`ps2` is a PS/2 mouse.<br>`serial` is a serial mouse on COM1. | Your setting (`ps2`) |
+| `mouse_sensitivity` | `1` to `15` controls how far the PC mouse moves for each movement of your mouse. Higher values move it farther. | Your setting (`7`) |
 | `joystick` | `none` leaves out the joystick.<br>`standard` is a joystick with two buttons.<br>`gamepad` is a Gravis GamePad.<br>`flightstick` is a CH FlightStick Pro. | Your setting (`none`) |
 
 To drive the joystick with your first gamepad, set `use = joystick` under `[pad1]`. See [Gamepads, Joysticks and Mouse](Gamepads-Joysticks-and-Mouse).
@@ -293,7 +320,11 @@ On the desktop app, these sections set the buttons of your first and second game
 | --- | --- | --- |
 | `use` | `keys` drives the PC's keyboard and mouse.<br>`joystick` drives the PC's joystick, in `[pad1]` only.<br>`off` turns off the second gamepad, in `[pad2]` only. | Your setting (`keys`) |
 | `mouse` | `off` doesn't move the mouse.<br>`left_stick`, `right_stick` or `dpad` moves the mouse with that control, which then presses no keys. | Your setting (`left_stick`) |
+| `mouse_speed` | `1` to `15` sets how fast the gamepad moves the mouse. Higher values move it faster. | Your setting (`5`) |
+| `mouse_dead_zone` | `0` to `50` sets the percentage of stick travel around the center that the mouse ignores. | Your setting (`15`) |
 | A button name | A PC key name presses that key.<br>`mouse_left`, `mouse_right` or `mouse_middle` presses that mouse button.<br>`none` leaves the button unused. | Your setting for that button |
+
+In RetroArch, `mouse_speed` and `mouse_dead_zone` apply to a port set to **Keyboard and Mouse**. The other gamepad settings in these sections apply to the desktop app.
 
 Button names follow the Xbox controller:
 

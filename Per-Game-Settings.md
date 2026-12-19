@@ -11,12 +11,14 @@ While a game is open, some menus change for that game only. Geardox confirms eac
 - **Emulator → Machine**, except **BIOS Boot Menu** and **CPU Dynarec**, which apply to everything. **CD-ROM Drive** can't change while a game is open. See [Machine Settings](Machine-Settings).
 - **Video → CGA Output**.
 - **Input → Emulated Joystick**.
-- In **Input → Host Gamepad 1** and **Host Gamepad 2**: **Use As**, **Key Mapping** and **Mouse → Move Mouse With**. The mouse speed, the dead zones, the joystick buttons and the gamepad shortcuts apply to every game.
+- In **Input → Host Gamepad 1** and **Host Gamepad 2**: **Use As**, **Key Mapping** and **Mouse → Move Mouse With**. The joystick buttons and gamepad shortcuts apply to every game.
 - **Audio → MIDI Out → Game Music**, and **Audio → Built-in Synths → MT-32 → Model**.
 - The volume and mute of each source in **Audio**. **Mute All Audio** applies to every game.
 - The DOS chosen in **DOS → Game**.
 
 The game's key changes are kept per game too, in a file of their own. See [Keyboard Mapper](Keyboard-Mapper).
+
+A [descriptor](Game-Descriptor-Reference) can also set the mouse sensitivity, gamepad mouse speed and dead zone, video options, output folders, automatic states and where game saves go. These choices apply while the game is open. To change one that is grayed out, edit or remove that key in the descriptor and reopen the game.
 
 ## Where a Setting Comes From
 

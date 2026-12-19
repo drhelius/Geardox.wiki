@@ -45,11 +45,25 @@ Geardox creates the DOS folder for you. Use a short DOS name such as `C:\ORION`,
 
 ### Paths on Your Computer
 
-Relative paths in `source`, `[drives]`, `mt32_rom_dir` and `gm_soundfont_file` start from the descriptor's folder. For example, `source = Orion` in `Games/Orion.gdox` points to `Games/Orion`.
+Relative paths for the game source, drives, output folders, sound files and Glide driver start from the descriptor's folder. For example, `source = Orion` in `Games/Orion.gdox` points to `Games/Orion`.
 
-If the descriptor is inside a ZIP, these paths start from the folder that holds the ZIP. For floppy and CD images, MT-32 ROM folders and SoundFont files, Geardox also looks inside the game's ZIP if it can't find them outside it. Use `mt32_rom_dir = .` for ROMs at the top of the game's ZIP.
+If the descriptor is inside a ZIP, these paths start from the folder that holds the ZIP. For floppy and CD images, MT-32 ROM folders, SoundFonts, UltraSound imports and Glide drivers, Geardox also looks inside the game's ZIP if it can't find them outside it. Use `mt32_rom_dir = .` for ROMs at the top of the game's ZIP.
 
 Write paths with spaces as they are, without quotes.
+
+### Save States and Captures
+
+To keep a game's states and captures together, add these lines to `[game]` on the desktop app. This example puts them in a folder beside the game's folder.
+
+```ini
+save_states_dir = ../Orion Saves/States
+screenshots_dir = ../Orion Saves/Screenshots
+video_recording_dir = ../Orion Saves/Videos
+auto_save_state = on
+auto_load_state = on
+```
+
+Keep output folders outside the files you give to DOS, especially for large recordings. The game's own saves follow `write_back`. See the [game settings](Game-Descriptor-Reference#game).
 
 ### Paths on the PC
 

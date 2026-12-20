@@ -6,7 +6,7 @@ Before you read this page, it helps to know how keys normally reach the PC. See 
 
 Press `Ctrl+F1` (`Cmd+F1` on macOS), or use **Input → Keyboard → Keyboard Mapper...**.
 
-The PC stops while the mapper is open, and the mapper shows a picture of the PC's keyboard.
+The PC stops while the mapper is open, and the mapper shows a picture of the PC's keyboard. To press keys while the game runs, use the [virtual keyboard](Keyboard#virtual-keyboard).
 
 To go back to the game, press the same hotkey again or click **Close**.
 

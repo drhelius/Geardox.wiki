@@ -153,6 +153,8 @@ Options whose name ends with **(restart)** need the content to start again. Some
 | --- | --- | --- |
 | **Joystick** | None, Joystick, Gravis GamePad, CH FlightStick Pro. See [Gamepads, Joysticks and Mouse](Gamepads-Joysticks-and-Mouse#the-gamepad-as-a-joystick). | None |
 | **Mouse Sensitivity** | 1 to 15 | 7 |
+| **Virtual Keyboard Button** | Auto, L3, R3 or Off. See [Virtual Keyboard](#virtual-keyboard). | Auto |
+| **Virtual Keyboard Opacity** | 50%, 65%, 85% or 100%. Higher values hide more of the game behind the keys. | 85% |
 | **Gamepad 1 Moves Mouse With** | Left Stick, Right Stick, D-Pad, Off | Left Stick |
 | **Gamepad 1 Mouse Buttons** | B and A, Y and X, L and R, L2 and R2, Off. The first button is the left click. | B and A |
 | **Gamepad 2 Moves Mouse With** | As for gamepad 1 | Left Stick |
@@ -225,7 +227,7 @@ Choose the device of each port in **Quick Menu → Controls**:
 
 A gamepad on a **Keyboard and Mouse** port moves the PC's mouse with its left stick, and clicks with B and A. For port 1, the **Gamepad 1 Moves Mouse With** and **Gamepad 1 Mouse Buttons** options change this. Port 2 has the same options for gamepad 2.
 
-The other buttons press no keys until you give them one. Assign keyboard keys to them in RetroArch's controls, and save a game remap file. The keys also go through the descriptor's `[keys]` changes.
+L3 on port 1 opens the [virtual keyboard](#virtual-keyboard) by default. The other buttons press no keys until you give them one. Assign keyboard keys to them in RetroArch's controls, and save a game remap file. The keys also go through the descriptor's `[keys]` changes.
 
 ### PC Joystick
 
@@ -242,7 +244,17 @@ A gamepad on **PC Joystick** drives the PC's game port, as the joystick chosen w
 
 ### The Mouse
 
-Your own mouse always drives the PC's mouse, whatever the ports are set to. **Mouse Sensitivity** sets its speed.
+Your own mouse drives the PC's mouse whatever the ports are set to. **Mouse Sensitivity** sets the speed of the PC's mouse. While the virtual keyboard is open, the mouse operates the keyboard.
+
+## Virtual Keyboard
+
+Press **L3** on port 1 to show or hide the [virtual keyboard](Keyboard#virtual-keyboard) while the game runs. With RetroArch's Game Focus on, you can also press `Ctrl+F4` (`Cmd+F4` on Apple systems).
+
+In **Quick Menu → Core Options → Input**, **Virtual Keyboard Button** defaults to **Auto**, which prefers L3. Choose **L3** or **R3** to use a specific stick button, or **Off** to disable the gamepad shortcut. The keyboard hotkey still works.
+
+Move with the D-pad or left stick. On the RetroPad, **B** presses the selected key, **Y** holds or releases it, **A** closes the keyboard and **R** moves it to the other edge of the screen. See [Using a Gamepad](Keyboard#using-a-gamepad) for the full controls. You can also click or tap the keys.
+
+In low-resolution games, the core temporarily increases the output resolution to keep the labels readable. RetroArch screenshots taken while the keyboard is open can include it.
 
 ## Keyboard
 

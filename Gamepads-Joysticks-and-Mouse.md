@@ -96,7 +96,9 @@ A descriptor sets the joystick with `joystick` under `[input]`, and turns the fi
 
 ## Gamepad Shortcuts
 
-The first gamepad can also run Geardox hotkeys, such as save state or fast forward. Assign them in **Input → Host Gamepad 1 → Shortcut Configuration**. Click a hotkey, then press the gamepad button. No button has a shortcut until you give it one.
+Either gamepad can run Geardox hotkeys, such as save state or fast forward. Open **Input → Host Gamepad 1 → Shortcut Configuration** or the same menu for **Host Gamepad 2**. Click a hotkey, then press the gamepad button. No button has a shortcut until you give it one.
+
+Choose **Virtual Keyboard** to open the [on-screen keyboard](Keyboard#using-a-gamepad) with that gamepad. Move with the D-pad or left stick, press a key with the bottom face button and close the keyboard with the right face button.
 
 ## The Mouse
 

@@ -19,6 +19,7 @@ These are the default hotkeys:
 | `Alt+Enter` | Fullscreen |
 | `Ctrl+F1` | Keyboard mapper |
 | `Ctrl+F2` | Key changes on and off |
+| `Ctrl+F4` | Show or hide the [virtual keyboard](#virtual-keyboard) |
 | `Ctrl+Shift+N` | Power on |
 | `Ctrl+Shift+K` | Power off |
 | `Ctrl+Shift+R` | Reset |
@@ -63,6 +64,7 @@ If a game uses a Geardox hotkey such as `Ctrl+F11`, turn on **Input → Game Foc
 - `Ctrl+F10`, to leave Game Focus.
 - `Alt+Enter`, for fullscreen.
 - `Ctrl+F1` and `Ctrl+F2`, for the keyboard mapper.
+- `Ctrl+F4`, for the virtual keyboard.
 
 If the game needs one of these combinations, change it in **Emulator → Hotkeys**. Gamepad shortcuts keep working.
 
@@ -81,6 +83,40 @@ On macOS, open **System Settings → Keyboard → Keyboard Shortcuts** and check
 - **Input Sources** for `Ctrl+Space`.
 
 Disable or reassign any shortcut that conflicts with the game.
+
+## Virtual Keyboard
+
+Press `Ctrl+F4` (`Cmd+F4` on macOS) or choose **Input → Keyboard → Virtual Keyboard**. The game keeps running while you type. You can also open the keyboard with a [gamepad shortcut](Gamepads-Joysticks-and-Mouse#gamepad-shortcuts) or from [RetroArch](Libretro-Core#virtual-keyboard).
+
+Click or tap a key to send it directly to the PC. The virtual keyboard bypasses your [key changes](Keyboard-Mapper). If you mapped `W` to the up arrow, for example, you can still type `W` in a save name.
+
+### Pressing and Holding Keys
+
+All keys, including `Ctrl`, `Alt` and `Shift`, stay down for as long as you press them. If a game uses `Ctrl` to fire, release it to stop firing.
+
+To keep a key down while you press another, right-click it or choose **Hold** above the numeric keypad and then tap the key. It turns blue with a double border. Press it again to release it. For example, to send `Ctrl+C`, choose **Hold**, press `Ctrl`, press `C`, then press `Ctrl` again to release it.
+
+The arrow above the numeric keypad moves the keyboard between the bottom and the top of the picture. **Input → Keyboard → Virtual Keyboard Opacity** offers 50%, 65%, 85% (the default) and 100%. Lower values let you see more of the game through the keys. At 100% the keyboard is opaque.
+
+Click **X** above the numeric keypad or press the hotkey again to close the keyboard. Closing it releases all virtual keys. Switching to another window also releases them and leaves the keyboard open.
+
+### Using a Gamepad
+
+The gamepad that opened the keyboard controls it. If you opened it with the menu or hotkey, use gamepad 1. Your physical keyboard and the other gamepad still control the game.
+
+| Control | Action |
+| --- | --- |
+| D-pad or left stick | Move the selection |
+| Bottom face button | Press the selected key until you release the button |
+| Left face button | Keep the selected key down or release it |
+| Right face button | Close the keyboard |
+| Top face button | Backspace |
+| Left shoulder | Hold Shift |
+| Right shoulder | Move the keyboard to the opposite edge |
+| Start | Enter |
+| Back or Select | Space |
+
+These controls take priority while the keyboard is open. If you assigned the bottom face button to open the keyboard, pressing it again types the selected key. Use the right face button to close it.
 
 ## Paste as Keystrokes
 

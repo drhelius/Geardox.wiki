@@ -86,7 +86,7 @@ Disable or reassign any shortcut that conflicts with the game.
 
 ## Virtual Keyboard
 
-Press `Ctrl+F4` (`Cmd+F4` on macOS) or choose **Input → Keyboard → Virtual Keyboard**. The game keeps running while you type. You can also open the keyboard with a [gamepad shortcut](Gamepads-Joysticks-and-Mouse#gamepad-shortcuts) or from [RetroArch](Libretro-Core#virtual-keyboard).
+Press `Ctrl+F4` (`Cmd+F4` on macOS) or choose **Input → Virtual Keyboard → Show Keyboard**. The game keeps running while you type. You can also open the keyboard with a [gamepad shortcut](Gamepads-Joysticks-and-Mouse#gamepad-shortcuts) or from [RetroArch](Libretro-Core#virtual-keyboard).
 
 Click or tap a key to send it directly to the PC. The virtual keyboard bypasses your [key changes](Keyboard-Mapper). If you mapped `W` to the up arrow, for example, you can still type `W` in a save name.
 
@@ -96,7 +96,9 @@ All keys, including `Ctrl`, `Alt` and `Shift`, stay down for as long as you pres
 
 To keep a key down while you press another, right-click it or choose **Hold** above the numeric keypad and then tap the key. It turns blue with a double border. Press it again to release it. For example, to send `Ctrl+C`, choose **Hold**, press `Ctrl`, press `C`, then press `Ctrl` again to release it.
 
-The arrow above the numeric keypad moves the keyboard between the bottom and the top of the picture. **Input → Keyboard → Virtual Keyboard Opacity** offers 50%, 65%, 85% (the default) and 100%. Lower values let you see more of the game through the keys. At 100% the keyboard is opaque.
+Under **Input → Virtual Keyboard → Position**, choose **Bottom** (the default) or **Top**. You can also move the keyboard with the arrow above the numeric keypad or the right shoulder button on your gamepad. Geardox remembers the last position you used.
+
+**Input → Virtual Keyboard → Opacity** offers 50%, 65%, 85% (the default) and 100%. Lower values let you see more of the game through the keys. At 100% the keyboard is opaque.
 
 Click **X** above the numeric keypad or press the hotkey again to close the keyboard. Closing it releases all virtual keys. Switching to another window also releases them and leaves the keyboard open.
 

@@ -154,6 +154,7 @@ Options whose name ends with **(restart)** need the content to start again. Some
 | **Joystick** | None, Joystick, Gravis GamePad, CH FlightStick Pro. See [Gamepads, Joysticks and Mouse](Gamepads-Joysticks-and-Mouse#the-gamepad-as-a-joystick). | None |
 | **Mouse Sensitivity** | 1 to 15 | 7 |
 | **Virtual Keyboard Button** | Auto, L3, R3 or Off. See [Virtual Keyboard](#virtual-keyboard). | Auto |
+| **Virtual Keyboard Position** | Bottom or Top. Choose which edge of the picture the keyboard covers. | Bottom |
 | **Virtual Keyboard Opacity** | 50%, 65%, 85% or 100%. Higher values hide more of the game behind the keys. | 85% |
 | **Gamepad 1 Moves Mouse With** | Left Stick, Right Stick, D-Pad, Off | Left Stick |
 | **Gamepad 1 Mouse Buttons** | B and A, Y and X, L and R, L2 and R2, Off. The first button is the left click. | B and A |
@@ -251,6 +252,8 @@ Your own mouse drives the PC's mouse whatever the ports are set to. **Mouse Sens
 Press **L3** on port 1 to show or hide the [virtual keyboard](Keyboard#virtual-keyboard) while the game runs. With RetroArch's Game Focus on, you can also press `Ctrl+F4` (`Cmd+F4` on Apple systems).
 
 In **Quick Menu → Core Options → Input**, **Virtual Keyboard Button** defaults to **Auto**, which prefers L3. Choose **L3** or **R3** to use a specific stick button, or **Off** to disable the gamepad shortcut. The keyboard hotkey still works.
+
+**Virtual Keyboard Position** sets the keyboard at the bottom or top of the picture. Moving it with the arrow above the numeric keypad or the right shoulder button also updates this option in frontends that support changes from the core.
 
 Move with the D-pad or left stick. On the RetroPad, **B** presses the selected key, **Y** holds or releases it, **A** closes the keyboard and **R** moves it to the other edge of the screen. See [Using a Gamepad](Keyboard#using-a-gamepad) for the full controls. You can also click or tap the keys.
 

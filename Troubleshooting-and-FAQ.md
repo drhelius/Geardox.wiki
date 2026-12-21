@@ -140,6 +140,14 @@ If a key works on its own but fails while you hold `Ctrl`, check for [system key
 
 Press `Ctrl+F11` to capture the mouse. It then moves freely, and stays in the window. See [Keyboard](Keyboard#capture-mouse).
 
+### My gamepad still uses the same buttons in every game
+
+Open **Input → Gamepad Layout...** and choose the player. Check **Automatic mapping**. A game can be recognized without having a layout for that player.
+
+Check that **Input → Automatic Gamepad Mapping** is on and the gamepad's **Use As** is set to **Keyboard and Mouse**. If you customized the controls before upgrading, Geardox may have left automatic mapping off to keep them.
+
+If you see **Skipped for .gdox files**, Geardox opened a descriptor. To use the database layout, open the game's folder or ZIP without a `.gdox` file at the top level. See [Automatic Gamepad Mapping](Gamepads-Joysticks-and-Mouse#automatic-gamepad-mapping).
+
 ### The game doesn't see my joystick
 
 The game port is empty by default. Choose a joystick in **Input → Emulated Joystick**, usually **Gravis GamePad**, and set **Input → Host Gamepad 1 → Use As** to **Joystick**. Then choose the joystick in the game's setup. See [Gamepads, Joysticks and Mouse](Gamepads-Joysticks-and-Mouse#the-gamepad-as-a-joystick).

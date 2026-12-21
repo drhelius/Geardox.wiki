@@ -232,11 +232,14 @@ These are the most common ones:
 | A Gravis UltraSound | `gus = on` under `[sound]` |
 | The network card | `card = ne2000` under `[network]` |
 | Your MS-DOS | `system = msdos` under `[dos]` |
-| Different keys | `[keys]` and `[pad1]` |
+| Different keyboard keys | `[keys]` |
+| Gamepad controls and action names | [`[pad1]` and `[pad2]`](Game-Descriptor-Reference#pad1-and-pad2), [`[pad1_labels]` and `[pad2_labels]`](Game-Descriptor-Reference#pad1_labels-and-pad2_labels) |
 
 The [Game Descriptor Reference](Game-Descriptor-Reference) has every setting.
 
 Your changes in the menus win over the descriptor. If you edit a setting in the descriptor that a menu change hides, Geardox tells you the next time the game opens. See [Per-Game Settings](Per-Game-Settings).
+
+A `.gdox` file takes the place of the database entry, including its gamepad layout. To keep the automatic layout, open the game through the database first, then choose **Game → Game Files → Save Descriptor...**.
 
 ## Sharing a Descriptor
 

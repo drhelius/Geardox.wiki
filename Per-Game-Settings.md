@@ -11,7 +11,7 @@ While a game is open, some menus change for that game only. Geardox confirms eac
 - **Emulator → Machine**, except **BIOS Boot Menu** and **CPU Dynarec**, which apply to everything. **CD-ROM Drive** can't change while a game is open. See [Machine Settings](Machine-Settings).
 - **Video → CGA Output**.
 - **Input → Emulated Joystick**.
-- In **Input → Host Gamepad 1** and **Host Gamepad 2**: **Use As**, **Key Mapping** and **Mouse → Move Mouse With**. The joystick buttons and gamepad shortcuts apply to every game.
+- Gamepad button assignments, whether you change them in [Gamepad Layout](Gamepads-Joysticks-and-Mouse#gamepad-layout) or **Key Mapping**. The **Host Gamepad** menus also keep **Use As** and **Mouse → Move Mouse With** per game. **Automatic Gamepad Mapping**, joystick buttons and shortcuts apply to every game.
 - **Audio → MIDI Out → Game Music**, and **Audio → Built-in Synths → MT-32 → Model**.
 - The volume and mute of each source in **Audio**. **Mute All Audio** applies to every game.
 - The DOS chosen in **DOS → Game**.
@@ -42,6 +42,8 @@ While a game is open, the menus show where its settings come from:
 Hover over a setting to see its source.
 
 ## Undoing Changes
+
+**Reset to Defaults** in **Input → Gamepad Layout...** restores the selected player's button assignments. It leaves **Use As** and **Move Mouse With** alone.
 
 - **Game Default**, the first choice of the lists that have it, undoes your change to that setting. The setting goes back to the descriptor, the database or your general settings.
 - **Game → Game Files → Forget This Game's Changes** undoes all your changes for the game. The next time the game opens, it also drops your edits to the game's `AUTOEXEC.BAT` and `CONFIG.SYS`. The key changes stay, because they are kept apart. See [Keyboard Mapper](Keyboard-Mapper) to reset them.

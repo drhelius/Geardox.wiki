@@ -13,13 +13,15 @@ A few things follow from this:
 - Each release of a game, such as a CD version or a store version, is known by its own files. A copy whose files differ from every known release isn't recognized.
 - When a folder holds several recognized games, such as a collection, Geardox asks which one to play.
 
-A notification says **Recognised from the game database** when a game is found.
+The startup notification says **Recognised from the game database**. If the game has a layout for your gamepad, it also tells you whether the mapping is active or available.
 
 ## What Comes First
 
 A [game descriptor](Game-Descriptors), a `.gdox` file at the top of the game's folder or ZIP, always wins over the database. Geardox looks for a descriptor first, and searches the database only when there is none.
 
 **Game → Use Game Database** turns recognition off. Then a game without a descriptor opens at the DOS prompt.
+
+To turn off just the gamepad layouts, uncheck **Input → Automatic Gamepad Mapping**.
 
 ## What the Database Sets
 
@@ -29,6 +31,7 @@ For each game, the database holds a descriptor of its own. It names the game's f
 - The video card, for games made for CGA or EGA.
 - The sound card, the MIDI synth, and the Gravis UltraSound.
 - The network card, for games that play over a network.
+- [Gamepad controls](Gamepads-Joysticks-and-Mouse#automatic-gamepad-mapping) for hundreds of games. Open **Input → Gamepad Layout...** to see the assignments for each player.
 - The 3dfx Voodoo, for games that need it or have a 3dfx version.
 - The DOS, for the few games that need MS-DOS.
 
@@ -50,7 +53,7 @@ You are welcome to report games that should be in the database, or entries that 
 
 ## RetroArch
 
-In RetroArch, the **Game Database (restart)** core option turns recognition on and off. When a folder has several recognized games, the core opens the first one by name, unless you pick another with **Game In Folder (restart)**. See [Libretro Core](Libretro-Core).
+In RetroArch, the **Game Database (restart)** core option turns recognition on and off. When a folder has several recognized games, the core opens the first one by name, unless you pick another with **Game In Folder (restart)**. To use the game's layout, choose [Automatic Gamepad](Libretro-Core#automatic-gamepad) for the port.
 
 ## The Games
 

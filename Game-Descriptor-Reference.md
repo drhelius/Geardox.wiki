@@ -29,6 +29,7 @@ On the desktop app, the changes you save for a game in the menus win over the de
 | [`[input]`](#input) | The emulated mouse and joystick |
 | [`[keys]`](#keys) | Key changes |
 | [`[pad1]` and `[pad2]`](#pad1-and-pad2) | Gamepad buttons |
+| [`[pad1_labels]` and `[pad2_labels]`](#pad1_labels-and-pad2_labels) | Names of gamepad actions |
 | [`[dos]`](#dos) | The DOS, memory, keyboard layout and disk cache |
 | [`[env]`](#env) | DOS environment variables |
 | [`[config_sys]` and `[autoexec]`](#config_sys-and-autoexec) | Lines for the DOS startup files |
@@ -314,7 +315,7 @@ These names exist only on your keyboard, not on the PC: `f13` to `f24`, `kp_equa
 
 ## `[pad1]` and `[pad2]`
 
-On the desktop app, these sections set the buttons of your first and second gamepads for this game. Settings you leave out follow **Input → Host Gamepad 1** or **Host Gamepad 2**. Geardox skips unknown button and key names with a warning. An invalid value of `use` or `mouse` stops the descriptor from opening. See [Gamepads, Joysticks and Mouse](Gamepads-Joysticks-and-Mouse).
+These sections set the controls of the first and second gamepads. On the desktop, settings you leave out follow **Input → Host Gamepad 1** or **Host Gamepad 2**. Opening a `.gdox` file skips the database layout. Geardox skips unknown button and key names with a warning. An invalid value of `use` or `mouse` stops the descriptor from opening. See [Gamepads, Joysticks and Mouse](Gamepads-Joysticks-and-Mouse).
 
 | Key | Values and effects | Default |
 | --- | --- | --- |
@@ -324,7 +325,7 @@ On the desktop app, these sections set the buttons of your first and second game
 | `mouse_dead_zone` | `0` to `50` sets the percentage of stick travel around the center that the mouse ignores. | Your setting (`15`) |
 | A button name | A PC key name presses that key.<br>`mouse_left`, `mouse_right` or `mouse_middle` presses that mouse button.<br>`none` leaves the button unused. | Your setting for that button |
 
-In RetroArch, `mouse_speed` and `mouse_dead_zone` apply to a port set to **Keyboard and Mouse**. The other gamepad settings in these sections apply to the desktop app.
+In RetroArch, [Automatic Gamepad](Libretro-Core#automatic-gamepad) uses the button assignments and `mouse`. Both **Automatic Gamepad** and **Keyboard and Mouse** use `mouse_speed` and `mouse_dead_zone`. Choose the device for each port in RetroArch. The `use` setting applies only to the desktop app.
 
 Button names follow the Xbox controller:
 
@@ -334,6 +335,24 @@ Button names follow the Xbox controller:
 - Stick buttons: `l3`, `r3`.
 - Stick directions: `left_stick_up`, `left_stick_down`, `left_stick_left`, `left_stick_right`, `right_stick_up`, `right_stick_down`, `right_stick_left`, `right_stick_right`.
 - Other buttons: `back`, `start`.
+
+## `[pad1_labels]` and `[pad2_labels]`
+
+Use the same button names as in `[pad1]` and `[pad2]`. The value is the name of the action shown in [Gamepad Layout](Gamepads-Joysticks-and-Mouse#gamepad-layout) and in RetroArch's controls for **Automatic Gamepad**.
+
+For example, in a game where `Space` jumps and `Ctrl` fires, you can write:
+
+```ini
+[pad1]
+a = space
+x = left_ctrl
+
+[pad1_labels]
+a = Jump
+x = Fire
+```
+
+The labels are optional. Changing a label leaves the key assignment alone.
 
 ## `[dos]`
 

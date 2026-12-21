@@ -19,6 +19,7 @@ These are the default hotkeys:
 | `Alt+Enter` | Fullscreen |
 | `Ctrl+F1` | Keyboard mapper |
 | `Ctrl+F2` | Key changes on and off |
+| `Ctrl+F3` | Show or hide [Gamepad Layout](Gamepads-Joysticks-and-Mouse#gamepad-layout) |
 | `Ctrl+F4` | Show or hide the [virtual keyboard](#virtual-keyboard) |
 | `Ctrl+Shift+N` | Power on |
 | `Ctrl+Shift+K` | Power off |
@@ -64,6 +65,7 @@ If a game uses a Geardox hotkey such as `Ctrl+F11`, turn on **Input → Game Foc
 - `Ctrl+F10`, to leave Game Focus.
 - `Alt+Enter`, for fullscreen.
 - `Ctrl+F1` and `Ctrl+F2`, for the keyboard mapper.
+- `Ctrl+F3`, for Gamepad Layout.
 - `Ctrl+F4`, for the virtual keyboard.
 
 If the game needs one of these combinations, change it in **Emulator → Hotkeys**. Gamepad shortcuts keep working.

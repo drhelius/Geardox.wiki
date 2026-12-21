@@ -48,7 +48,7 @@ Then use **Game → Boot To → Game** to start the game. If Geardox doesn't kno
 
 - **Keyboard**: the keys go to the PC while the Geardox window has the focus. Geardox keeps only its own shortcuts, which use `Ctrl+Shift`, `Ctrl` with a function key or a digit, and `Alt+Enter`. See [Keyboard](Keyboard).
 - **Mouse**: move your mouse over the picture to move the PC's mouse. Press `Ctrl+F11` to lock it inside the window, and again to release it.
-- **Gamepad**: a gamepad connected to your computer works right away. It presses keys and moves the mouse. See [Gamepads, Joysticks and Mouse](Gamepads-Joysticks-and-Mouse).
+- **Gamepad**: Geardox sets up the buttons automatically for many games. Press `Ctrl+F3` (`Cmd+F3` on macOS) to see or change the [gamepad layout](Gamepads-Joysticks-and-Mouse#gamepad-layout).
 
 `Alt+Enter` switches to fullscreen.
 

@@ -60,7 +60,7 @@ Games work as on the desktop app. The core reads a game's folder where it is, an
 
 The core hides the machine options that the game's descriptor sets, and shows them again when the game ends.
 
-In a descriptor, `on_exit = poweroff` and `on_exit = quit` both close the content. The core uses `write_back`, `aspect_ratio`, `native_resolution`, `mouse_sensitivity` and each gamepad's `mouse_speed` and `mouse_dead_zone`. RetroArch handles save states, captures, scaling and shaders. The remaining `[pad1]` and `[pad2]` keys and the volume and mute keys apply to the desktop app only.
+In a descriptor, `on_exit = poweroff` and `on_exit = quit` both close the content. The core uses `write_back`, `aspect_ratio`, `native_resolution`, `mouse_sensitivity` and each gamepad's `mouse_speed` and `mouse_dead_zone`. RetroArch handles save states, captures, scaling and shaders. Choose [Automatic Gamepad](#automatic-gamepad) to use the descriptor's button assignments and mouse control. The gamepad `use` setting and the volume and mute keys apply to the desktop app only.
 
 ## DOS
 
@@ -219,10 +219,15 @@ The game and DOS options, described in [Games](#games) and [DOS](#dos), are in t
 
 ## Controllers
 
-Choose the device of each port in **Quick Menu → Controls**:
+Choose the device for each port in **Quick Menu → Controls**. Both ports offer **Keyboard and Mouse** (the default), **Automatic Gamepad** and **None**. Port 1 also offers **PC Joystick**.
 
-- **Port 1**: **Keyboard and Mouse**, the default, **PC Joystick**, or **None**.
-- **Port 2**: **Keyboard and Mouse**, or **None**.
+### Automatic Gamepad
+
+Choose **Automatic Gamepad** to use the game's layout from the [game database](Game-Database) or a [descriptor](Game-Descriptor-Reference#pad1-and-pad2). RetroArch shows the action names when the layout supplies them. The keys go through the descriptor's `[keys]` changes.
+
+The core uses the [default assignments](Gamepads-Joysticks-and-Mouse#the-gamepad-as-keyboard-and-mouse) for any buttons the layout leaves out, or for the whole gamepad if there is no layout. Match the face buttons by position. The descriptor's `a`, `b`, `x` and `y` are B, A, Y and X on the RetroPad.
+
+To use the **Moves Mouse With** and **Mouse Buttons** core options instead, choose **Keyboard and Mouse**.
 
 ### Keyboard and Mouse
 
@@ -249,9 +254,9 @@ Your own mouse drives the PC's mouse whatever the ports are set to. **Mouse Sens
 
 ## Virtual Keyboard
 
-Press **L3** on port 1 to show or hide the [virtual keyboard](Keyboard#virtual-keyboard) while the game runs. With RetroArch's Game Focus on, you can also press `Ctrl+F4` (`Cmd+F4` on Apple systems).
+The default shortcut on port 1 is **L3**. It shows or hides the [virtual keyboard](Keyboard#virtual-keyboard) while the game runs. With RetroArch's Game Focus on, you can also press `Ctrl+F4` (`Cmd+F4` on Apple systems).
 
-In **Quick Menu → Core Options → Input**, **Virtual Keyboard Button** defaults to **Auto**, which prefers L3. Choose **L3** or **R3** to use a specific stick button, or **Off** to disable the gamepad shortcut. The keyboard hotkey still works.
+In **Quick Menu → Core Options → Input**, **Virtual Keyboard Button** defaults to **Auto**, which prefers L3. With **Automatic Gamepad**, if the game uses L3, **Auto** tries R3. If both are in use, it leaves both to the game. Choose **L3** or **R3** to use a specific stick button, or **Off** to disable the gamepad shortcut. The keyboard hotkey still works.
 
 **Virtual Keyboard Position** sets the keyboard at the bottom or top of the picture. Moving it with the arrow above the numeric keypad or the right shoulder button also updates this option in frontends that support changes from the core.
 

@@ -15,9 +15,34 @@ A gamepad works as soon as you connect it. Geardox gives it the first free place
 
 **Device**, in each **Host Gamepad** menu, shows the gamepad in use, and lets you pick another.
 
+## Automatic Gamepad Mapping
+
+Open the game's folder or ZIP. If the [game database](Game-Database) has a layout for the game, Geardox sets up the buttons and sticks for you. Some games still need the keyboard for names, menus or less common commands.
+
+**Input → Automatic Gamepad Mapping** is on by default. It applies to gamepads set to **Keyboard and Mouse**. Turn it off to keep your own controls and still let the database set up the PC. Your changes for individual games still apply.
+
+When you open a `.gdox` file, Geardox uses the controls in that file and skips the database. Buttons left out of either layout keep your general settings.
+
+## Gamepad Layout
+
+Press `Ctrl+F3` (`Cmd+F3` on macOS) or choose **Input → Gamepad Layout...**. Choose **Player 1** or **Player 2** and press a button to see it light up. Press the hotkey again to close the window.
+
+In *Eye of the Beholder II*, D-pad Up shows **Forward** under **Action** and **Keypad 8** under **DOS input**. The right stick moves the mouse. Even when **Action** is blank, **DOS input** shows what the PC receives, including any changes from the [keyboard mapper](Keyboard-Mapper).
+
+While a game is open, **Automatic mapping** tells you whether a database layout is in use for that player. The number beside each color tells you how many rows use that source.
+
+| Color | Where the assignment comes from |
+| --- | --- |
+| Normal text | Your global settings |
+| Blue | The game database |
+| Violet | Your `.gdox` file |
+| Orange | Changes you saved for this game |
+
+Hover over a row for details. A [gamepad shortcut](#gamepad-shortcuts) takes priority over an automatic assignment.
+
 ## The Gamepad as Keyboard and Mouse
 
-Out of the box, both gamepads use these buttons:
+These are the default assignments for both gamepads. The table uses Xbox button names. **Gamepad Layout** shows the labels of your own gamepad when available.
 
 | Button | Does |
 | --- | --- |
@@ -36,17 +61,17 @@ L2, R2, L3, R3 and the right stick do nothing until you give them a key.
 
 ### Changing the Buttons
 
-1. Open **Input → Host Gamepad 1 → Key Mapping**.
-2. Click the row of a button.
-3. Press the PC key it should press, or choose **Left Click**, **Right Click** or **Middle Click**.
+1. Open [Gamepad Layout](#gamepad-layout) and choose the player, or open **Key Mapping** in either **Host Gamepad** menu.
+2. Click the row you want to change.
+3. Press a key on your keyboard, choose **Left Click**, **Right Click** or **Middle Click**, or choose **Clear** to leave the button unused.
 
-The **X** next to a button removes its key. **Reset to Defaults** brings back the defaults. During a game, it brings back the game's own defaults.
+**Reset to Defaults** undoes your button changes for the selected player. During a game it restores the game's assignments, with your general settings for the other buttons. With no game open it restores the buttons in the table above.
 
 ### Moving the Mouse
 
 **Input → Host Gamepad 1 → Mouse** sets how the gamepad moves the mouse:
 
-- **Move Mouse With** chooses **Left Stick**, **Right Stick**, **D-Pad**, or **Off**. The control you choose moves the mouse, and its rows in **Key Mapping** press no keys.
+- **Move Mouse With** chooses **Left Stick**, **Right Stick**, **D-Pad**, or **Off**. To assign keys to its directions in **Gamepad Layout** or **Key Mapping**, first choose another control or **Off**.
 - **Speed** sets how fast the mouse moves, from 1 to 15. The default is 5.
 - **Dead Zone** sets how far the stick must move before the mouse moves, from 0% to 50%. The default is 15%.
 
@@ -56,7 +81,7 @@ The **X** next to a button removes its key. **Reset to Defaults** brings back th
 
 ### Changes for One Game
 
-While a game is open, your changes to **Use As**, **Key Mapping** and **Move Mouse With** are kept for that game only. The mouse **Speed** and **Dead Zone** apply to every game. See [Per-Game Settings](Per-Game-Settings).
+While a game is open, changes to **Gamepad Layout**, **Use As**, **Key Mapping** and **Move Mouse With** are kept for that game only. With no game open, you change your general settings. The mouse **Speed** and **Dead Zone** apply to every game. See [Per-Game Settings](Per-Game-Settings).
 
 A game's descriptor can set the buttons too, in `[pad1]` and `[pad2]`:
 
@@ -70,7 +95,7 @@ l1 = kp_7
 r1 = kp_9
 ```
 
-Buttons you leave out keep your own settings. **Game → Game Files → Save Descriptor...** can write your changes into `[pad1]` and `[pad2]`. See [Game Descriptor Reference](Game-Descriptor-Reference#pad1-and-pad2).
+**Game → Game Files → Save Descriptor...** saves the current layout with the game. Use `[pad1_labels]` and `[pad2_labels]` to name the actions. See [Game Descriptor Reference](Game-Descriptor-Reference#pad1-and-pad2).
 
 ## The Gamepad as a Joystick
 
@@ -110,15 +135,10 @@ The PC's mouse follows your mouse while the pointer is over the picture. For gam
 
 ## Controller Database
 
-Geardox knows many gamepads through `gamecontrollerdb.txt`, a file of gamepad mappings that comes with Geardox. Geardox reads it from the folder of the app, or else from the folder it was started from. On macOS, it is inside `Geardox.app`.
+The `gamecontrollerdb.txt` file that comes with Geardox helps it identify the buttons and sticks on your gamepad. The [game database](Game-Database) decides what they do in each game. Geardox reads it from the folder of the app, or else from the folder it was started from. On macOS, it is inside `Geardox.app`.
 
 The **About** menu opens the **About Geardox** window, which shows how many mappings were added and updated, or that the file wasn't found. If your gamepad's buttons are mixed up, a newer copy of the file from the [SDL_GameControllerDB](https://github.com/mdqinc/SDL_GameControllerDB) project may help.
 
 ## RetroArch
 
-In RetroArch, choose the device of each port in **Quick Menu → Controls**:
-
-- Port 1 is **Keyboard and Mouse**, the default, **PC Joystick** or **None**.
-- Port 2 is **Keyboard and Mouse** or **None**.
-
-To change the buttons, assign keys to them in RetroArch's controls and save a game remap file. The keys also go through the descriptor's `[keys]` changes. The core options **Gamepad 1 Moves Mouse With** and **Gamepad 1 Mouse Buttons** set up the mouse of the first gamepad, and the **Gamepad 2** ones that of the second. See [Libretro Core](Libretro-Core#controllers).
+In **Quick Menu → Controls**, choose **Automatic Gamepad** for the port you want to use. **Keyboard and Mouse** remains the default. See [Controllers](Libretro-Core#controllers) for the other choices and how to save a remap for one game.

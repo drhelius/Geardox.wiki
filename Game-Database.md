@@ -53,7 +53,7 @@ You are welcome to report games that should be in the database, or entries that 
 
 ## RetroArch
 
-In RetroArch, the **Game Database (restart)** core option turns recognition on and off. When a folder has several recognized games, the core opens the first one by name, unless you pick another with **Game In Folder (restart)**. To use the game's layout, choose [Automatic Gamepad](Libretro-Core#automatic-gamepad) for the port.
+In RetroArch, the **Game Database (Close and Reopen)** core option turns recognition on and off. When a folder has several recognized games, the core opens the first one by name, unless you pick another with **Game In Folder (Close and Reopen)**. To use the game's layout, choose [Automatic Gamepad](Libretro-Core#automatic-gamepad) for the port.
 
 ## The Games
 

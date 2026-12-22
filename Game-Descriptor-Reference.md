@@ -365,7 +365,7 @@ These settings apply when Geardox builds the game's C: drive. See [Built-in DOS 
 | `ems_frame` | `auto` lets the memory manager place the EMS page frame.<br>`none` turns the page frame off.<br>A segment in hexadecimal, from `C000` to `E000` in steps of `0400`, places it there. | `auto` |
 | `files` | `8` to `255` is the number of files DOS can keep open (`FILES=`). | `40` |
 | `buffers` | `1` to `99` is the number of DOS disk buffers (`BUFFERS=`). | `20` |
-| `system` | `freedos` uses the included FreeDOS.<br>`msdos` uses your imported MS-DOS.<br>In RetroArch, **Game DOS (restart)** set to **FreeDOS** overrides it. | MS-DOS if you imported it, FreeDOS otherwise |
+| `system` | `freedos` uses the included FreeDOS.<br>`msdos` uses your imported MS-DOS.<br>In RetroArch, **Game DOS (Close and Reopen)** set to **FreeDOS** overrides it. | MS-DOS if you imported it, FreeDOS otherwise |
 | `version` | A version from `1.00` to `9.99`, with two digits after the dot, is the version FreeDOS reports to programs. | The DOS's own version |
 | `system_files` | `visible` leaves the system files as they are.<br>`hidden` hides the system files and folders at the top of C: from a normal `DIR`. | `visible` |
 | `keyboard` | The DOS keyboard layout.<br>`us` United States, `uk` United Kingdom.<br>`be` Belgium, `br` Brazil, `su` Finland, `fr` France, `gr` Germany, `it` Italy, `la` Latin America.<br>`nl` Netherlands, `sp` Spain, `sv` Sweden, `sf` Swiss French, `sg` Swiss German. | Your setting (`us`) |

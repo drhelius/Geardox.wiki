@@ -52,8 +52,8 @@ For Windows 95, we recommend **64 MB** under **Emulator → Machine → Main RAM
 
 In RetroArch:
 
-- **Game Runs (restart)** set to **3dfx Voodoo** runs a game's separate 3dfx program.
-- **3dfx Voodoo Graphics (restart)** turns the card on by itself.
+- Set **Game Runs (Restart)** to **3dfx Voodoo** and choose **Quick Menu → Restart** to run the game's separate 3dfx program.
+- Set **3dfx Voodoo Graphics (Close and Reopen)** to **On** to add the card to a Pentium model. Close the content and load it again.
 - Put the driver's ZIP, or `GLIDE2X.OVL`, in `geardox/3dfx` inside RetroArch's system directory.
 
 See [Libretro Core](Libretro-Core).

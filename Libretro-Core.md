@@ -24,7 +24,7 @@ The core opens these as content:
 | A hard disk image | It becomes the PC's hard disk, instead of the built-in disk. See [Hard Disks](Hard-Disks). |
 | An `.m3u` playlist | A list of CDs, floppies, ZIPs of floppies, hard disk images and folders. |
 
-With no content, the core starts the built-in disk at the DOS prompt. **Boot Device (restart)** chooses what the PC tries to boot, and **Built-in DOS Disk (restart)** can leave the built-in disk out.
+With no content, the core starts the built-in disk at the DOS prompt. **Boot Device (Restart)** chooses what the PC tries to boot, and **Built-in DOS Disk (Close and Reopen)** can leave the built-in disk out.
 
 A ZIP is never a CD image. To play a CD game, load the descriptor, the folder, or the CD image itself.
 
@@ -43,8 +43,8 @@ RetroArch's **Disc Control** menu swaps CDs and floppies. Each drive keeps its o
 
 - CDs go into the CD-ROM drive.
 - Floppies go into drive A:, or B: when the **Disk Control Floppy Drive** option says so.
-- With **Floppy MultiDrive (restart)** on, the next floppy of the list goes into drive B: when disk content loads.
-- With **Save Disk (restart)** on, the list of disk content has a blank, formatted 1.44 MB floppy for your saves.
+- With **Floppy MultiDrive (Close and Reopen)** on, the next floppy of the list goes into drive B: when disk content loads.
+- With **Save Disk (Close and Reopen)** on, the list of disk content has a blank, formatted 1.44 MB floppy for your saves.
 
 A game opened from a descriptor uses the floppies its descriptor lists.
 
@@ -54,21 +54,19 @@ Hard disks are attached when the content loads. You can't swap them later.
 
 Games work as on the desktop app. The core reads a game's folder where it is, and unpacks a game's ZIP to a temporary folder. A few core options take the place of the **Game** menu:
 
-- **Game Descriptors (restart)** turns descriptors and game folders off. A folder or a game's ZIP then becomes a data disk, next to the built-in disk.
-- **Game Database (restart)** turns recognition on and off.
-- **Game In Folder (restart)** picks the game, from 1 to 8, when a folder has several. Without it, the first one by name opens.
-- **Game Runs (restart)** chooses what starts: **Game**, **3dfx Voodoo**, **Setup** or **DOS Prompt**. See [Playing Games](Playing-Games#boot-to).
-- **Game Saves (restart)** chooses where a game's changed files go. **Save Directory**, the default, keeps them in RetroArch's save directory. **Game Folder** writes them back into the game's folder. A ZIP or a read-only folder always uses the save directory. See [Game Saves](Game-Saves).
-
-The core hides the machine options that the game's descriptor sets, and shows them again when the game ends.
+- Set **Game Descriptors (Close and Reopen)** to **Disabled** to open a game folder or ZIP as a data disk alongside the built-in disk.
+- **Game Database (Close and Reopen)** turns recognition on and off.
+- **Game In Folder (Close and Reopen)** picks the game, from 1 to 8, when a folder has several. The default is the first game by name.
+- **Game Runs (Restart)** lets you choose **Game**, **3dfx Voodoo**, **Setup** or **DOS Prompt**. See [Playing Games](Playing-Games#boot-to).
+- **Game Saves (Close and Reopen)** chooses where a game's changed files go. **Save Directory**, the default, keeps them in RetroArch's save directory. **Game Folder** writes them back into the game's folder. A ZIP or a read-only folder always uses the save directory. See [Game Saves](Game-Saves).
 
 In a descriptor, `on_exit = poweroff` and `on_exit = quit` both close the content. The core uses `write_back`, `aspect_ratio`, `native_resolution`, `mouse_sensitivity` and each gamepad's `mouse_speed` and `mouse_dead_zone`. RetroArch handles save states, captures, scaling and shaders. Choose [Automatic Gamepad](#automatic-gamepad) to use the descriptor's button assignments and mouse control. The gamepad `use` setting and the volume and mute keys apply to the desktop app only.
 
 ## DOS
 
-- **Game DOS (restart)** is **MS-DOS When Found** by default: games run on your imported MS-DOS when there is one, unless their descriptor chooses FreeDOS. Set it to **FreeDOS** to run every game on FreeDOS. Save it as a game option to switch only one game. A game that boots its own hard disk image uses the DOS on the image.
-- **Built-in DOS Disk (restart)** chooses which built-in disk boots when the content has no hard disk.
-- **DOS Keyboard Layout (restart)** sets up DOS for your keyboard. See [Built-in DOS and MS-DOS](Built-in-DOS-and-MS-DOS#keyboard-layout).
+- **Game DOS (Close and Reopen)** defaults to **MS-DOS When Found**. To use FreeDOS for just one game, select **FreeDOS** and save the setting as a game option. A game that boots its own hard disk image uses the DOS on the image.
+- **Built-in DOS Disk (Close and Reopen)** chooses which built-in disk boots when the content has no hard disk.
+- **DOS Keyboard Layout (Close and Reopen)** sets up DOS for your keyboard. See [Built-in DOS and MS-DOS](Built-in-DOS-and-MS-DOS#keyboard-layout).
 
 To use your own MS-DOS, put its setup disk images, or a ZIP of them, in `geardox/msdos` inside RetroArch's system directory. The core imports them when content loads, and checks them again on later loads. Remove them to go back to FreeDOS.
 
@@ -102,11 +100,11 @@ The core keeps your original images as they are, in most cases:
 - A floppy gets a working copy in `geardox/Disks` at its first write. The copy is used again the next time you insert the same disk. Delete it to start over from the original.
 - A hard disk image loaded as content gets a working copy in `geardox/Disks` at its first write too, named `<name>.save.<ext>`, or `<name>.save.hdd` for a `.chd`.
 - A hard disk image that a descriptor attaches as an extra disk is written directly, when you can write to it. An extra `.chd` image is read-only.
-- The image of a game that boots its own image is written directly too, when **Game Saves (restart)** is **Game Folder**. A `.chd` image always gets a working copy.
+- The image of a game that boots its own image is written directly too, when **Game Saves (Close and Reopen)** is **Game Folder**. A `.chd` image always gets a working copy.
 
 ### BIOS Settings
 
-**CMOS (restart)** chooses where the BIOS settings are kept. **Shared**, the default, keeps one set for each PC model, in `geardox/CMOS`. **Per Game** keeps them in RetroArch's save file of each content.
+**CMOS (Close and Reopen)** chooses where the BIOS settings are kept. **Shared**, the default, keeps one set for each PC model, in `geardox/CMOS`. **Per Game** keeps them in RetroArch's save file of each content.
 
 ## Save States
 
@@ -133,91 +131,126 @@ Use RetroArch's single instance mode, or its preemptive frames. Second instance 
 
 ## Core Options
 
-Options whose name ends with **(restart)** need the content to start again. Some apply at a reset of the content. If a change doesn't apply, close the content and load it again. The other options apply at once.
+Open **Quick Menu → Core Options**. The end of each option's name tells you when a change takes effect. To keep a setting for one game, use **Save Game Options**.
+
+| In the menu | How to apply the change |
+| --- | --- |
+| No suffix | Resume the game. |
+| **(Restart)** | Choose **Quick Menu → Restart**. |
+| **(Close and Reopen)** | Choose **Quick Menu → Close Content**, then load the content again. If you started without content, choose **Start Core** again. |
+| **(Next Disc)** | Insert a CD. For the current CD, resume the game, then eject and reinsert it in **Disc Control**. |
+| **(Next Netplay Session)** | Start a new netplay session. |
+
+A [game descriptor](Game-Descriptors) can set options for a game. While the game runs, Geardox hides the machine settings it takes from the descriptor.
 
 ### Video
 
-| Option | Choices | Default |
+| Option | Choices and effects | Default |
 | --- | --- | --- |
-| **Aspect Ratio** | 1:1 PAR, 4:3 DAR, 16:9 DAR, 16:10 DAR | 4:3 DAR |
-| **Native Resolution** | Enabled, Disabled. See [Video and Shaders](Video-and-Shaders#native-resolution). | Enabled |
-| **CGA Output** | Auto, RGB Monitor, Composite Monitor. See [Video and Shaders](Video-and-Shaders#cga-output). | Auto |
-| **Frameskip** | Disabled, Auto, Manual. Auto skips frames when the sound is about to break up. | Disabled |
-| **Frameskip Threshold (%)** | 15 to 60, in steps of 3. It appears with Frameskip on Manual. | 33 |
+| **Aspect Ratio** | **1:1 PAR** uses square pixels at monitor resolution. **4:3 DAR**, **16:9 DAR** and **16:10 DAR** set the shape of the whole picture. | 4:3 DAR |
+| **Native Resolution** | **Enabled** outputs one pixel per game pixel, useful for shaders. **Disabled** outputs zoomed modes at monitor resolution. See [Video and Shaders](Video-and-Shaders#native-resolution). | Enabled |
+| **CGA Output** | **RGB Monitor** shows the 16 CGA colors. **Composite Monitor** blends neighboring pixels into new colors. **Auto** uses composite for 640×200 with color burst and RGB otherwise. See [CGA Output](Video-and-Shaders#cga-output). | Auto |
+| **Frameskip** | **Disabled** draws every frame. **Auto** skips frames when RetroArch reports that the audio buffer is about to run out. **Manual** uses the threshold below. | Disabled |
+| **Frameskip Threshold (%)** | 15 to 60 in steps of 3. Appears only with **Manual** frameskip. The core skips frames when the audio buffer falls below this percentage. Higher values can reduce crackling at the cost of more skipped frames. | 33 |
 
 ### Audio
 
-**FM Volume**, **PCM Volume**, **CD-DA Volume**, **Buzzer Volume**, **GUS Volume**, **Built-in MT-32 Volume** and **Built-in General MIDI Volume** each go from 0 to 200, in percent, with 100 as the default. PCM is the digital sound of the Sound Blaster, Buzzer is the PC speaker, and GUS is the Gravis UltraSound.
+Each volume goes from **0** to **200** in steps of **10**. The default is **100** (normal volume). Set a source to **0** to mute it. The two built-in synth volumes have no effect on an external MIDI port. See [Audio and MIDI](Audio-and-MIDI#sound-sources).
+
+| Option | Sound source |
+| --- | --- |
+| **FM Volume** | AdLib or Sound Blaster FM music |
+| **PCM Volume** | Sound Blaster digital audio |
+| **CD-DA Volume** | Audio tracks on a CD |
+| **Buzzer Volume** | PC speaker |
+| **GUS Volume** | Gravis UltraSound |
+| **Built-in MT-32 Volume** | The built-in MT-32 or CM-32L |
+| **Built-in General MIDI Volume** | The built-in General MIDI synth |
 
 ### Input
 
-| Option | Choices | Default |
+| Option | Choices and effects | Default |
 | --- | --- | --- |
-| **Joystick** | None, Joystick, Gravis GamePad, CH FlightStick Pro. See [Gamepads, Joysticks and Mouse](Gamepads-Joysticks-and-Mouse#the-gamepad-as-a-joystick). | None |
-| **Mouse Sensitivity** | 1 to 15 | 7 |
-| **Virtual Keyboard Button** | Auto, L3, R3 or Off. See [Virtual Keyboard](#virtual-keyboard). | Auto |
-| **Virtual Keyboard Position** | Bottom or Top. Choose which edge of the picture the keyboard covers. | Bottom |
-| **Virtual Keyboard Opacity** | 50%, 65%, 85% or 100%. Higher values hide more of the game behind the keys. | 85% |
-| **Gamepad 1 Moves Mouse With** | Left Stick, Right Stick, D-Pad, Off | Left Stick |
-| **Gamepad 1 Mouse Buttons** | B and A, Y and X, L and R, L2 and R2, Off. The first button is the left click. | B and A |
-| **Gamepad 2 Moves Mouse With** | As for gamepad 1 | Left Stick |
-| **Gamepad 2 Mouse Buttons** | As for gamepad 1 | B and A |
-| **Gamepad Mouse Speed** | 1 to 15 | 5 |
+| **Virtual Keyboard Button** | **Auto** tries L3, then R3, leaving both to the game if it uses both. **L3** or **R3** picks a fixed button on port 1. **Off** disables the gamepad shortcut. See [Virtual Keyboard](#virtual-keyboard). | Auto |
+| **Virtual Keyboard Position** | **Bottom** or **Top** places the keyboard along that edge of the screen. You can also move it with **R** while it's open. | Bottom |
+| **Virtual Keyboard Opacity** | 50%, 65%, 85% or 100%. Lower values show more of the game behind the keys. The labels stay opaque. | 85% |
+| **Joystick** | **None** leaves the game port empty. **Joystick**, **Gravis GamePad** and **CH FlightStick Pro** select the device emulated when port 1 is set to [PC Joystick](#pc-joystick). | None |
+| **Mouse Sensitivity** | 1 to 15. Higher values move the pointer farther for the same mouse movement. | 7 |
+| **Gamepad 1 Moves Mouse With** | **Left Stick**, **Right Stick** or **D-Pad** moves the mouse. **Off** disables movement from this gamepad. | Left Stick |
+| **Gamepad 1 Mouse Buttons** | **B and A**, **Y and X**, **L and R** or **L2 and R2**. The first button clicks left and the second clicks right. **Off** disables both clicks. | B and A |
+| **Gamepad 2 Moves Mouse With** | **Left Stick**, **Right Stick**, **D-Pad** or **Off**, as for gamepad 1. | Left Stick |
+| **Gamepad 2 Mouse Buttons** | **B and A**, **Y and X**, **L and R**, **L2 and R2** or **Off**, as for gamepad 1. | B and A |
+| **Gamepad Mouse Speed** | 1 to 15. Higher values move the pointer faster with a stick or the D-pad. A descriptor can set a speed for each gamepad. | 5 |
+
+The movement and button choices apply to [Keyboard and Mouse](#keyboard-and-mouse) ports. Leave the click buttons free of keyboard assignments. [Automatic Gamepad](#automatic-gamepad) uses the game's layout instead.
 
 ### CD-ROM and Floppy
 
-| Option | Choices | Default |
+In **Core Options**, open **CD-ROM** for preloading or **Floppy** for the three disk options below.
+
+| Option | Choices and effects | Default |
 | --- | --- | --- |
-| **Preload CD-ROM (restart)** | Disabled, Enabled. Loads the whole CD into memory. | Disabled |
-| **Disk Control Floppy Drive** | Floppy 1, Floppy 2 | Floppy 1 |
-| **Floppy MultiDrive (restart)** | Disabled, Enabled | Disabled |
-| **Save Disk (restart)** | Disabled, Enabled | Disabled |
+| **Preload CD-ROM (Next Disc)** | **Enabled** loads all tracks into RAM when you insert a disc. This can help with slow storage. **Disabled** reads from the image as needed. | Disabled |
+| **Disk Control Floppy Drive** | **Floppy 1** selects drive A: and **Floppy 2** selects B: for [Disc Control](#changing-discs-and-floppies). | Floppy 1 |
+| **Floppy MultiDrive (Close and Reopen)** | **Enabled** puts the next floppy in the list in drive B at startup. **Disabled** leaves the second drive empty. | Disabled |
+| **Save Disk (Close and Reopen)** | **Enabled** adds a writable 1.44 MB floppy to the disk list for saves. **Disabled** skips this extra disk. | Disabled |
 
 ### System
 
-These options set up the PC, as **Emulator → Machine** does on the desktop app. See [Machine Settings](Machine-Settings).
+These options set up the PC. See [Machine Settings](Machine-Settings) for details about the hardware.
 
-| Option | Choices | Default |
+| Option | Choices and effects | Default |
 | --- | --- | --- |
-| **Model (restart)** | 386SX-20, 386DX-33, 486DX-33, 486SX-33, 486DX2-66, 486DX4-100, Pentium 75, 90, 100, 133, 166 and 200 | 486DX2-66 |
-| **CPU Speed (restart)** | Model Default, or 16, 20, 25, 33, 40, 50, 60, 66, 75, 90, 100, 120, 133, 166 or 200 MHz | Model Default |
-| **Main RAM (restart)** | 1, 2, 4, 8, 16, 32, 64 or 128 MB. A size the model doesn't have uses the next one up, or its largest. | 8 MB |
-| **FPU (restart)** | 80387, None | 80387 |
-| **Floppy A Drive (restart)**, **Floppy B Drive (restart)** | Auto, 360 KB 5.25, 1.2 MB 5.25, 720 KB 3.5, 1.44 MB 3.5, 2.88 MB 3.5 | Auto |
-| **Video Card (restart)** | Model Default, IBM CGA, IBM EGA, VGA, and the Cirrus Logic GD5428 ISA, GD5428 VL-Bus and GD5446 PCI | Model Default |
-| **3dfx Voodoo Graphics (restart)** | Off, On. Pentium models only. | Off |
-| **Mouse (restart)** | None, PS/2, Serial (COM1) | PS/2 |
-| **CD-ROM Drive (restart)** | None, Primary Master, Primary Slave, Secondary Master, Secondary Slave | Secondary Master |
-| **CD-ROM Speed (restart)** | 1x, 2x, 4x, 8x | 4x |
-| **Drive Timing (restart)** | Auto, Real, Fast | Auto |
-| **Sound Card (restart)** | None, AdLib, Sound Blaster 1.5, 2.0, Pro, Pro 2 and 16 | Sound Blaster 16 |
-| **Sound Card IRQ (restart)** | 5, 7 | 5 |
-| **Sound Card DMA (restart)** | 1, 3 | 1 |
-| **MPU-401 (restart)** | Intelligent, UART Only, Off | Intelligent |
-| **Gravis UltraSound (restart)** | Off, On | Off |
-| **MIDI Out** | Built-in Synth, External Port | Built-in Synth |
-| **Built-in MT-32 Model** | Auto, MT-32 (old), MT-32 (new), CM-32L | Auto |
-| **Serial Link (restart)** | None, Null Modem, Modem. It appears during a netplay session. | None |
-| **Turbo** | On, Off. Off runs the CPU at a third of its speed. | On |
-| **Boot Device (restart)** | Auto, Floppy 1, Floppy 2, Hard Disk, CD-ROM. Games choose their own. | Auto |
-| **BIOS Boot Menu (restart)** | Disabled, Enabled | Disabled |
-| **CMOS (restart)** | Shared, Per Game | Shared |
-| **Clock Start (restart)** | Host time, or Fixed date, which starts on January 1, 1990 | Host time |
-| **CPU Dynarec** | Enabled, Disabled. Some platforms don't have it. | Enabled |
-| **3dfx Voodoo Render Thread** | On, Off. Some platforms don't have it. | On |
+| **Model (Close and Reopen)** | **386SX-20**, **386DX-33**, **486DX-33**, **486SX-33**, **486DX2-66**, **486DX4-100**, **Pentium 75**, **Pentium 90**, **Pentium 100**, **Pentium 133**, **Pentium 166** or **Pentium 200**. The model determines the CPU and the available hardware. | 486DX2-66 |
+| **CPU Speed (Close and Reopen)** | **Model Default** uses the model's original clock. Override it with 16, 20, 25, 33, 40, 50, 60, 66, 75, 90, 100, 120, 133, 166 or 200 MHz. Other devices keep their timing. | Model Default |
+| **Main RAM (Close and Reopen)** | 1, 2, 4, 8, 16, 32, 64 or 128 MB. If the model doesn't offer the selected size, it uses the next larger size or its maximum. | 8 MB |
+| **FPU (Close and Reopen)** | **80387** fits an 80387 on a 386 or a 487SX on a 486SX. **None** leaves the socket empty. Other 486s and Pentiums have a built-in FPU. | 80387 |
+| **Floppy A Drive (Close and Reopen)** | **Auto** picks the smallest drive that can read the disk at startup. Choose **360 KB 5.25**, **1.2 MB 5.25**, **720 KB 3.5**, **1.44 MB 3.5** or **2.88 MB 3.5** to fix the drive type. | Auto |
+| **Floppy B Drive (Close and Reopen)** | **Auto** picks the drive for the disk in B. The fixed types are **360 KB 5.25**, **1.2 MB 5.25**, **720 KB 3.5**, **1.44 MB 3.5** and **2.88 MB 3.5**. | Auto |
+| **Video Card (Close and Reopen)** | **Model Default** uses the GD5428 ISA on a 386, the GD5428 VL-Bus on a 486 and the GD5446 PCI on a Pentium. Choose **IBM CGA**, **IBM EGA**, **VGA**, **SVGA Cirrus GD5428 ISA**, **SVGA Cirrus GD5428 VL-Bus** or **SVGA Cirrus GD5446 PCI** to select a card. If the model lacks the required VL-Bus or PCI slot, Geardox uses the ISA card. | Model Default |
+| **3dfx Voodoo Graphics (Close and Reopen)** | **On** adds a 4 MB [Voodoo](3dfx-Voodoo) as a second video card on Pentium models. **Off** leaves it out. | Off |
+| **Mouse (Close and Reopen)** | **PS/2** connects a PS/2 mouse. **Serial (COM1)** connects a Microsoft serial mouse on COM1. **None** disconnects the mouse. | PS/2 |
+| **CD-ROM Drive (Close and Reopen)** | **None** removes the drive. **Primary Master**, **Primary Slave**, **Secondary Master** or **Secondary Slave** assigns it an IDE position that a hard disk can no longer use. | Secondary Master |
+| **CD-ROM Speed (Close and Reopen)** | **1x**, **2x**, **4x** or **8x** sets the drive speed. Games that stream from CD may need 4x or faster. | 4x |
+| **Drive Timing (Close and Reopen)** | **Real** emulates seek, rotation and spin-up delays. **Fast** shortens them without changing transfer rates. **Auto** uses Fast for games and Real otherwise. | Auto |
+| **Turbo** | **On** runs the CPU at the selected speed. **Off** slows it to a third of that speed for older games. | On |
 
-The game and DOS options, described in [Games](#games) and [DOS](#dos), are in the same category:
+#### Sound and networking
 
-| Option | Choices | Default |
+| Option | Choices and effects | Default |
 | --- | --- | --- |
-| **Game Descriptors (restart)** | Enabled, Disabled | Enabled |
-| **Game Database (restart)** | Enabled, Disabled | Enabled |
-| **Game In Folder (restart)** | 1 to 8 | 1 |
-| **Game Runs (restart)** | Game, 3dfx Voodoo, Setup, DOS Prompt | Game |
-| **Game Saves (restart)** | Save Directory, Game Folder | Save Directory |
-| **Game DOS (restart)** | MS-DOS When Found, FreeDOS | MS-DOS When Found |
-| **DOS Keyboard Layout (restart)** | United States and 13 other layouts | United States |
-| **Built-in DOS Disk (restart)** | MS-DOS When Found, FreeDOS, disabled | MS-DOS When Found |
+| **Sound Card (Close and Reopen)** | **None** leaves the sound card out. **AdLib** provides FM music. **Sound Blaster 1.5**, **Sound Blaster 2.0**, **Sound Blaster Pro**, **Sound Blaster Pro 2** and **Sound Blaster 16** also play digital samples. | Sound Blaster 16 |
+| **Sound Card IRQ (Close and Reopen)** | **5** or **7** selects the Sound Blaster interrupt. Match it in the game's setup. | 5 |
+| **Sound Card DMA (Close and Reopen)** | **1** or **3** selects the 8-bit DMA channel for digital audio. Match it in the game's setup. | 1 |
+| **MPU-401 (Close and Reopen)** | **Intelligent** includes the sequencer some older MT-32 games need. **UART Only** provides a simple MIDI port. **Off** disables the port. | Intelligent |
+| **MIDI Out** | **Built-in Synth** plays music with the core's MT-32 or General MIDI synth. **External Port** sends it to RetroArch's [MIDI output](#midi). | Built-in Synth |
+| **Built-in MT-32 Model** | **Auto** prefers a CM-32L, then an MT-32. Choose **MT-32 (old)**, **MT-32 (new)** or **CM-32L** to request a specific model. You need its ROMs. | Auto |
+| **Gravis UltraSound (Close and Reopen)** | **On** adds a [Gravis UltraSound](Gravis-UltraSound) at address `240h` alongside the sound card. **Off** leaves it out. | Off |
+| **Serial Link (Next Netplay Session)** | **None** leaves the link off. **Null Modem** connects two PCs directly. **Modem** lets you dial another PC by number. Appears only during [netplay](#netplay). | None |
+
+#### Games and DOS
+
+| Option | Choices and effects | Default |
+| --- | --- | --- |
+| **Game Descriptors (Close and Reopen)** | **Enabled** opens [games](#games) with their settings. **Disabled** treats a game folder or ZIP as a data disk. | Enabled |
+| **Game Database (Close and Reopen)** | **Enabled** looks up games without a descriptor in the [game database](Game-Database). **Disabled** skips the lookup. A local `.gdox` takes priority. | Enabled |
+| **Game In Folder (Close and Reopen)** | 1 to 8. Selects a game by its position in alphabetical order in a folder or ZIP. | 1 |
+| **Game Runs (Restart)** | **Game** launches the game. **3dfx Voodoo** runs its separate 3dfx program. **Setup** runs its configuration program. **DOS Prompt** opens a prompt on the game's drive. | Game |
+| **Game Saves (Close and Reopen)** | **Save Directory** keeps changes in RetroArch's save directory. **Game Folder** writes back to a writable game folder. ZIPs and read-only folders always use the save directory. See [Game Saves](Game-Saves). | Save Directory |
+| **Game DOS (Close and Reopen)** | **MS-DOS When Found** uses your imported MS-DOS if available, unless the descriptor requests FreeDOS. **FreeDOS** forces FreeDOS. Games that boot their own disk image use the DOS on it. | MS-DOS When Found |
+| **DOS Keyboard Layout (Close and Reopen)** | United States, Belgium, Brazil, Finland, France, Germany, Italy, Latin America, Netherlands, Spain, Sweden, Switzerland (French), Switzerland (German) or United Kingdom. Sets the layout for games and new built-in disks. A descriptor can override it. | United States |
+| **Built-in DOS Disk (Close and Reopen)** | When content has no hard disk, **MS-DOS When Found** attaches your MS-DOS disk or falls back to FreeDOS. **FreeDOS** always attaches the FreeDOS disk. **Disabled** leaves the built-in disk out. | MS-DOS When Found |
+
+#### Boot and performance
+
+| Option | Choices and effects | Default |
+| --- | --- | --- |
+| **Boot Device (Restart)** | **Auto** follows the BIOS boot order. **Floppy 1**, **Floppy 2**, **Hard Disk** or **CD-ROM** selects a boot device. Games launched by Geardox choose their own. | Auto |
+| **BIOS Boot Menu (Restart)** | **Enabled** gives you 2.5 seconds to press `Esc` and open the boot menu. **Disabled** skips the prompt. | Disabled |
+| **CMOS (Close and Reopen)** | **Shared** keeps one set of [BIOS settings](#bios-settings) per model. **Per Game** keeps them in each game's save file. | Shared |
+| **Clock Start (Restart)** | **Host time** uses your computer's clock. **Fixed date** starts on January 1, 1990, so players can start with the same clock. | Host time |
+| **CPU Dynarec** | **Enabled** recompiles CPU instructions for faster emulation in most games. **Disabled** uses the interpreter. Only available in builds with the recompiler. | Enabled |
+| **3dfx Voodoo Render Thread** | **On** draws Voodoo graphics on separate threads. **Off** draws them on the emulation thread. Only available in builds with threaded Voodoo rendering. | On |
 
 ## Controllers
 
@@ -239,7 +272,7 @@ L3 on port 1 opens the [virtual keyboard](#virtual-keyboard) by default. The oth
 
 ### PC Joystick
 
-A gamepad on **PC Joystick** drives the PC's game port, as the joystick chosen with the **Joystick** option. That option is **None** by default, so choose a joystick first:
+Set port 1 to **PC Joystick** and choose a [joystick type](Gamepads-Joysticks-and-Mouse#the-gamepad-as-a-joystick) with the **Joystick** core option. Its default is **None**. The gamepad controls depend on the joystick you choose.
 
 | Button | Joystick |
 | --- | --- |
@@ -256,7 +289,7 @@ Your own mouse drives the PC's mouse whatever the ports are set to. **Mouse Sens
 
 ## Virtual Keyboard
 
-The default shortcut on port 1 is **L3**. It shows or hides the [virtual keyboard](Keyboard#virtual-keyboard) while the game runs. With RetroArch's Game Focus on, you can also press `Ctrl+F4` (`Cmd+F4` on Apple systems).
+With the default **Auto** setting, the shortcut on port 1 is usually **L3**. It shows or hides the [virtual keyboard](Keyboard#virtual-keyboard) while the game runs. With RetroArch's Game Focus on, you can also press `Ctrl+F4` (`Cmd+F4` on Apple systems).
 
 In **Quick Menu → Core Options → Input**, **Virtual Keyboard Button** defaults to **Auto**, which prefers L3. With **Automatic Gamepad**, if the game uses L3, **Auto** tries R3. If both are in use, it leaves both to the game. Choose **L3** or **R3** to use a specific stick button, or **Off** to disable the gamepad shortcut. The keyboard hotkey still works.
 
@@ -291,7 +324,7 @@ To choose a different ROM folder or SoundFont for one game, set `mt32_rom_dir` o
 RetroArch's netplay connects the machines of the players, as a [network session](Network-Play) does on the desktop app. Each machine runs on its own, and netplay carries their network and serial traffic. Up to 8 machines can join.
 
 - Starting a session fits the NE2000 network card, when the machine has no network card and no serial link.
-- **Serial Link (restart)** appears during a session. It connects COM1 as a null modem or a modem, or COM2 when a serial mouse uses COM1. A descriptor's own setting wins.
+- **Serial Link (Next Netplay Session)** appears during a session. Changes take effect when you start a new session. It connects COM1 as a null modem or a modem, or COM2 when a serial mouse uses COM1. A descriptor's own setting wins.
 - When the network devices change, a game that has just started restarts by itself. For one that has run longer, the core asks you to restart the content.
 
 ## What the Core Doesn't Have

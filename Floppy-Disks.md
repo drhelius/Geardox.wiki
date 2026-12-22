@@ -99,4 +99,4 @@ A small icon in the corner of the picture lights up when a drive works. **Emulat
 
 ## RetroArch
 
-In RetroArch, use **Disc Control** to change floppies. Floppies use a working copy in `geardox/Disks` in RetroArch's save directory. The save disk of the **Save Disk (restart)** option is written directly. See [Libretro Core](Libretro-Core#changing-discs-and-floppies).
+In RetroArch, use **Disc Control** to change floppies. Floppies use a working copy in `geardox/Disks` in RetroArch's save directory. The save disk of the **Save Disk (Close and Reopen)** option is written directly. See [Libretro Core](Libretro-Core#changing-discs-and-floppies).

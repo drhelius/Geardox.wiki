@@ -69,4 +69,4 @@ Many games play their music from the audio tracks of the CD. The drive plays the
 
 ## RetroArch
 
-In RetroArch, use **Disc Control** to change discs. **Preload CD-ROM (restart)** loads the whole disc image into memory. See [Libretro Core](Libretro-Core).
+In RetroArch, use **Disc Control** to change discs. **Preload CD-ROM (Next Disc)** loads the whole image into memory when you insert a disc. To apply it to the current disc, resume the game, then eject and reinsert the disc. See [Libretro Core](Libretro-Core).

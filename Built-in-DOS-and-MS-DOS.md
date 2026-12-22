@@ -109,9 +109,9 @@ A built-in disk takes its layout when Geardox makes it. To change it later, edit
 In RetroArch:
 
 - Put the MS-DOS setup disk images, or a ZIP of them, in `geardox/msdos` inside RetroArch's system directory. Geardox imports them when content loads, and checks for changes on later loads. Remove the images to go back to FreeDOS.
-- **Game DOS (restart)** set to **FreeDOS** runs every game on FreeDOS. Save it as a game option to switch only one game.
-- **Built-in DOS Disk (restart)** chooses which built-in disk boots when the content has no hard disk.
-- **DOS Keyboard Layout (restart)** chooses the layout.
+- Set **Game DOS (Close and Reopen)** to **FreeDOS** to use FreeDOS even when you have imported MS-DOS. Save the setting as a game option to switch only one game. Games that boot their own disk image use the DOS on it.
+- **Built-in DOS Disk (Close and Reopen)** chooses which built-in disk boots when the content has no hard disk.
+- **DOS Keyboard Layout (Close and Reopen)** sets the layout for games and newly created built-in disks. Existing disks keep their layout.
 - `MS-DOS.hdd` and `FreeDOS.hdd` are in `geardox/System` inside RetroArch's save directory.
 
 See [Libretro Core](Libretro-Core).

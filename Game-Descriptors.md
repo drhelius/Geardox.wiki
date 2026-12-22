@@ -265,9 +265,9 @@ The second line needs `setup_exe` in the descriptor. See [The Setup Program](#th
 
 In RetroArch, you load the descriptor, or the game's folder or ZIP, as content. Some core options take the place of the menus:
 
-- **Game Runs (restart)** chooses what starts: the game, its 3dfx program, its setup or the DOS prompt.
-- **Game Database (restart)** turns recognition on and off.
-- **Game Descriptors (restart)** turns descriptors off. Then the core attaches the folder, or a game's ZIP, as a data disk, next to the built-in disk if that is on. A ZIP of floppy images opens as floppies. Changes go back into a writable folder. A ZIP or a read-only folder keeps its changes in `geardox/Disks` inside RetroArch's save directory.
-- **Game In Folder (restart)** picks the game when a folder has several. Without it, the first one by name opens.
+- **Game Runs (Restart)** starts the game, its 3dfx program, its setup program or the DOS prompt.
+- **Game Database (Close and Reopen)** turns recognition on and off.
+- Set **Game Descriptors (Close and Reopen)** to **Disabled** to skip descriptors. The core then attaches the folder, or a game's ZIP, as a data disk, next to the built-in disk if that is on. A ZIP of floppy images opens as floppies. Changes go back into a writable folder. A ZIP or a read-only folder keeps its changes in `geardox/Disks` inside RetroArch's save directory.
+- **Game In Folder (Close and Reopen)** picks the game when a folder has several. The default is the first game by name.
 
-Restart the content after you change one of these. The core hides the machine options that the descriptor sets. See [Libretro Core](Libretro-Core).
+For **Game Runs**, choose **Quick Menu → Restart**. For the other three options, choose **Quick Menu → Close Content** and load the game again. The core hides the machine options that the descriptor sets. See [Libretro Core](Libretro-Core).

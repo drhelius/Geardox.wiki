@@ -182,6 +182,10 @@ In RetroArch, turn on **Rewind Support** in **Quick Menu → Rewind**. If it's a
 
 ## RetroArch
 
+### RetroArch doesn't offer Geardox for some files
+
+Run **Online Updater → Update Core Info Files**. Check that the [core supports the file type](Libretro-Core#loading-content).
+
 ### The keyboard doesn't reach the game
 
 Turn on RetroArch's Game Focus, `Scroll Lock` by default. See [Libretro Core](Libretro-Core#keyboard).

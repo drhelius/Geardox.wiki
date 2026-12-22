@@ -38,7 +38,7 @@ The releases have a desktop zip for FreeBSD on x64. It needs the `sdl3` package.
 
 ## RetroArch
 
-The releases include builds of the core for some systems. On other systems, build the core from source. See [Libretro Core](Libretro-Core).
+If your RetroArch offers **Online Updater → Core Downloader**, select **DOS (Geardox)** there. See [Libretro Core](Libretro-Core).
 
 ## MCP Bundles
 

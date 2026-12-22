@@ -1,10 +1,12 @@
 Geardox is also a **libretro core**. Libretro is an interface that lets one emulator run inside many frontends, the best known being RetroArch. The core runs the same emulation as the desktop app, on many more platforms, such as Android, iOS, consoles and handhelds.
 
-This page explains how the core differs from the desktop app: what it loads, where it keeps its files, its options and its controls.
+This page explains how the core differs from the desktop app. The [libretro documentation](https://docs.libretro.com/library/geardox/) has the full reference.
 
 ## Getting the Core
 
-The [releases page](https://github.com/drhelius/Geardox/releases) has builds of the core for some systems. On other systems, build the core from source, as the [build instructions](https://github.com/drhelius/Geardox#build-instructions) explain.
+If your RetroArch offers **Online Updater → Core Downloader**, select **DOS (Geardox)** there. Otherwise, see the RetroArch instructions for your platform.
+
+Also run **Online Updater → Update Core Info Files**. RetroArch uses these files to know which file types the core opens.
 
 The core needs no BIOS or system files. The BIOS and FreeDOS are built in.
 

@@ -1095,7 +1095,7 @@ A game can be listed more than once, when different releases start differently.
 | Top Gun | `TOPGUN.EXE` |  | CGA |
 | Top Gun Danger Zone | `TGIIPVGA.EXE` |  |  |
 | Top Gun: Fire at Will | `TOPGUN\TOPGUN.EXE` | `TOPGUN\SETUP.EXE` | IRQ 7 |
-| Tornado Operation Desert Storm | `D:\TORNADO.CD\AMP\AMP.EXE` |  | 16 MB, Upper memory, MT-32 |
+| Tornado Operation Desert Storm | `D:\GO.BAT` |  | 16 MB, Upper memory, MT-32 |
 | Total Carnage | `CARNAGE.EXE` |  | EMS |
 | Tower Toppler | `NEBEGA.EXE` |  | EGA |
 | Toyota Celica GT Rally | `RALLY.EXE` |  |  |
@@ -1251,7 +1251,7 @@ A game can be listed more than once, when different releases start differently.
 | Zaxxon | `ZAXXONP.COM` |  | CGA |
 | Zelda Classic | `ZELDA.EXE` | `AGSETUP.EXE` | 64 MB, General MIDI |
 | Zeliard | `ZELIARD.EXE` |  |  |
-| Zone 66 | `ZONE66.EXE` |  | No memory manager |
+| Zone 66 | `ZONE66.EXE` |  | No memory manager, No mouse |
 | Zool | `START.EXE` |  |  |
 | Zool 2 | `ZOOL2.EXE` |  |  |
 | Zork I: The Great Underground Empire | `ZORK1.COM` | `SETUP.EXE` | 386SX-20, Turbo off |

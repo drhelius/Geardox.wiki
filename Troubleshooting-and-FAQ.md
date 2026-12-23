@@ -20,7 +20,7 @@ Run `brew trust --tap drhelius/geardome`, and install again.
 
 ### The game opens at the DOS prompt
 
-Geardox doesn't recognize the game, or its descriptor names no program. Type the name of the game's program, or save a descriptor with **Game → Game Files → Save Descriptor...** so that it starts by itself next time. See [Playing Games](Playing-Games#make-a-game-start-by-itself).
+Geardox doesn't recognize the game, and says **Game not recognised**, or its descriptor names no program. Type the name of the game's program, or save a descriptor with **Game → Game Files → Save Descriptor...** so that it starts by itself next time. See [Playing Games](Playing-Games#make-a-game-start-by-itself).
 
 ### DOS says "Bad command or filename"
 

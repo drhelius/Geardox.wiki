@@ -22,7 +22,7 @@ Geardox decides how to start a game in one of three ways:
 
 1. **A game descriptor.** This is a small text file, with the `.gdox` extension, that says where the game is, what to run and what the PC needs. A descriptor at the top of the game's folder or ZIP is used when you open the folder or ZIP. It always wins over the game database. See [Game Descriptors](Game-Descriptors).
 2. **The game database.** Geardox recognizes hundreds of games by their files, also in subfolders, and starts them with the settings they need. A notification says **Recognised from the game database**. **Game → Use Game Database** turns recognition off. See [Game Database](Game-Database).
-3. **Neither.** The game opens at the **DOS prompt**, where you type commands, in the game's folder on C:. You can then run it yourself. See [DOS Basics](DOS-Basics).
+3. **Neither.** A notification says **Game not recognised**, and the game opens at the **DOS prompt**, where you type commands, in the game's folder on C:. You can then run it yourself. See [DOS Basics](DOS-Basics).
 
 When a folder holds more than one game, such as a collection, Geardox asks which one to play.
 
@@ -53,7 +53,7 @@ Many games need their setup program run once, to choose a sound card. **Game →
 
 | Choice | What it does |
 | --- | --- |
-| **Game** | Starts the game. This is the normal choice. A game whose program Geardox doesn't know starts at the DOS prompt. |
+| **Game** | Starts the game. This is the normal choice. It is disabled for a game whose program Geardox doesn't know, which starts at the DOS prompt. |
 | **3dfx Voodoo** | Starts the game's 3dfx program, with the 3dfx Voodoo card fitted, for a game that has one. It needs a Pentium model, and for some games the Glide driver. Geardox opens the game again and keeps this choice for it. See [3dfx Voodoo](3dfx-Voodoo). |
 | **Setup** | Runs the game's setup program, when its descriptor names one. |
 | **DOS Prompt** | Leaves you at the DOS prompt in the game's folder. |

@@ -65,6 +65,8 @@ As on a real PC, hard disks only change while the PC is off. When you attach or 
 
 Use **Drives → Hard Disks → Reset to Apply Changes**, or **Geardox → Reset** (`Ctrl+Shift+R`).
 
+If you detach or replace the C: disk of an open game, that reset also closes the game. Its saves are kept.
+
 ## Folders and ZIPs as Disks
 
 **Attach Folder...** turns a folder of your computer into a FAT16 hard disk. A ZIP attached with **Attach...** works the same way. This is the easy way to copy files to and from the PC.

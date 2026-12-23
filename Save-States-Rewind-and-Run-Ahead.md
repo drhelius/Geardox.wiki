@@ -77,6 +77,8 @@ With the debugger enabled, rewind takes a snapshot every frame and at every stop
 
 **Geardox → Run-Ahead** chooses **Disabled**, the default, or **1 Frame**, **2 Frames** or **3 Frames**. Each frame of run-ahead multiplies the work of the emulation, so use the lowest value that feels right.
 
+If the computer can't keep full speed, Geardox lowers the number of frames by itself, down to none, and raises it again, up to your choice, when there is room. A **Run-Ahead reduced** notification tells you when it stays lowered. The setting in the menu doesn't change.
+
 Run-ahead rolls back the hard disk writes of its extra frames, and keeps those of the frame you play. It pauses itself during fast forward, with the debugger enabled, and while a VGM recording runs.
 
 ## Fast Forward

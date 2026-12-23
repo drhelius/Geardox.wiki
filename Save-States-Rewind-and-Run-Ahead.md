@@ -89,7 +89,7 @@ The built-in MIDI synths are silent during fast forward. Turning on vertical syn
 
 **Geardox → Pause** (`Ctrl+Shift+P`) stops the PC where it is.
 
-Geardox also pauses when you switch to another window. **Emulator → Pause When Inactive** turns this off. It doesn't pause during a [network session](Network-Play), or while the [MCP server](MCP-Server-and-Agent-Skills) runs.
+Geardox keeps running when you switch to another window. To pause it then, turn on **Emulator → Pause When Inactive**, off by default. It doesn't pause during a [network session](Network-Play), or while the [MCP server](MCP-Server-and-Agent-Skills) runs.
 
 **Emulator → Start Paused** pauses the PC as soon as you power it on or reset it, and when a game opens. When Geardox turns the PC on as it starts, it only applies with the debugger enabled.
 

@@ -375,6 +375,7 @@ A game can be listed more than once, when different releases start differently.
 | Dungeon Keeper Gold | `KEEPER.EXE` | `SOUND\SETSOUND.EXE` | Pentium 90, 32 MB |
 | Dungeon Keeper Gold: Deeper Dungeons | `DEEPER.EXE` | `SOUND\SETSOUND.EXE` | Pentium 90, 32 MB |
 | Dungeon Master | `DM.EXE` |  |  |
+| Dungeon Master II: The Legend of Skullkeep | `IBMIOP.EXE` | `SETUP.EXE` | IRQ 7 |
 | Dungeons Of Kroz | `DUNGEONS.COM` |  |  |
 | Dungeons Of Kroz 2 | `DUNGEONS.EXE` |  |  |
 

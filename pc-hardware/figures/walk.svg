@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="401" viewBox="0 0 1100 401" role="img"><title>A page walk    /    linear address 0001201Ch</title>
+<rect x="0" y="0" width="1100" height="401" rx="0" fill="#faf8f0" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="10" height="401" rx="0" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="36" y="41" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">A page walk    /    linear address 0001201Ch</text>
+<path d="M 36 60 H1068" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="207" y="109" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#536877">Directory index</text>
+<rect x="64" y="125" width="287" height="48" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="207.5" y="155.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">0</text>
+<path d="M 207 176 V255 m-8 -12 l8 12 8 -12" stroke="#536877" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="224" y="221" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#142f42">× 4</text>
+<rect x="64" y="260" width="287" height="48" rx="6" fill="#142f42" stroke="none" stroke-width="1"/>
+<text x="207.5" y="290.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">00100000h</text>
+<text x="207" y="337" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Directory at CR3</text>
+<path d="M 352 283 H403 m-10 -6 l10 6 -10 6" stroke="#536877" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="551" y="109" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#536877">Table index</text>
+<rect x="408" y="125" width="287" height="48" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="551.5" y="155.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">012h</text>
+<path d="M 551 176 V255 m-8 -12 l8 12 8 -12" stroke="#536877" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="568" y="221" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#142f42">× 4</text>
+<rect x="408" y="260" width="287" height="48" rx="6" fill="#142f42" stroke="none" stroke-width="1"/>
+<text x="551.5" y="290.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">00200048h</text>
+<text x="551" y="337" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Page table entry</text>
+<path d="M 696 283 H747 m-10 -6 l10 6 -10 6" stroke="#536877" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="895" y="109" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#536877">Byte offset</text>
+<rect x="752" y="125" width="287" height="48" rx="6" fill="#ac461d" stroke="none" stroke-width="1"/>
+<text x="895.5" y="155.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">01Ch</text>
+<path d="M 895 176 V255 m-8 -12 l8 12 8 -12" stroke="#536877" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="912" y="221" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#142f42">× 1</text>
+<rect x="752" y="260" width="287" height="48" rx="6" fill="#142f42" stroke="none" stroke-width="1"/>
+<text x="895.5" y="290.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">0034501Ch</text>
+<text x="895" y="337" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Physical byte</text>
+<text x="551" y="379" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#536877">Each entry supplies the base for the next addition</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="470" viewBox="0 0 1100 470" role="img"><title>Read with one wait state    /    sample on rising edges</title>
+<rect x="0" y="0" width="1100" height="470" rx="0" fill="#faf8f0" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="10" height="470" rx="0" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="36" y="41" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">Read with one wait state    /    sample on rising edges</text>
+<path d="M 36 60 H1068" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<rect x="610" y="102" width="210" height="310" rx="0" fill="#ffebd4" stroke="none" stroke-width="1"/>
+<path d="M 190 102 V416" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="190" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">0</text>
+<path d="M 400 102 V416" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="400" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">1</text>
+<path d="M 610 102 V416" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="610" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">2</text>
+<path d="M 820 102 V416" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="820" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">3</text>
+<path d="M 1030 102 V416" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="1030" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">4</text>
+<text x="40" y="148" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Clock</text>
+<path d="M 163.75 154 V154 H190.0 V128 H216.25 V128 H242.5 V128 H268.75 V128 H295.0 V154 H321.25 V154 H347.5 V154 H373.75 V154 H400.0 V128 H426.25 V128 H452.5 V128 H478.75 V128 H505.0 V154 H531.25 V154 H557.5 V154 H583.75 V154 H610.0 V128 H636.25 V128 H662.5 V128 H688.75 V128 H715.0 V154 H741.25 V154 H767.5 V154 H793.75 V154 H820.0 V128 H846.25 V128 H872.5 V128 H898.75 V128 H925.0 V154 H951.25 V154 H977.5 V154 H1003.75 V154 H1030.0 V128 H1056.25" stroke="#225779" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="40" y="210" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">START#</text>
+<path d="M 165 190 V190 H191.25 V190 H217.5 V216 H243.75 V216 H270.0 V216 H296.25 V216 H322.5 V216 H348.75 V216 H375.0 V216 H401.25 V216 H427.5 V190 H453.75 V190 H480.0 V190 H506.25 V190 H532.5 V190 H558.75 V190 H585.0 V190 H611.25 V190 H637.5 V190 H663.75 V190 H690.0 V190 H716.25 V190 H742.5 V190 H768.75 V190 H795.0 V190 H821.25 V190 H847.5 V190 H873.75 V190 H900.0 V190 H926.25 V190 H952.5 V190 H978.75 V190 H1005.0 V190 H1031.25" stroke="#225779" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="40" y="272" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">READY#</text>
+<path d="M 165 252 V252 H191.25 V252 H217.5 V252 H243.75 V252 H270.0 V252 H296.25 V252 H322.5 V252 H348.75 V252 H375.0 V252 H401.25 V252 H427.5 V252 H453.75 V252 H480.0 V252 H506.25 V252 H532.5 V252 H558.75 V252 H585.0 V252 H611.25 V252 H637.5 V278 H663.75 V278 H690.0 V278 H716.25 V278 H742.5 V278 H768.75 V278 H795.0 V278 H821.25 V278 H847.5 V252 H873.75 V252 H900.0 V252 H926.25 V252 H952.5 V252 H978.75 V252 H1005.0 V252 H1031.25" stroke="#ac461d" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="40" y="334" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Address</text>
+<path d="M 165 327 H215 l13 -14 H850 l13 14 H1050 M215 327 l13 14 H850 l13 -14" stroke="#007968" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="532.5" y="334" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007968">Selected address</text>
+<text x="40" y="396" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Data</text>
+<path d="M 165 389 H696 l13 -14 H850 l13 14 H1050 M696 389 l13 14 H850 l13 -14" stroke="#007968" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="773.0" y="396" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007968">Valid</text>
+<text x="715" y="446" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ac461d">Wait</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="410" viewBox="0 0 1100 410" role="img"><title>One circular audio buffer    /    two ownership changes</title>
+<rect x="0" y="0" width="1100" height="410" rx="0" fill="#faf8f0" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="10" height="410" rx="0" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="36" y="41" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">One circular audio buffer    /    two ownership changes</text>
+<path d="M 36 60 H1068" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="274" cy="218" r="122" fill="none" stroke="#d5efe7" stroke-width="49"/>
+<path d="M 274 96 A122 122 0 0 1 274 340" stroke="#007968" stroke-width="49" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 274 340 A122 122 0 0 1 274 96" stroke="#225779" stroke-width="49" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="396" y="226" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#ffffff">A</text>
+<text x="152" y="226" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#ffffff">B</text>
+<text x="274" y="209" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#007968">Play A</text>
+<text x="274" y="239" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#142f42">Refill B</text>
+<text x="274" y="391" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Half A active</text>
+<circle cx="826" cy="218" r="122" fill="none" stroke="#d5efe7" stroke-width="49"/>
+<path d="M 826 96 A122 122 0 0 1 826 340" stroke="#007968" stroke-width="49" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 826 340 A122 122 0 0 1 826 96" stroke="#225779" stroke-width="49" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="948" y="226" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#ffffff">A</text>
+<text x="704" y="226" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#ffffff">B</text>
+<text x="826" y="209" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#225779">Play B</text>
+<text x="826" y="239" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#142f42">Refill A</text>
+<text x="826" y="391" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Half B active</text>
+<path d="M 457 218 H637 m-10 -6 l10 6 -10 6" stroke="#ac461d" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="548" y="194" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ac461d">IRQ5</text>
+<text x="548" y="257" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">23.22 ms</text>
+</svg>

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="376" viewBox="0 0 1100 376" role="img"><title>Building a 32-bit bank    /    eight chips in parallel</title>
+<rect x="0" y="0" width="1100" height="376" rx="0" fill="#faf8f0" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="10" height="376" rx="0" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="36" y="41" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">Building a 32-bit bank    /    eight chips in parallel</text>
+<path d="M 36 60 H1068" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 66 121 H1033" stroke="#225779" stroke-width="4" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="550" y="101" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#225779">Shared row and column address</text>
+<path d="M 116 121 V186" stroke="#225779" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="116" cy="121" r="5" fill="#225779" stroke="none" stroke-width="1"/>
+<rect x="68" y="155" width="96" height="98" rx="5" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="116" y="192" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#ffffff">1M × 4</text>
+<text x="116" y="227" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#ffffff">Chip 0</text>
+<path d="M 92 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 108 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 124 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 140 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="116" y="303" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#142f42">D3…0</text>
+<rect x="67" y="318" width="222" height="38" rx="6" fill="#d5efe7" stroke="none" stroke-width="1"/>
+<text x="178.0" y="343.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">Byte 0</text>
+<path d="M 240 121 V186" stroke="#225779" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="240" cy="121" r="5" fill="#225779" stroke="none" stroke-width="1"/>
+<rect x="192" y="155" width="96" height="98" rx="5" fill="#225779" stroke="none" stroke-width="1"/>
+<text x="240" y="192" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#ffffff">1M × 4</text>
+<text x="240" y="227" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#ffffff">Chip 1</text>
+<path d="M 216 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 232 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 248 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 264 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="240" y="303" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#142f42">D7…4</text>
+<path d="M 364 121 V186" stroke="#225779" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="364" cy="121" r="5" fill="#225779" stroke="none" stroke-width="1"/>
+<rect x="316" y="155" width="96" height="98" rx="5" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="364" y="192" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#ffffff">1M × 4</text>
+<text x="364" y="227" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#ffffff">Chip 2</text>
+<path d="M 340 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 356 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 372 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 388 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="364" y="303" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#142f42">D11…8</text>
+<rect x="315" y="318" width="222" height="38" rx="6" fill="#d5efe7" stroke="none" stroke-width="1"/>
+<text x="426.0" y="343.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">Byte 1</text>
+<path d="M 488 121 V186" stroke="#225779" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="488" cy="121" r="5" fill="#225779" stroke="none" stroke-width="1"/>
+<rect x="440" y="155" width="96" height="98" rx="5" fill="#225779" stroke="none" stroke-width="1"/>
+<text x="488" y="192" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#ffffff">1M × 4</text>
+<text x="488" y="227" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#ffffff">Chip 3</text>
+<path d="M 464 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 480 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 496 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 512 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="488" y="303" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#142f42">D15…12</text>
+<path d="M 612 121 V186" stroke="#225779" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="612" cy="121" r="5" fill="#225779" stroke="none" stroke-width="1"/>
+<rect x="564" y="155" width="96" height="98" rx="5" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="612" y="192" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#ffffff">1M × 4</text>
+<text x="612" y="227" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#ffffff">Chip 4</text>
+<path d="M 588 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 604 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 620 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 636 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="612" y="303" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#142f42">D19…16</text>
+<rect x="563" y="318" width="222" height="38" rx="6" fill="#d5efe7" stroke="none" stroke-width="1"/>
+<text x="674.0" y="343.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">Byte 2</text>
+<path d="M 736 121 V186" stroke="#225779" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="736" cy="121" r="5" fill="#225779" stroke="none" stroke-width="1"/>
+<rect x="688" y="155" width="96" height="98" rx="5" fill="#225779" stroke="none" stroke-width="1"/>
+<text x="736" y="192" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#ffffff">1M × 4</text>
+<text x="736" y="227" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#ffffff">Chip 5</text>
+<path d="M 712 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 728 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 744 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 760 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="736" y="303" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#142f42">D23…20</text>
+<path d="M 860 121 V186" stroke="#225779" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="860" cy="121" r="5" fill="#225779" stroke="none" stroke-width="1"/>
+<rect x="812" y="155" width="96" height="98" rx="5" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="860" y="192" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#ffffff">1M × 4</text>
+<text x="860" y="227" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#ffffff">Chip 6</text>
+<path d="M 836 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 852 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 868 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 884 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="860" y="303" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#142f42">D27…24</text>
+<rect x="811" y="318" width="222" height="38" rx="6" fill="#d5efe7" stroke="none" stroke-width="1"/>
+<text x="922.0" y="343.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">Byte 3</text>
+<path d="M 984 121 V186" stroke="#225779" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="984" cy="121" r="5" fill="#225779" stroke="none" stroke-width="1"/>
+<rect x="936" y="155" width="96" height="98" rx="5" fill="#225779" stroke="none" stroke-width="1"/>
+<text x="984" y="192" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#ffffff">1M × 4</text>
+<text x="984" y="227" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#ffffff">Chip 7</text>
+<path d="M 960 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 976 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 992 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 1008 253 v27" stroke="#142f42" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="984" y="303" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#142f42">D31…28</text>
+</svg>

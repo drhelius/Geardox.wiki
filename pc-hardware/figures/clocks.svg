@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="350" viewBox="0 0 1100 350" role="img"><title>One expansion clock    /    120 ns</title>
+<rect x="0" y="0" width="1100" height="350" rx="0" fill="#faf8f0" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="10" height="350" rx="0" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="36" y="41" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">One expansion clock    /    120 ns</text>
+<path d="M 36 60 H1068" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 190 102 V305" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="190" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">0</text>
+<path d="M 295 102 V305" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="295" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">1</text>
+<path d="M 400 102 V305" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="400" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">2</text>
+<path d="M 505 102 V305" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="505" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">3</text>
+<path d="M 610 102 V305" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="610" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">4</text>
+<path d="M 715 102 V305" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="715" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">5</text>
+<path d="M 820 102 V305" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="820" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">6</text>
+<path d="M 925 102 V305" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="925" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">7</text>
+<path d="M 1030 102 V305" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="1030" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">8</text>
+<text x="40" y="144" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Core</text>
+<path d="M 190 124 V124 H242.5 V150 H295.0 V124 H347.5 V150 H400.0 V124 H452.5 V150 H505.0 V124 H557.5 V150 H610.0 V124 H662.5 V150 H715.0 V124 H767.5 V150 H820.0 V124 H872.5 V150 H925.0 V124 H977.5 V150 H1030.0" stroke="#007968" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="40" y="217" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Host bus</text>
+<path d="M 190 197 V197 H295.0 V223 H400.0 V197 H505.0 V223 H610.0 V197 H715.0 V223 H820.0 V197 H925.0 V223 H1030.0" stroke="#225779" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="40" y="290" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Expansion</text>
+<path d="M 190 270 V270 H400.0 V296 H610.0 V270 H820.0 V296 H1030.0" stroke="#ac461d" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="610" y="332" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#536877">Each numbered interval lasts 15 ns</text>
+</svg>

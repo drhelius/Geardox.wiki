@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="395" viewBox="0 0 1100 395" role="img"><title>Power sequencing    /    one ATX cold start</title>
+<rect x="0" y="0" width="1100" height="395" rx="0" fill="#faf8f0" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="10" height="395" rx="0" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="36" y="41" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">Power sequencing    /    one ATX cold start</text>
+<path d="M 36 60 H1068" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="40" y="131" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Standby</text>
+<path d="M 218 82 V371" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<path d="M 190 137 H190 L218 111 H1050" stroke="#007968" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="40" y="186" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">PS_ON#</text>
+<path d="M 370 82 V371" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<path d="M 190 166 H370 V192 H1050" stroke="#ac461d" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="40" y="241" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Main rails</text>
+<path d="M 515 82 V371" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<path d="M 190 247 H487 L515 221 H1050" stroke="#007968" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="40" y="296" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Power good</text>
+<path d="M 725 82 V371" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<path d="M 190 302 H725 V276 H1050" stroke="#225779" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="40" y="351" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">CPU RESET</text>
+<path d="M 889 82 V371" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<path d="M 190 331 H889 V357 H1050" stroke="#ac461d" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+</svg>

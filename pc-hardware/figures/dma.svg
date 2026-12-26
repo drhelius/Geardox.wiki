@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="407" viewBox="0 0 1100 407" role="img"><title>One DMA write    /    device to memory</title>
+<rect x="0" y="0" width="1100" height="407" rx="0" fill="#faf8f0" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="10" height="407" rx="0" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="36" y="41" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">One DMA write    /    device to memory</text>
+<path d="M 36 60 H1068" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<rect x="400" y="96" width="301" height="48" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="550.5" y="126.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">DMA controller</text>
+<rect x="56" y="247" width="261" height="48" rx="6" fill="#142f42" stroke="none" stroke-width="1"/>
+<text x="186.5" y="277.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Floppy controller</text>
+<rect x="793" y="247" width="245" height="48" rx="6" fill="#225779" stroke="none" stroke-width="1"/>
+<text x="915.5" y="277.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Main memory</text>
+<path d="M 139 246 V112 H398 m-12 -7 l12 7 -12 7" stroke="#007968" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 401 134 H248 V244 m-7 -12 l7 12 7 -12" stroke="#007968" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 697 117 H914 V244 m-7 -12 l7 12 7 -12" stroke="#007968" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="206" y="100" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">DREQ</text>
+<text x="265" y="185" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">DACK# and IOR#</text>
+<text x="891" y="185" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">Address and MEMW#</text>
+<path d="M 188 295 V352 H918 V298 m-9 13 l9 -13 9 13" stroke="#ac461d" stroke-width="5" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="550" y="334" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#ac461d">One data byte</text>
+</svg>

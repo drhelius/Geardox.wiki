@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="353" viewBox="0 0 1100 353" role="img"><title>A scheduled USB poll    /    UHCI</title>
+<rect x="0" y="0" width="1100" height="353" rx="0" fill="#faf8f0" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="10" height="353" rx="0" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="36" y="41" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">A scheduled USB poll    /    UHCI</text>
+<path d="M 36 60 H1068" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="49" y="106" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#007968">Host memory</text>
+<rect x="40" y="123" width="740" height="113" rx="8" fill="#d5efe7" stroke="none" stroke-width="1"/>
+<rect x="63" y="155" width="211" height="48" rx="6" fill="#225779" stroke="none" stroke-width="1"/>
+<text x="168.5" y="185.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">List entry 5</text>
+<path d="M 274 179 H300 m-10 -6 l10 6 -10 6" stroke="#536877" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<rect x="302" y="155" width="211" height="48" rx="6" fill="#225779" stroke="none" stroke-width="1"/>
+<text x="407.5" y="185.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Queue head</text>
+<path d="M 513 179 H539 m-10 -6 l10 6 -10 6" stroke="#536877" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<rect x="541" y="155" width="211" height="48" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="646.5" y="185.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Transfer descriptor</text>
+<rect x="812" y="155" width="230" height="48" rx="6" fill="#142f42" stroke="none" stroke-width="1"/>
+<text x="927.0" y="185.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Host controller</text>
+<path d="M 812 179 H782 m11 -7 l-11 7 11 7" stroke="#536877" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 929 204 V264 m-7 -10 l7 10 7 -10" stroke="#ac461d" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<rect x="812" y="267" width="230" height="48" rx="6" fill="#ac461d" stroke="none" stroke-width="1"/>
+<text x="927.0" y="297.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Keyboard</text>
+<text x="948" y="243" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#ac461d">IN</text>
+<text x="58" y="286" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#142f42">List base + 4 × (frame number AND 03FFh)</text>
+<text x="58" y="317" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#225779">00120000h + 4 × 5 = 00120014h</text>
+</svg>

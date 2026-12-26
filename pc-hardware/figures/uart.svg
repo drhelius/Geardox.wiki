@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="328" viewBox="0 0 1100 328" role="img"><title>Serial character 53h    /    8N1</title>
+<rect x="0" y="0" width="1100" height="328" rx="0" fill="#faf8f0" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="10" height="328" rx="0" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="36" y="41" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">Serial character 53h    /    8N1</text>
+<path d="M 36 60 H1068" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 182 112 V290" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="221" y="95" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">Idle</text>
+<path d="M 261 112 V290" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="300" y="95" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">Start</text>
+<path d="M 340 112 V290" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="379" y="95" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">D0</text>
+<path d="M 419 112 V290" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="458" y="95" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">D1</text>
+<path d="M 498 112 V290" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="537" y="95" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">D2</text>
+<path d="M 577 112 V290" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="616" y="95" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">D3</text>
+<path d="M 656 112 V290" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="695" y="95" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">D4</text>
+<path d="M 735 112 V290" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="774" y="95" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">D5</text>
+<path d="M 814 112 V290" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="853" y="95" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">D6</text>
+<path d="M 893 112 V290" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="932" y="95" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">D7</text>
+<path d="M 972 112 V290" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="1011" y="95" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">Stop</text>
+<text x="40" y="157" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Logic</text>
+<path d="M 182 137 V137 H261 V163 H340 V137 H419 V137 H498 V163 H577 V163 H656 V137 H735 V163 H814 V137 H893 V163 H972 V137 H1051" stroke="#007968" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="221" y="187" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">1</text>
+<text x="300" y="187" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">0</text>
+<circle cx="300" cy="163" r="5" fill="#ac461d" stroke="none" stroke-width="1"/>
+<text x="379" y="187" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">1</text>
+<circle cx="379" cy="137" r="5" fill="#ac461d" stroke="none" stroke-width="1"/>
+<text x="458" y="187" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">1</text>
+<circle cx="458" cy="137" r="5" fill="#ac461d" stroke="none" stroke-width="1"/>
+<text x="537" y="187" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">0</text>
+<circle cx="537" cy="163" r="5" fill="#ac461d" stroke="none" stroke-width="1"/>
+<text x="616" y="187" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">0</text>
+<circle cx="616" cy="163" r="5" fill="#ac461d" stroke="none" stroke-width="1"/>
+<text x="695" y="187" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">1</text>
+<circle cx="695" cy="137" r="5" fill="#ac461d" stroke="none" stroke-width="1"/>
+<text x="774" y="187" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">0</text>
+<circle cx="774" cy="163" r="5" fill="#ac461d" stroke="none" stroke-width="1"/>
+<text x="853" y="187" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">1</text>
+<circle cx="853" cy="137" r="5" fill="#ac461d" stroke="none" stroke-width="1"/>
+<text x="932" y="187" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">0</text>
+<circle cx="932" cy="163" r="5" fill="#ac461d" stroke="none" stroke-width="1"/>
+<text x="1011" y="187" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">1</text>
+<circle cx="1011" cy="137" r="5" fill="#ac461d" stroke="none" stroke-width="1"/>
+<text x="40" y="244" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Cable</text>
+<path d="M 182 250 V250 H261 V224 H340 V250 H419 V250 H498 V224 H577 V224 H656 V250 H735 V224 H814 V250 H893 V224 H972 V250 H1051" stroke="#225779" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="221" y="274" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">−</text>
+<text x="300" y="274" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">+</text>
+<text x="379" y="274" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">−</text>
+<text x="458" y="274" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">−</text>
+<text x="537" y="274" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">+</text>
+<text x="616" y="274" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">+</text>
+<text x="695" y="274" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">−</text>
+<text x="774" y="274" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">+</text>
+<text x="853" y="274" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">−</text>
+<text x="932" y="274" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">+</text>
+<text x="1011" y="274" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">−</text>
+<text x="617" y="308" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#ac461d">The receiver checks each interval near its center</text>
+</svg>

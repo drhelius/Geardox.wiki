@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="320" viewBox="0 0 1100 320" role="img"><title>The setup budget    /    30 ns period</title>
+<rect x="0" y="0" width="1100" height="320" rx="0" fill="#faf8f0" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="10" height="320" rx="0" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="36" y="41" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">The setup budget    /    30 ns period</text>
+<path d="M 36 60 H1068" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 190 101 V275" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="190" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">0 ns</text>
+<path d="M 442 101 V275" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="442" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">9 ns</text>
+<path d="M 666 101 V275" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="666" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">17 ns</text>
+<path d="M 834 101 V275" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="834" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">23 ns</text>
+<path d="M 1030 101 V275" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="1030" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">30 ns</text>
+<text x="40" y="143" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Clock</text>
+<path d="M 162 149 V149 H190 V123 H218 V123 H246 V123 H274 V123 H302 V123 H330 V123 H358 V123 H386 V123 H414 V123 H442 V123 H470 V123 H498 V123 H526 V123 H554 V123 H582 V123 H610 V149 H638 V149 H666 V149 H694 V149 H722 V149 H750 V149 H778 V149 H806 V149 H834 V149 H862 V149 H890 V149 H918 V149 H946 V149 H974 V149 H1002 V149 H1030 V123 H1058" stroke="#225779" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<rect x="190" y="179" width="250" height="48" rx="6" fill="#225779" stroke="none" stroke-width="1"/>
+<text x="315.0" y="209.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Source</text>
+<rect x="442" y="179" width="222" height="48" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="553.0" y="209.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Board</text>
+<rect x="666" y="179" width="166" height="48" rx="6" fill="#142f42" stroke="none" stroke-width="1"/>
+<text x="749.0" y="209.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Margin</text>
+<rect x="834" y="179" width="194" height="48" rx="6" fill="#ac461d" stroke="none" stroke-width="1"/>
+<text x="931.0" y="209.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Reserve</text>
+<text x="40" y="217" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Budget</text>
+<text x="40" y="271" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Data</text>
+<path d="M 190 270 H666 L680 250 H1058 M666 270 L680 290 H1058" stroke="#007968" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="866" y="277" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">Stable at receiver</text>
+</svg>

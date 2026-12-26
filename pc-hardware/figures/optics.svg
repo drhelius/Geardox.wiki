@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="421" viewBox="0 0 1100 421" role="img"><title>A compact disc    /    reading from below</title>
+<rect x="0" y="0" width="1100" height="421" rx="0" fill="#faf8f0" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="10" height="421" rx="0" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="36" y="41" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">A compact disc    /    reading from below</text>
+<path d="M 36 60 H1068" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<rect x="93" y="126" width="906" height="67" rx="0" fill="#c7e0e5" stroke="none" stroke-width="1"/>
+<path d="M 93 123 H247 v15 h115 v-15 H538 v15 h95 v-15 H747 v15 h53 v-15 H999" stroke="#142f42" stroke-width="6" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 93 195 H999" stroke="#225779" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 561 317 V254 L541 136 L579 254 V317" stroke="#ac461d" stroke-width="2" fill="#ffdfb2" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 497 256 Q565 220 640 256 Q567 288 497 256 Z" stroke="#007968" stroke-width="2" fill="#d5efe7" stroke-dasharray="none" stroke-linejoin="round"/>
+<rect x="518" y="285" width="88" height="60" rx="0" fill="#dbe9ea" stroke="none" stroke-width="1"/>
+<path d="M 518 345 L606 285" stroke="#536877" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 304 315 H562 V270" stroke="#ac461d" stroke-width="4" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 577 269 V368" stroke="#007968" stroke-width="4" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<rect x="130" y="291" width="174" height="48" rx="6" fill="#ac461d" stroke="none" stroke-width="1"/>
+<text x="217.0" y="321.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Laser</text>
+<rect x="473" y="363" width="205" height="42" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="575.5" y="390.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Detector</text>
+<text x="136" y="100" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Reflective layer</text>
+<text x="148" y="170" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Transparent substrate</text>
+<text x="695" y="262" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Objective lens</text>
+<text x="695" y="323" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Beam splitter</text>
+<path d="M 644 256 H684 M609 317 H684" stroke="#536877" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+</svg>

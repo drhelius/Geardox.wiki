@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="444" viewBox="0 0 1100 444" role="img"><title>The path to the screen    /    one beam shown</title>
+<rect x="0" y="0" width="1100" height="444" rx="0" fill="#faf8f0" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="10" height="444" rx="0" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="36" y="41" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">The path to the screen    /    one beam shown</text>
+<path d="M 36 60 H1068" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 66 181 H360 Q429 181 534 124 L884 81 Q924 236 884 392 L534 349 Q429 292 360 292 H66 Z" stroke="#225779" stroke-width="3" fill="#e8f1f3" stroke-dasharray="none" stroke-linejoin="round"/>
+<rect x="110" y="201" width="23" height="70" rx="3" fill="#536877" stroke="none" stroke-width="1"/>
+<rect x="109" y="231" width="25" height="11" rx="0" fill="#e8f1f3" stroke="none" stroke-width="1"/>
+<rect x="147" y="201" width="23" height="70" rx="3" fill="#536877" stroke="none" stroke-width="1"/>
+<rect x="146" y="231" width="25" height="11" rx="0" fill="#e8f1f3" stroke="none" stroke-width="1"/>
+<rect x="184" y="201" width="23" height="70" rx="3" fill="#536877" stroke="none" stroke-width="1"/>
+<rect x="183" y="231" width="25" height="11" rx="0" fill="#e8f1f3" stroke="none" stroke-width="1"/>
+<rect x="221" y="201" width="23" height="70" rx="3" fill="#536877" stroke="none" stroke-width="1"/>
+<rect x="220" y="231" width="25" height="11" rx="0" fill="#e8f1f3" stroke="none" stroke-width="1"/>
+<rect x="258" y="201" width="23" height="70" rx="3" fill="#536877" stroke="none" stroke-width="1"/>
+<rect x="257" y="231" width="25" height="11" rx="0" fill="#e8f1f3" stroke="none" stroke-width="1"/>
+<rect x="340" y="154" width="10" height="31" rx="3" fill="#ac461d" stroke="none" stroke-width="1"/>
+<rect x="354" y="154" width="10" height="31" rx="3" fill="#ac461d" stroke="none" stroke-width="1"/>
+<rect x="368" y="154" width="10" height="31" rx="3" fill="#ac461d" stroke="none" stroke-width="1"/>
+<rect x="382" y="154" width="10" height="31" rx="3" fill="#ac461d" stroke="none" stroke-width="1"/>
+<rect x="396" y="154" width="10" height="31" rx="3" fill="#ac461d" stroke="none" stroke-width="1"/>
+<rect x="410" y="154" width="10" height="31" rx="3" fill="#ac461d" stroke="none" stroke-width="1"/>
+<rect x="424" y="154" width="10" height="31" rx="3" fill="#ac461d" stroke="none" stroke-width="1"/>
+<rect x="438" y="154" width="10" height="31" rx="3" fill="#ac461d" stroke="none" stroke-width="1"/>
+<rect x="452" y="154" width="10" height="31" rx="3" fill="#ac461d" stroke="none" stroke-width="1"/>
+<rect x="340" y="288" width="10" height="31" rx="3" fill="#ac461d" stroke="none" stroke-width="1"/>
+<rect x="354" y="288" width="10" height="31" rx="3" fill="#ac461d" stroke="none" stroke-width="1"/>
+<rect x="368" y="288" width="10" height="31" rx="3" fill="#ac461d" stroke="none" stroke-width="1"/>
+<rect x="382" y="288" width="10" height="31" rx="3" fill="#ac461d" stroke="none" stroke-width="1"/>
+<rect x="396" y="288" width="10" height="31" rx="3" fill="#ac461d" stroke="none" stroke-width="1"/>
+<rect x="410" y="288" width="10" height="31" rx="3" fill="#ac461d" stroke="none" stroke-width="1"/>
+<rect x="424" y="288" width="10" height="31" rx="3" fill="#ac461d" stroke="none" stroke-width="1"/>
+<rect x="438" y="288" width="10" height="31" rx="3" fill="#ac461d" stroke="none" stroke-width="1"/>
+<rect x="452" y="288" width="10" height="31" rx="3" fill="#ac461d" stroke="none" stroke-width="1"/>
+<path d="M 92 236 H408 Q441 236 514 216 L898 124" stroke="#007968" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 410 236 L906 236 M410 236 L899 339" stroke="#007968" stroke-width="2" fill="none" stroke-dasharray="6 5" stroke-linejoin="round"/>
+<path d="M 885 85 Q924 236 885 389" stroke="#ac461d" stroke-width="8" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="895" cy="125" r="8" fill="#ffdfb2" stroke="#ac461d" stroke-width="2"/>
+<text x="192" y="143" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Electron gun</text>
+<text x="397" y="370" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Deflection coils</text>
+<text x="720" y="211" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Vacuum</text>
+<text x="989" y="221" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Phosphor</text>
+<text x="988" y="245" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">screen</text>
+<path d="M 398 322 V345 M190 155 V187 M910 234 H930" stroke="#536877" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+</svg>

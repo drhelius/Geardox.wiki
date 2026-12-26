@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="363" viewBox="0 0 1100 363" role="img"><title>A conflict in a direct-mapped cache    /    256 KiB</title>
+<rect x="0" y="0" width="1100" height="363" rx="0" fill="#faf8f0" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="10" height="363" rx="0" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="36" y="41" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">A conflict in a direct-mapped cache    /    256 KiB</text>
+<path d="M 36 60 H1068" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<rect x="45" y="108" width="195" height="48" rx="6" fill="#142f42" stroke="none" stroke-width="1"/>
+<text x="142.5" y="138.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">00001234h</text>
+<rect x="270" y="108" width="126" height="48" rx="6" fill="#ac461d" stroke="none" stroke-width="1"/>
+<text x="333.0" y="138.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Tag 0</text>
+<path d="M 408 132 H465 L535 206 H627" stroke="#225779" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<rect x="45" y="257" width="195" height="48" rx="6" fill="#142f42" stroke="none" stroke-width="1"/>
+<text x="142.5" y="287.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">00041234h</text>
+<rect x="270" y="257" width="126" height="48" rx="6" fill="#ac461d" stroke="none" stroke-width="1"/>
+<text x="333.0" y="287.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Tag 1</text>
+<path d="M 408 281 H465 L535 206 H627" stroke="#225779" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<rect x="620" y="93" width="390" height="42" rx="6" fill="#d5efe7" stroke="none" stroke-width="1"/>
+<text x="815.0" y="120.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">Entry 08Fh</text>
+<rect x="620" y="139" width="390" height="42" rx="6" fill="#d5efe7" stroke="none" stroke-width="1"/>
+<text x="815.0" y="166.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">Entry 090h</text>
+<rect x="620" y="185" width="390" height="42" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="815.0" y="212.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Entry 091h    /    one 32-byte line</text>
+<rect x="620" y="231" width="390" height="42" rx="6" fill="#d5efe7" stroke="none" stroke-width="1"/>
+<text x="815.0" y="258.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">Entry 092h</text>
+<rect x="620" y="277" width="390" height="42" rx="6" fill="#d5efe7" stroke="none" stroke-width="1"/>
+<text x="815.0" y="304.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">Entry 093h</text>
+<text x="533" y="344" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#536877">Both addresses select byte 14h of the same entry</text>
+</svg>

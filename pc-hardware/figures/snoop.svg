@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="361" viewBox="0 0 1100 361" role="img"><title>A modified line    /    the read that has to run twice</title>
+<rect x="0" y="0" width="1100" height="361" rx="0" fill="#faf8f0" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="10" height="361" rx="0" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="36" y="41" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">A modified line    /    the read that has to run twice</text>
+<path d="M 36 60 H1068" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="287" y="104" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#536877">After store</text>
+<rect x="199" y="129" width="176" height="48" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="287.0" y="159.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Modified 8</text>
+<path d="M 376 153 H408 m-10 -6 l10 6 -10 6" stroke="#536877" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<rect x="199" y="197" width="176" height="48" rx="6" fill="#142f42" stroke="none" stroke-width="1"/>
+<text x="287.0" y="227.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Invalid</text>
+<path d="M 376 221 H408 m-10 -6 l10 6 -10 6" stroke="#536877" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<rect x="199" y="265" width="176" height="48" rx="6" fill="#142f42" stroke="none" stroke-width="1"/>
+<text x="287.0" y="295.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">7</text>
+<path d="M 376 289 H408 m-10 -6 l10 6 -10 6" stroke="#536877" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="501" y="104" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#536877">First read</text>
+<rect x="413" y="129" width="176" height="48" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="501.0" y="159.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Modified 8</text>
+<path d="M 590 153 H622 m-10 -6 l10 6 -10 6" stroke="#536877" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<rect x="413" y="197" width="176" height="48" rx="6" fill="#ac461d" stroke="none" stroke-width="1"/>
+<text x="501.0" y="227.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Discard 7</text>
+<path d="M 590 221 H622 m-10 -6 l10 6 -10 6" stroke="#536877" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<rect x="413" y="265" width="176" height="48" rx="6" fill="#142f42" stroke="none" stroke-width="1"/>
+<text x="501.0" y="295.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">7</text>
+<path d="M 590 289 H622 m-10 -6 l10 6 -10 6" stroke="#536877" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="715" y="104" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#536877">Write-back</text>
+<rect x="627" y="129" width="176" height="48" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="715.0" y="159.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Clean 8</text>
+<path d="M 804 153 H836 m-10 -6 l10 6 -10 6" stroke="#536877" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<rect x="627" y="197" width="176" height="48" rx="6" fill="#142f42" stroke="none" stroke-width="1"/>
+<text x="715.0" y="227.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Waiting</text>
+<path d="M 804 221 H836 m-10 -6 l10 6 -10 6" stroke="#536877" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<rect x="627" y="265" width="176" height="48" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="715.0" y="295.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">8</text>
+<path d="M 804 289 H836 m-10 -6 l10 6 -10 6" stroke="#536877" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="929" y="104" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#536877">Retry</text>
+<rect x="841" y="129" width="176" height="48" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="929.0" y="159.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Shared 8</text>
+<rect x="841" y="197" width="176" height="48" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="929.0" y="227.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Shared 8</text>
+<rect x="841" y="265" width="176" height="48" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="929.0" y="295.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">8</text>
+<text x="40" y="156" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">CPU A</text>
+<text x="40" y="224" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">CPU B</text>
+<text x="40" y="292" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">DRAM</text>
+</svg>

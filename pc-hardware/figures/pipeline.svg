@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="365" viewBox="0 0 1100 365" role="img"><title>The 486 pipeline    /    four independent instructions</title>
+<rect x="0" y="0" width="1100" height="365" rx="0" fill="#faf8f0" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="10" height="365" rx="0" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="36" y="41" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">The 486 pipeline    /    four independent instructions</text>
+<path d="M 36 60 H1068" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="280" y="99" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#536877">1</text>
+<text x="381" y="99" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#536877">2</text>
+<text x="482" y="99" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#536877">3</text>
+<text x="583" y="99" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#536877">4</text>
+<text x="684" y="99" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#536877">5</text>
+<text x="785" y="99" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#536877">6</text>
+<text x="886" y="99" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#536877">7</text>
+<text x="987" y="99" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#536877">8</text>
+<text x="40" y="141" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">ADD EAX, EBX</text>
+<rect x="233" y="117" width="94" height="48" rx="6" fill="#536877" stroke="none" stroke-width="1"/>
+<text x="280.0" y="147.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">PF</text>
+<rect x="334" y="117" width="94" height="48" rx="6" fill="#225779" stroke="none" stroke-width="1"/>
+<text x="381.0" y="147.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">D1</text>
+<rect x="435" y="117" width="94" height="48" rx="6" fill="#225779" stroke="none" stroke-width="1"/>
+<text x="482.0" y="147.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">D2</text>
+<rect x="536" y="117" width="94" height="48" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="583.0" y="147.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">EX</text>
+<rect x="637" y="117" width="94" height="48" rx="6" fill="#ac461d" stroke="none" stroke-width="1"/>
+<text x="684.0" y="147.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">WB</text>
+<text x="40" y="198" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">MOV ECX, EDX</text>
+<rect x="334" y="174" width="94" height="48" rx="6" fill="#536877" stroke="none" stroke-width="1"/>
+<text x="381.0" y="204.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">PF</text>
+<rect x="435" y="174" width="94" height="48" rx="6" fill="#225779" stroke="none" stroke-width="1"/>
+<text x="482.0" y="204.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">D1</text>
+<rect x="536" y="174" width="94" height="48" rx="6" fill="#225779" stroke="none" stroke-width="1"/>
+<text x="583.0" y="204.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">D2</text>
+<rect x="637" y="174" width="94" height="48" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="684.0" y="204.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">EX</text>
+<rect x="738" y="174" width="94" height="48" rx="6" fill="#ac461d" stroke="none" stroke-width="1"/>
+<text x="785.0" y="204.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">WB</text>
+<text x="40" y="255" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">XOR ESI, EDI</text>
+<rect x="435" y="231" width="94" height="48" rx="6" fill="#536877" stroke="none" stroke-width="1"/>
+<text x="482.0" y="261.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">PF</text>
+<rect x="536" y="231" width="94" height="48" rx="6" fill="#225779" stroke="none" stroke-width="1"/>
+<text x="583.0" y="261.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">D1</text>
+<rect x="637" y="231" width="94" height="48" rx="6" fill="#225779" stroke="none" stroke-width="1"/>
+<text x="684.0" y="261.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">D2</text>
+<rect x="738" y="231" width="94" height="48" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="785.0" y="261.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">EX</text>
+<rect x="839" y="231" width="94" height="48" rx="6" fill="#ac461d" stroke="none" stroke-width="1"/>
+<text x="886.0" y="261.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">WB</text>
+<text x="40" y="312" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">INC EBP</text>
+<rect x="536" y="288" width="94" height="48" rx="6" fill="#536877" stroke="none" stroke-width="1"/>
+<text x="583.0" y="318.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">PF</text>
+<rect x="637" y="288" width="94" height="48" rx="6" fill="#225779" stroke="none" stroke-width="1"/>
+<text x="684.0" y="318.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">D1</text>
+<rect x="738" y="288" width="94" height="48" rx="6" fill="#225779" stroke="none" stroke-width="1"/>
+<text x="785.0" y="318.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">D2</text>
+<rect x="839" y="288" width="94" height="48" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="886.0" y="318.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">EX</text>
+<rect x="940" y="288" width="94" height="48" rx="6" fill="#ac461d" stroke="none" stroke-width="1"/>
+<text x="987.0" y="318.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">WB</text>
+</svg>

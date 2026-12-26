@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="359" viewBox="0 0 1100 359" role="img"><title>Same external clock    /    different core ratios</title>
+<rect x="0" y="0" width="1100" height="359" rx="0" fill="#faf8f0" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="10" height="359" rx="0" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="36" y="41" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">Same external clock    /    different core ratios</text>
+<path d="M 36 60 H1068" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="40" y="136" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Host bus</text>
+<path d="M 194 116 V116 H614.0 V142 H1034.0" stroke="#536877" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="40" y="192" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">2× core</text>
+<path d="M 194 172 V172 H404.0 V198 H614.0 V172 H824.0 V198 H1034.0" stroke="#225779" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="40" y="248" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">3× core</text>
+<path d="M 194 228 V228 H334.0 V254 H474.0 V228 H614.0 V254 H754.0 V228 H894.0 V254 H1034.0" stroke="#007968" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="40" y="304" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">4× core</text>
+<path d="M 194 284 V284 H299.0 V310 H404.0 V284 H509.0 V310 H614.0 V284 H719.0 V310 H824.0 V284 H929.0 V310 H1034.0" stroke="#ac461d" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 194 100 V324" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="194" y="90" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">0 ns</text>
+<path d="M 1034 100 V324" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="1034" y="90" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">30 ns</text>
+<text x="615" y="342" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#536877">One host period at 33⅓ MHz</text>
+</svg>

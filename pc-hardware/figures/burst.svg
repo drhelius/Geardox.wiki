@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="465" viewBox="0 0 1100 465" role="img"><title>486DX line fill    /    first byte requested at 1045h</title>
+<rect x="0" y="0" width="1100" height="465" rx="0" fill="#faf8f0" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="10" height="465" rx="0" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="36" y="41" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">486DX line fill    /    first byte requested at 1045h</text>
+<path d="M 36 60 H1068" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 190 102 V432" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="190" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">0</text>
+<path d="M 358 102 V432" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="358" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">1</text>
+<path d="M 526 102 V432" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="526" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">2</text>
+<path d="M 694 102 V432" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="694" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">3</text>
+<path d="M 862 102 V432" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="862" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">4</text>
+<path d="M 1030 102 V432" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="1030" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">5</text>
+<text x="40" y="141" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">CLK</text>
+<path d="M 169 147 V147 H190 V121 H211 V121 H232 V121 H253 V121 H274 V147 H295 V147 H316 V147 H337 V147 H358 V121 H379 V121 H400 V121 H421 V121 H442 V147 H463 V147 H484 V147 H505 V147 H526 V121 H547 V121 H568 V121 H589 V121 H610 V147 H631 V147 H652 V147 H673 V147 H694 V121 H715 V121 H736 V121 H757 V121 H778 V147 H799 V147 H820 V147 H841 V147 H862 V121 H883 V121 H904 V121 H925 V121 H946 V147 H967 V147 H988 V147 H1009 V147 H1030 V121 H1051" stroke="#225779" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="40" y="194" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">ADS#</text>
+<path d="M 169 174 H211 V200 H379 V174 H1060" stroke="#225779" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="40" y="247" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">KEN#</text>
+<path d="M 169 253 H1054" stroke="#007968" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="40" y="300" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">BRDY#</text>
+<path d="M 169 280 H379 V306 H1051 V280 H1060" stroke="#225779" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="40" y="353" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">BLAST#</text>
+<path d="M 169 333 H883 V359 H1051 V333 H1060" stroke="#ac461d" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="40" y="406" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Data</text>
+<path d="M 169 399 H1060" stroke="#b4c6c6" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 380 399 l12 -17 H534 l12 17 -12 17 H392 Z" stroke="#ac461d" stroke-width="2" fill="#ffdfb2" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="463.0" y="405" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#ac461d">1044h</text>
+<path d="M 548 399 l12 -17 H702 l12 17 -12 17 H560 Z" stroke="#007968" stroke-width="2" fill="#d5efe7" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="631.0" y="405" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007968">1040h</text>
+<path d="M 716 399 l12 -17 H870 l12 17 -12 17 H728 Z" stroke="#007968" stroke-width="2" fill="#d5efe7" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="799.0" y="405" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007968">104Ch</text>
+<path d="M 884 399 l12 -17 H1038 l12 17 -12 17 H896 Z" stroke="#007968" stroke-width="2" fill="#d5efe7" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="967.0" y="405" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007968">1048h</text>
+<text x="625" y="451" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#536877">Data labels give the starting address of each four-byte group</text>
+</svg>

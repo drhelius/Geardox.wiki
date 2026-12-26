@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="426" viewBox="0 0 1100 426" role="img"><title>Two columns from one open row</title>
+<rect x="0" y="0" width="1100" height="426" rx="0" fill="#faf8f0" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="10" height="426" rx="0" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="36" y="41" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">Two columns from one open row</text>
+<path d="M 36 60 H1068" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="40" y="124" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Address</text>
+<path d="M 190 122 H1050" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="40" y="187" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">RAS#</text>
+<path d="M 190 185 H1050" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="40" y="247" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">CAS#</text>
+<path d="M 190 245 H1050" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="40" y="311" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">FPM data</text>
+<path d="M 190 309 H1050" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="40" y="371" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">EDO data</text>
+<path d="M 190 369 H1050" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 295 86 V399" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<path d="M 505 86 V399" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<path d="M 610 86 V399" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<path d="M 768 86 V399" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<path d="M 873 86 V399" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<path d="M 978 86 V399" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<path d="M 195 122 l12 -17 H360 l12 17 -12 17 H207 Z" stroke="#ac461d" stroke-width="2" fill="#ffdfb2" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="283.5" y="128" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#ac461d">Row</text>
+<path d="M 397 122 l12 -17 H574 l12 17 -12 17 H409 Z" stroke="#007968" stroke-width="2" fill="#d5efe7" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="491.5" y="128" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007968">Column 0</text>
+<path d="M 654 122 l12 -17 H823 l12 17 -12 17 H666 Z" stroke="#007968" stroke-width="2" fill="#d5efe7" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="744.5" y="128" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007968">Column 1</text>
+<path d="M 190 172 H295 V198 H978 V172 H1050" stroke="#225779" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 190 232 H505 V258 H610 V232 H768 V258 H873 V232 H1050" stroke="#225779" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 542 309 l12 -17 H626 l12 17 -12 17 H554 Z" stroke="#007968" stroke-width="2" fill="#d5efe7" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="590.0" y="315" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007968">D0</text>
+<path d="M 806 309 l12 -17 H889 l12 17 -12 17 H818 Z" stroke="#007968" stroke-width="2" fill="#d5efe7" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="853.5" y="315" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007968">D1</text>
+<path d="M 542 369 l12 -17 H777 l12 17 -12 17 H554 Z" stroke="#007968" stroke-width="2" fill="#d5efe7" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="665.5" y="375" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007968">D0</text>
+<path d="M 806 369 l12 -17 H983 l12 17 -12 17 H818 Z" stroke="#007968" stroke-width="2" fill="#d5efe7" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="900.5" y="375" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007968">D1</text>
+</svg>

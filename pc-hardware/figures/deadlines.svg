@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="383" viewBox="0 0 1100 383" role="img"><title>Two repeating tasks    /    first 70 ms</title>
+<rect x="0" y="0" width="1100" height="383" rx="0" fill="#faf8f0" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="10" height="383" rx="0" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="36" y="41" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">Two repeating tasks    /    first 70 ms</text>
+<path d="M 36 60 H1068" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 185.0 107 V350" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="185.0" y="93" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#536877">0 ms</text>
+<path d="M 308.0 107 V350" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="308.0" y="93" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#536877">10 ms</text>
+<path d="M 431.0 107 V350" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="431.0" y="93" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#536877">20 ms</text>
+<path d="M 554.0 107 V350" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="554.0" y="93" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#536877">30 ms</text>
+<path d="M 677.0 107 V350" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="677.0" y="93" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#536877">40 ms</text>
+<path d="M 800.0 107 V350" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="800.0" y="93" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#536877">50 ms</text>
+<path d="M 923.0 107 V350" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="923.0" y="93" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#536877">60 ms</text>
+<path d="M 1046.0 107 V350" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="1046.0" y="93" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#536877">70 ms</text>
+<text x="40" y="157" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Display</text>
+<rect x="185.0" y="139" width="202.2035749751738" height="48" rx="6" fill="#225779" stroke="none" stroke-width="1"/>
+<text x="286.1017874875869" y="169.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Page 1</text>
+<rect x="390.2035749751738" y="139" width="202.2035749751738" height="48" rx="6" fill="#142f42" stroke="none" stroke-width="1"/>
+<text x="491.30536246276074" y="169.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Page 2</text>
+<rect x="595.4071499503476" y="139" width="202.2035749751738" height="48" rx="6" fill="#225779" stroke="none" stroke-width="1"/>
+<text x="696.5089374379345" y="169.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Page 1</text>
+<rect x="800.6107249255214" y="139" width="202.2035749751738" height="48" rx="6" fill="#142f42" stroke="none" stroke-width="1"/>
+<text x="901.7125124131082" y="169.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Page 2</text>
+<text x="40" y="243" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Playback</text>
+<rect x="185.0" y="225" width="282.6054421768708" height="48" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="326.3027210884354" y="255.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">A</text>
+<rect x="470.6054421768708" y="225" width="282.6054421768708" height="48" rx="6" fill="#142f42" stroke="none" stroke-width="1"/>
+<text x="611.9081632653061" y="255.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">B</text>
+<rect x="756.2108843537416" y="225" width="282.6054421768708" height="48" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="897.513605442177" y="255.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">A</text>
+<text x="40" y="325" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">CPU</text>
+<rect x="595.3895" y="307" width="98.4" height="48" rx="6" fill="#ac461d" stroke="none" stroke-width="1"/>
+<text x="644.5895" y="337.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Fill A</text>
+<path d="M 756.212 219 V360" stroke="#ac461d" stroke-width="2" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="768.212" y="340" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#ac461d">A needed again</text>
+</svg>

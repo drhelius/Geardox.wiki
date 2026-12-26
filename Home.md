@@ -36,6 +36,12 @@ If you have never used DOS, [DOS Basics](DOS-Basics) explains the few commands y
 - [Built-in DOS and MS-DOS](Built-in-DOS-and-MS-DOS): the built-in disks, FreeDOS and your own MS-DOS.
 - [DOS Memory and Startup Files](DOS-Memory-and-Startup-Files): memory managers, expanded memory and the startup files.
 
+## PC Hardware Guide
+
+[The 386, 486 and Pentium PC Hardware Guide](PC-Hardware-Guide) follows a PC from power-on to the clock signals behind memory, graphics, sound and disk transfers. Its 29 chapters include illustrated circuit diagrams, timing charts and worked examples.
+
+[Read online](PC-Hardware-Guide) · [Subject index](PC-Hardware-Guide-Index) · [Download the PDF](https://raw.githubusercontent.com/wiki/drhelius/Geardox/pc-hardware/PC-Hardware-Guide.pdf)
+
 ## Using Geardox
 
 - [Keyboard Mapper](Keyboard-Mapper): change what each key does.

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="436" viewBox="0 0 1100 436" role="img"><title>Four bytes become eight pixels    /    VGA mode 12h</title>
+<rect x="0" y="0" width="1100" height="436" rx="0" fill="#faf8f0" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="10" height="436" rx="0" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="36" y="41" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">Four bytes become eight pixels    /    VGA mode 12h</text>
+<path d="M 36 60 H1068" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="40" y="122" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Plane 3</text>
+<rect x="202" y="97" width="83" height="42" rx="6" fill="#d5efe7" stroke="none" stroke-width="1"/>
+<text x="243.5" y="124.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">0</text>
+<text x="243" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#536877">x = 8</text>
+<rect x="301" y="97" width="83" height="42" rx="6" fill="#d5efe7" stroke="none" stroke-width="1"/>
+<text x="342.5" y="124.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">0</text>
+<text x="342" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#536877">x = 9</text>
+<rect x="400" y="97" width="83" height="42" rx="6" fill="#d5efe7" stroke="none" stroke-width="1"/>
+<text x="441.5" y="124.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">0</text>
+<text x="441" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#536877">x = 10</text>
+<rect x="499" y="97" width="83" height="42" rx="6" fill="#d5efe7" stroke="none" stroke-width="1"/>
+<text x="540.5" y="124.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">0</text>
+<text x="540" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#536877">x = 11</text>
+<rect x="598" y="97" width="83" height="42" rx="6" fill="#d5efe7" stroke="none" stroke-width="1"/>
+<text x="639.5" y="124.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">0</text>
+<text x="639" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#536877">x = 12</text>
+<rect x="697" y="97" width="83" height="42" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="738.5" y="124.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">1</text>
+<text x="738" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#536877">x = 13</text>
+<rect x="796" y="97" width="83" height="42" rx="6" fill="#d5efe7" stroke="none" stroke-width="1"/>
+<text x="837.5" y="124.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">0</text>
+<text x="837" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#536877">x = 14</text>
+<rect x="895" y="97" width="83" height="42" rx="6" fill="#d5efe7" stroke="none" stroke-width="1"/>
+<text x="936.5" y="124.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">0</text>
+<text x="936" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#536877">x = 15</text>
+<text x="40" y="178" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Plane 2</text>
+<rect x="202" y="153" width="83" height="42" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="243.5" y="180.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">1</text>
+<rect x="301" y="153" width="83" height="42" rx="6" fill="#d5efe7" stroke="none" stroke-width="1"/>
+<text x="342.5" y="180.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">0</text>
+<rect x="400" y="153" width="83" height="42" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="441.5" y="180.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">1</text>
+<rect x="499" y="153" width="83" height="42" rx="6" fill="#d5efe7" stroke="none" stroke-width="1"/>
+<text x="540.5" y="180.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">0</text>
+<rect x="598" y="153" width="83" height="42" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="639.5" y="180.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">1</text>
+<rect x="697" y="153" width="83" height="42" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="738.5" y="180.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">1</text>
+<rect x="796" y="153" width="83" height="42" rx="6" fill="#d5efe7" stroke="none" stroke-width="1"/>
+<text x="837.5" y="180.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">0</text>
+<rect x="895" y="153" width="83" height="42" rx="6" fill="#d5efe7" stroke="none" stroke-width="1"/>
+<text x="936.5" y="180.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">0</text>
+<text x="40" y="234" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Plane 1</text>
+<rect x="202" y="209" width="83" height="42" rx="6" fill="#d5efe7" stroke="none" stroke-width="1"/>
+<text x="243.5" y="236.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">0</text>
+<rect x="301" y="209" width="83" height="42" rx="6" fill="#d5efe7" stroke="none" stroke-width="1"/>
+<text x="342.5" y="236.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">0</text>
+<rect x="400" y="209" width="83" height="42" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="441.5" y="236.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">1</text>
+<rect x="499" y="209" width="83" height="42" rx="6" fill="#d5efe7" stroke="none" stroke-width="1"/>
+<text x="540.5" y="236.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">0</text>
+<rect x="598" y="209" width="83" height="42" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="639.5" y="236.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">1</text>
+<rect x="697" y="209" width="83" height="42" rx="6" fill="#d5efe7" stroke="none" stroke-width="1"/>
+<text x="738.5" y="236.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">0</text>
+<rect x="796" y="209" width="83" height="42" rx="6" fill="#d5efe7" stroke="none" stroke-width="1"/>
+<text x="837.5" y="236.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">0</text>
+<rect x="895" y="209" width="83" height="42" rx="6" fill="#d5efe7" stroke="none" stroke-width="1"/>
+<text x="936.5" y="236.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">0</text>
+<text x="40" y="290" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Plane 0</text>
+<rect x="202" y="265" width="83" height="42" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="243.5" y="292.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">1</text>
+<rect x="301" y="265" width="83" height="42" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="342.5" y="292.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">1</text>
+<rect x="400" y="265" width="83" height="42" rx="6" fill="#d5efe7" stroke="none" stroke-width="1"/>
+<text x="441.5" y="292.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">0</text>
+<rect x="499" y="265" width="83" height="42" rx="6" fill="#d5efe7" stroke="none" stroke-width="1"/>
+<text x="540.5" y="292.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">0</text>
+<rect x="598" y="265" width="83" height="42" rx="6" fill="#d5efe7" stroke="none" stroke-width="1"/>
+<text x="639.5" y="292.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">0</text>
+<rect x="697" y="265" width="83" height="42" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="738.5" y="292.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">1</text>
+<rect x="796" y="265" width="83" height="42" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="837.5" y="292.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">1</text>
+<rect x="895" y="265" width="83" height="42" rx="6" fill="#d5efe7" stroke="none" stroke-width="1"/>
+<text x="936.5" y="292.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#007968">0</text>
+<text x="40" y="359" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Index</text>
+<rect x="202" y="330" width="83" height="48" rx="6" fill="#8a2192" stroke="none" stroke-width="1"/>
+<text x="243.5" y="360.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">5</text>
+<rect x="301" y="330" width="83" height="48" rx="6" fill="#152797" stroke="none" stroke-width="1"/>
+<text x="342.5" y="360.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">1</text>
+<rect x="400" y="330" width="83" height="48" rx="6" fill="#8e5112" stroke="none" stroke-width="1"/>
+<text x="441.5" y="360.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">6</text>
+<rect x="499" y="330" width="83" height="48" rx="6" fill="#151a20" stroke="none" stroke-width="1"/>
+<text x="540.5" y="360.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">0</text>
+<rect x="598" y="330" width="83" height="48" rx="6" fill="#8e5112" stroke="none" stroke-width="1"/>
+<text x="639.5" y="360.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">6</text>
+<rect x="697" y="330" width="83" height="48" rx="6" fill="#c453ac" stroke="none" stroke-width="1"/>
+<text x="738.5" y="360.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">D</text>
+<rect x="796" y="330" width="83" height="48" rx="6" fill="#152797" stroke="none" stroke-width="1"/>
+<text x="837.5" y="360.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">1</text>
+<rect x="895" y="330" width="83" height="48" rx="6" fill="#151a20" stroke="none" stroke-width="1"/>
+<text x="936.5" y="360.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">0</text>
+<path d="M 190 318 H995" stroke="#225779" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="583" y="414" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#536877">Sample palette    /    read each column from bit 3 down to bit 0</text>
+</svg>

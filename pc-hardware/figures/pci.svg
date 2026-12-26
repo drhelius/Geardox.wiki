@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="480" viewBox="0 0 1100 480" role="img"><title>PCI memory read    /    two data phases</title>
+<rect x="0" y="0" width="1100" height="480" rx="0" fill="#faf8f0" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="10" height="480" rx="0" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="36" y="41" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">PCI memory read    /    two data phases</text>
+<path d="M 36 60 H1068" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<rect x="585" y="98" width="70" height="348" rx="0" fill="#ffebd4" stroke="none" stroke-width="1"/>
+<path d="M 190 102 V445" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="190" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">0</text>
+<path d="M 330 102 V445" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="330" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">1</text>
+<path d="M 470 102 V445" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="470" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">2</text>
+<path d="M 610 102 V445" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="610" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">3</text>
+<path d="M 750 102 V445" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="750" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">4</text>
+<path d="M 890 102 V445" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="890" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">5</text>
+<path d="M 1030 102 V445" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="4 4" stroke-linejoin="round"/>
+<text x="1030" y="91" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#536877">6</text>
+<text x="40" y="144" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">CLK</text>
+<path d="M 172.5 150 V150 H190.0 V124 H207.5 V124 H225.0 V124 H242.5 V124 H260.0 V150 H277.5 V150 H295.0 V150 H312.5 V150 H330.0 V124 H347.5 V124 H365.0 V124 H382.5 V124 H400.0 V150 H417.5 V150 H435.0 V150 H452.5 V150 H470.0 V124 H487.5 V124 H505.0 V124 H522.5 V124 H540.0 V150 H557.5 V150 H575.0 V150 H592.5 V150 H610.0 V124 H627.5 V124 H645.0 V124 H662.5 V124 H680.0 V150 H697.5 V150 H715.0 V150 H732.5 V150 H750.0 V124 H767.5 V124 H785.0 V124 H802.5 V124 H820.0 V150 H837.5 V150 H855.0 V150 H872.5 V150 H890.0 V124 H907.5 V124 H925.0 V124 H942.5 V124 H960.0 V150 H977.5 V150 H995.0 V150 H1012.5 V150 H1030.0 V124 H1047.5" stroke="#225779" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="40" y="198" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">FRAME#</text>
+<path d="M 175 178 H214 V204 H770 V178 H1050" stroke="#225779" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="40" y="252" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">IRDY#</text>
+<path d="M 175 232 H357 V258 H917 V232 H1050" stroke="#225779" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="40" y="306" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">DEVSEL#</text>
+<path d="M 175 286 H357 V312 H917 V286 H1050" stroke="#225779" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="40" y="360" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">TRDY#</text>
+<path d="M 175 340 H648 V366 H917 V340 H1050" stroke="#ac461d" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="40" y="414" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">AD</text>
+<path d="M 174 407 H1050" stroke="#b4c6c6" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 214 407 l12 -17 H345 l12 17 -12 17 H226 Z" stroke="#ac461d" stroke-width="2" fill="#ffdfb2" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="285.5" y="413" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#ac461d">Address</text>
+<path d="M 650 407 l12 -17 H758 l12 17 -12 17 H662 Z" stroke="#007968" stroke-width="2" fill="#d5efe7" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="710.0" y="413" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007968">D0</text>
+<path d="M 770 407 l12 -17 H905 l12 17 -12 17 H782 Z" stroke="#007968" stroke-width="2" fill="#d5efe7" stroke-dasharray="none" stroke-linejoin="round"/>
+<text x="843.5" y="413" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007968">D1</text>
+<text x="610" y="462" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#ac461d">Wait</text>
+<text x="750" y="462" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007968">First beat</text>
+<text x="890" y="462" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#007968">Final beat</text>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="500" viewBox="0 0 1100 500" role="img"><title>A disk surface    /    looking down from the cover</title>
+<rect x="0" y="0" width="1100" height="500" rx="0" fill="#faf8f0" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="10" height="500" rx="0" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="36" y="41" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">A disk surface    /    looking down from the cover</text>
+<path d="M 36 60 H1068" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="310" cy="278" r="181" fill="#d7e4e6" stroke="#536877" stroke-width="2"/>
+<circle cx="310" cy="278" r="55" fill="none" stroke="#a0b7bc" stroke-width="1"/>
+<circle cx="310" cy="278" r="61" fill="none" stroke="#a0b7bc" stroke-width="1"/>
+<circle cx="310" cy="278" r="67" fill="none" stroke="#a0b7bc" stroke-width="1"/>
+<circle cx="310" cy="278" r="73" fill="none" stroke="#a0b7bc" stroke-width="1"/>
+<circle cx="310" cy="278" r="79" fill="none" stroke="#a0b7bc" stroke-width="1"/>
+<circle cx="310" cy="278" r="85" fill="none" stroke="#a0b7bc" stroke-width="1"/>
+<circle cx="310" cy="278" r="91" fill="none" stroke="#a0b7bc" stroke-width="1"/>
+<circle cx="310" cy="278" r="97" fill="none" stroke="#a0b7bc" stroke-width="1"/>
+<circle cx="310" cy="278" r="103" fill="none" stroke="#a0b7bc" stroke-width="1"/>
+<circle cx="310" cy="278" r="109" fill="none" stroke="#a0b7bc" stroke-width="1"/>
+<circle cx="310" cy="278" r="115" fill="none" stroke="#a0b7bc" stroke-width="1"/>
+<circle cx="310" cy="278" r="121" fill="none" stroke="#a0b7bc" stroke-width="1"/>
+<circle cx="310" cy="278" r="127" fill="none" stroke="#a0b7bc" stroke-width="1"/>
+<circle cx="310" cy="278" r="133" fill="none" stroke="#a0b7bc" stroke-width="1"/>
+<circle cx="310" cy="278" r="139" fill="none" stroke="#a0b7bc" stroke-width="1"/>
+<circle cx="310" cy="278" r="145" fill="none" stroke="#a0b7bc" stroke-width="1"/>
+<circle cx="310" cy="278" r="151" fill="none" stroke="#a0b7bc" stroke-width="1"/>
+<circle cx="310" cy="278" r="157" fill="none" stroke="#a0b7bc" stroke-width="1"/>
+<circle cx="310" cy="278" r="163" fill="none" stroke="#a0b7bc" stroke-width="1"/>
+<circle cx="310" cy="278" r="169" fill="none" stroke="#a0b7bc" stroke-width="1"/>
+<circle cx="310" cy="278" r="175" fill="none" stroke="#a0b7bc" stroke-width="1"/>
+<circle cx="310" cy="278" r="135" fill="none" stroke="#007968" stroke-width="12"/>
+<path d="M 437.0 278.0 L454.0 278.0" stroke="#ffffff" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 431.8556076490412 313.78003471886154 L448.1669882004876 318.5694881851659" stroke="#ffffff" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 416.83919866956 346.6613838168609 L431.1405087276901 355.85227771360604" stroke="#ffffff" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 393.16731321105124 373.9801959429908 L404.29994568812106 386.8279387070132" stroke="#ffffff" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 362.7577066512396 393.52326341002384 L369.81976187227167 408.9870073310507" stroke="#ffffff" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 328.0739844607072 403.70732311887843 L330.49333671135304 420.5342876308543" stroke="#ffffff" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 291.9260155392928 403.70732311887843 L289.50666328864696 420.53428763085435" stroke="#ffffff" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 257.2422933487604 393.52326341002384 L250.1802381277284 408.9870073310507" stroke="#ffffff" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 226.8326867889488 373.9801959429908 L215.70005431187894 386.8279387070132" stroke="#ffffff" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 203.16080133044 346.6613838168609 L188.85949127230992 355.8522777136061" stroke="#ffffff" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 188.14439235095884 313.78003471886154 L171.83301179951238 318.5694881851659" stroke="#ffffff" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 183.0 278.00000000000006 L166.0 278.00000000000006" stroke="#ffffff" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 188.1443923509588 242.21996528113846 L171.83301179951235 237.43051181483418" stroke="#ffffff" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 203.16080133044 209.3386161831391 L188.85949127230992 200.14772228639396" stroke="#ffffff" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 226.83268678894876 182.0198040570092 L215.70005431187894 169.17206129298683" stroke="#ffffff" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 257.2422933487603 162.4767365899762 L250.18023812772824 147.0129926689494" stroke="#ffffff" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 291.9260155392928 152.29267688112157 L289.5066632886469 135.4657123691457" stroke="#ffffff" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 328.07398446070715 152.29267688112154 L330.49333671135304 135.46571236914568" stroke="#ffffff" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 362.7577066512395 162.47673658997616 L369.8197618722716 147.01299266894932" stroke="#ffffff" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 393.1673132110511 182.01980405700914 L404.299945688121 169.17206129298674" stroke="#ffffff" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 416.83919866956 209.3386161831391 L431.1405087276901 200.14772228639396" stroke="#ffffff" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 431.8556076490412 242.21996528113843 L448.1669882004876 237.43051181483412" stroke="#ffffff" stroke-width="2" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 366 155 A135 135 0 0 1 398 176" stroke="#ac461d" stroke-width="12" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="310" cy="278" r="52" fill="#536877" stroke="none" stroke-width="1"/>
+<circle cx="310" cy="278" r="37" fill="#faf8f0" stroke="none" stroke-width="1"/>
+<circle cx="310" cy="278" r="18" fill="#223741" stroke="none" stroke-width="1"/>
+<path d="M 440 243 L669 302 L659 355 L434 254 Z" stroke="#142f42" stroke-width="2" fill="#98a6ae" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 472 260 L676 321 L667 339 Z" stroke="#faf8f0" stroke-width="2" fill="#faf8f0" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="667" cy="327" r="49" fill="#223741" stroke="none" stroke-width="1"/>
+<circle cx="667" cy="327" r="33" fill="#b4c6c6" stroke="none" stroke-width="1"/>
+<circle cx="667" cy="327" r="18" fill="#536877" stroke="none" stroke-width="1"/>
+<rect x="429" y="236" width="23" height="22" rx="3" fill="#142f42" stroke="none" stroke-width="1"/>
+<path d="M 574 270 A240 240 0 0 0 518 399" stroke="#ac461d" stroke-width="2" fill="none" stroke-dasharray="5 5" stroke-linejoin="round"/>
+<path d="M 380 165 L523 104 H543" stroke="#142f42" stroke-width="1.8" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="380" cy="165" r="4" fill="#142f42" stroke="none" stroke-width="1"/>
+<text x="551" y="110" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">One sector of a track</text>
+<path d="M 438 238 L606 187 H626" stroke="#142f42" stroke-width="1.8" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="438" cy="238" r="4" fill="#142f42" stroke="none" stroke-width="1"/>
+<text x="634" y="193" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Head on a slider</text>
+<path d="M 662 325 L767 294 H787" stroke="#142f42" stroke-width="1.8" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="662" cy="325" r="4" fill="#142f42" stroke="none" stroke-width="1"/>
+<text x="795" y="300" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Actuator pivot</text>
+<path d="M 310 278 L712 442 H732" stroke="#142f42" stroke-width="1.8" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="310" cy="278" r="4" fill="#142f42" stroke="none" stroke-width="1"/>
+<text x="740" y="448" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Spindle</text>
+</svg>

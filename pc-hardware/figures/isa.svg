@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="330" viewBox="0 0 1100 330" role="img"><title>How a word reaches an eight-bit device</title>
+<rect x="0" y="0" width="1100" height="330" rx="0" fill="#faf8f0" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="10" height="330" rx="0" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="36" y="41" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142f42">How a word reaches an eight-bit device</text>
+<path d="M 36 60 H1068" stroke="#b4c6c6" stroke-width="1" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<rect x="54" y="128" width="222" height="48" rx="6" fill="#142f42" stroke="none" stroke-width="1"/>
+<text x="165.0" y="158.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">B72Ah</text>
+<text x="165" y="105" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#142f42">Processor word</text>
+<rect x="437" y="91" width="170" height="48" rx="6" fill="#007968" stroke="none" stroke-width="1"/>
+<text x="522.0" y="121.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">2Ah</text>
+<rect x="437" y="217" width="170" height="48" rx="6" fill="#ac461d" stroke="none" stroke-width="1"/>
+<text x="522.0" y="247.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">B7h</text>
+<path d="M 276 151 H355 V115 H435 m-10 -6 l10 6 -10 6 M355 151 V240 H435 m-10 -6 l10 6 -10 6" stroke="#536877" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<path d="M 609 115 H782 m-10 -6 l10 6 -10 6" stroke="#536877" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<rect x="785" y="91" width="235" height="48" rx="6" fill="#225779" stroke="none" stroke-width="1"/>
+<text x="902.5" y="121.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">A0000h</text>
+<text x="690" y="103" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#536877">SD7…0</text>
+<text x="905" y="165" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#142f42">First write</text>
+<path d="M 609 240 H782 m-10 -6 l10 6 -10 6" stroke="#536877" stroke-width="3" fill="none" stroke-dasharray="none" stroke-linejoin="round"/>
+<rect x="785" y="216" width="235" height="48" rx="6" fill="#225779" stroke="none" stroke-width="1"/>
+<text x="902.5" y="246.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffffff">A0001h</text>
+<text x="690" y="228" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#536877">SD7…0</text>
+<text x="905" y="290" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#142f42">Second write</text>
+<text x="167" y="217" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#536877">One host request</text>
+</svg>

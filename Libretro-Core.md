@@ -113,7 +113,7 @@ Save states in the core hold the PC, but not the contents of its disks. Unlike t
 - A state from the same session, or from the end of the last one, finds the disks as they were. Loading it undoes or redoes the hard disk writes made since.
 - When a hard disk can't go back, the state loads with a warning. For a drive made from a folder or ZIP, Geardox then writes back only the files that DOS saved, until the game closes.
 - If the state used other discs or floppies, the core ejects the current ones, or finds the right ones in the Disc Control list. If one is missing from the list, add it and try again. The contents of a floppy don't go back.
-- A state must come from the same PC: the same model, memory, cards and drives. Only the CPU speed may differ, and the state brings back its Turbo setting.
+- A state must come from the same PC: the same model, memory, cards, drives and CPU Prefetch Queue setting. Only the CPU speed may differ, and the state brings back its Turbo setting.
 - States of the desktop app don't load in the core, and states of the core don't load in the desktop app.
 
 ### Rewind
@@ -205,6 +205,7 @@ These options set up the PC. See [Machine Settings](Machine-Settings) for detail
 | **CPU Speed (Close and Reopen)** | **Model Default** uses the model's original clock. Override it with 16, 20, 25, 33, 40, 50, 60, 66, 75, 90, 100, 120, 133, 166 or 200 MHz. Other devices keep their timing. | Model Default |
 | **Main RAM (Close and Reopen)** | 1, 2, 4, 8, 16, 32, 64 or 128 MB. If the model doesn't offer the selected size, it uses the next larger size or its maximum. | 8 MB |
 | **FPU (Close and Reopen)** | **80387** fits an 80387 on a 386 or a 487SX on a 486SX. **None** leaves the socket empty. Other 486s and Pentiums have a built-in FPU. | 80387 |
+| **CPU Prefetch Queue (Close and Reopen)** | **On** runs the instructions a game has just overwritten from the CPU's prefetch queue, as real 386s and 486s do. A few old games [need it](Machine-Settings#prefetch-queue). **Off** is faster. Pentium models don't use it. | Off |
 | **Floppy A Drive (Close and Reopen)** | **Auto** picks the smallest drive that can read the disk at startup. Choose **360 KB 5.25**, **1.2 MB 5.25**, **720 KB 3.5**, **1.44 MB 3.5** or **2.88 MB 3.5** to fix the drive type. | Auto |
 | **Floppy B Drive (Close and Reopen)** | **Auto** picks the drive for the disk in B. The fixed types are **360 KB 5.25**, **1.2 MB 5.25**, **720 KB 3.5**, **1.44 MB 3.5** and **2.88 MB 3.5**. | Auto |
 | **Video Card (Close and Reopen)** | **Model Default** uses the GD5428 ISA on a 386, the GD5428 VL-Bus on a 486 and the GD5446 PCI on a Pentium. Choose **IBM CGA**, **IBM EGA**, **VGA**, **SVGA Cirrus GD5428 ISA**, **SVGA Cirrus GD5428 VL-Bus** or **SVGA Cirrus GD5446 PCI** to select a card. If the model lacks the required VL-Bus or PCI slot, Geardox uses the ISA card. | Model Default |

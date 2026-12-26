@@ -46,6 +46,10 @@ Turn off **Turbo** with `Ctrl+Shift+T`, or choose a 386 in **Emulator → Machin
 
 Many games written in Turbo Pascal, and some others, crash on fast PCs. Choose a 386 in **Emulator → Machine → Model**, or turn off **Turbo**. In a descriptor, use `model = 386dx_33` or `turbo = off` under `[machine]`.
 
+### An old game hangs, or stops with "Invalid Opcode"
+
+A few games from the late 1980s and early 1990s need the CPU's prefetch queue, usually for their copy protection. The game database turns it on for the ones it knows. For another game, choose a 386 or a 486 in **Emulator → Machine → Model**, turn on **Prefetch Queue** in the same menu and reset, or set `prefetch = on` under `[machine]` in its descriptor. See [Prefetch Queue](Machine-Settings#prefetch-queue).
+
 ### The game asks for more memory
 
 Raise **Emulator → Machine → Main RAM**, or set `ram_mb` under `[machine]` in its descriptor.

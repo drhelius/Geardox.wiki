@@ -30,7 +30,7 @@ A few notes about the models:
 - Only the 486DX4 and the Pentiums have the CPUID instruction. The Pentium is the original one, without MMX.
 - The FPU uses the 80-bit format of the real x87, and follows the precision that programs set.
 
-The CPU core passes the [test386](https://github.com/barotto/test386.asm) suite and the [SingleStepTests/80386](https://github.com/singlesteptests/80386) tests.
+The CPU core passes the [test386](https://github.com/barotto/test386.asm) suite and the [SingleStepTests/80386](https://github.com/singlesteptests/80386) tests. Four of the many tests in the second need the [prefetch queue](Machine-Settings#prefetch-queue), which is off by default.
 
 ## BIOS
 

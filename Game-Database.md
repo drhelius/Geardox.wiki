@@ -28,6 +28,7 @@ To turn off just the gamepad layouts, uncheck **Input → Automatic Gamepad Mapp
 For each game, the database holds a descriptor of its own. It names the game's folder on C:, the program that starts it and its setup program. It can also set:
 
 - The PC model, the memory, and Turbo.
+- The [prefetch queue](Machine-Settings#prefetch-queue), for the few games that need it.
 - The video card, for games made for CGA or EGA.
 - The sound card, the MIDI synth, and the Gravis UltraSound.
 - The network card, for games that play over a network.
@@ -282,6 +283,7 @@ A game can be listed more than once, when different releases start differently.
 | Conquests of the Longbow - The Legend of Robin Hood | `SCIDHUV.EXE` |  |  |
 | Constructor | `GAME.EXE` | `SETSOUND.BAT` | Pentium 75, 32 MB |
 | Contra | `GRYZOR.EXE` |  | 386SX-20, CGA, Turbo off |
+| Contra | `RUNME.BAT` |  | 386SX-20, CGA, Turbo off, Prefetch queue |
 | Cool Spot | `SPOT.EXE` |  | IRQ 7 |
 | Corncob 3D Deluxe | `CORNCOB.BAT` |  |  |
 | Corncob 3-D: The Other Worlds Campaign | `CORNCOB.BAT` |  |  |
@@ -413,6 +415,7 @@ A game can be listed more than once, when different releases start differently.
 | F-117A Nighthawk Stealth Fighter 2.0 | `F117.COM` | `SETUP.EXE` | 386DX-33, MT-32 |
 | F-14 Tomcat | `TC.EXE` |  |  |
 | F-15 Strike Eagle |  |  | 386SX-20, EGA, Turbo off |
+| F-15 Strike Eagle II | `F15.COM` |  | No memory manager, Prefetch queue |
 | F-15 Strike Eagle III | `F15CD\F15.EXE` |  | EMS 768 KB, IRQ 7 |
 | F-19 Stealth Fighter | `F19.COM` |  |  |
 | F-22 Lightning II | `F22\F22.EXE` |  | IRQ 7 |
@@ -578,7 +581,7 @@ A game can be listed more than once, when different releases start differently.
 | Jazz Jackrabbit Holiday Hare '95 | `JAZZ.EXE` | `SETUP.EXE` | IRQ 7 |
 | Jet Set Willy PC | `JSW.EXE` | `JSW.EXE` |  |
 | JetFighter II Operation Lighting Storm | `JF2.EXE` |  |  |
-| JetFighter The Adventure | `JF.EXE` |  |  |
+| JetFighter The Adventure | `JF.EXE` |  | Prefetch queue |
 | Jetpack | `JETPACK.EXE` |  |  |
 | Jill of the Jungle | `JILL1.EXE` |  | 486SX-33 |
 | Jill of the Jungle | `JJFILE1.EXE` |  | 486SX-33 |

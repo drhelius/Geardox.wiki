@@ -44,6 +44,14 @@ The math coprocessor. The 386 models can have an 80387 and the 486SX a 487SX, wh
 
 A few games need an FPU, and a few behave differently with one.
 
+## Prefetch Queue
+
+A 386 or a 486 reads the next instructions of a program ahead of time, into its **prefetch queue**. When a program overwrites one of those instructions, the CPU still runs the old one.
+
+A few old games rely on this, usually in their copy protection, and hang or crash without it. **Prefetch Queue** emulates it. It is off by default, because it makes most games a little slower to emulate and a few much slower. The [game database](Game-Database) turns it on for the games known to need it.
+
+The Pentiums don't use this setting, because they notice when a program changes its own code.
+
 ## Video Card
 
 **Model Default** gives each model the Cirrus Logic SVGA card of its bus. You can also choose an IBM CGA, an IBM EGA, a VGA, or another Cirrus Logic card. A card whose bus the model doesn't have falls back to the ISA GD5428. See [Emulated Hardware](Emulated-Hardware#graphics-cards).

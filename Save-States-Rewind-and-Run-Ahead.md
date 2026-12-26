@@ -45,7 +45,7 @@ If the game's changes to its drive are too large for a state to carry, the state
 
 ### States Made With Other Hardware
 
-A state remembers the hardware of the PC: the model, the memory, the cards and the drives. The CPU speed may differ.
+A state remembers the hardware of the PC: the model, the memory, the prefetch queue setting, the cards and the drives. The CPU speed may differ.
 
 When you load a state made with other hardware, Geardox restarts the PC with that hardware, and then loads the state. Your hardware settings don't change. The PC keeps that hardware until the game closes, or until you open something else. The state also brings back its own Turbo setting.
 

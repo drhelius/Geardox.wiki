@@ -146,6 +146,7 @@ On the desktop app, most of these settings are also in **Emulator → Machine**.
 | `turbo` | `on` runs the CPU at its full clock.<br>`off` runs it at a third of that. | Your setting (`on`) |
 | `ram_mb` | The RAM in MB.<br>386: `1`, `2`, `4`, `8`, `16`.<br>486: `4`, `8`, `16`, `32`, `64`.<br>Pentium: `8`, `16`, `32`, `64`, `128`. | Your setting (8 MB), raised when needed for EMS |
 | `fpu` | `none` leaves the coprocessor socket empty.<br>`80387` adds a 387 to a 386, or a 487SX to a 486SX. | Your setting (`80387`) |
+| `prefetch` | `on` emulates the prefetch queue of the 386 and the 486, which a few old games need.<br>`off` leaves it out. | Your setting (`off`) |
 | `floppy_a_type`, `floppy_b_type` | `360k`, `720k`, `1200k`, `1440k` or `2880k` is the capacity of the floppy drive. | Your setting (Auto fits the disk, or a 1.44 MB drive when the drive is empty) |
 | `cdrom_speed` | `1x`, `2x`, `4x` or `8x` is the speed of the CD-ROM drive. | Your setting (`4x`) |
 | `drive_timing` | `real` keeps the full mechanical delays of the drives.<br>`fast` cuts seeks, rotation delays and the CD's spin-up to a sixteenth. | Your setting (Auto, which is `fast` for games) |
@@ -158,6 +159,7 @@ Notes:
 
 - If a model can't have the RAM you ask for, Geardox uses the next larger size, or the model's largest.
 - The 486DX2, the 486DX4 and the Pentiums have the FPU built in.
+- `prefetch` has no effect on a Pentium. See [Prefetch Queue](Machine-Settings#prefetch-queue).
 - `drive_timing` doesn't change the transfer rate, which stays at the drive's normal speed.
 - If the model lacks the bus of the video card you ask for, Geardox uses `gd5428`.
 

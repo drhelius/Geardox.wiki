@@ -1,6 +1,6 @@
 Geardox is a cross-platform emulator of the MS-DOS PCs of the 1990s, made for playing games. It emulates 386, 486 and Pentium PCs, with their sound cards, graphics cards, floppy drives, hard disks and CD-ROM drive. It runs on Windows, macOS, Linux and BSD, and as a [RetroArch core](Libretro-Core) on many more platforms.
 
-You don't need to find a BIOS or install DOS. Geardox comes with a BIOS and with FreeDOS built in, so you can open a game and play. If you own MS-DOS, you can import it once, and games will run on it by default. Geardox also runs Windows 3.1, Windows for Workgroups 3.11 and Windows 95.
+You don't need to find a BIOS or install DOS. Geardox comes with a BIOS and with FreeDOS built in, so you can open a game and play. If you own MS-DOS, you can import it once, and games will run on it by default. Geardox also runs Windows 3.1, Windows for Workgroups 3.11, Windows 95 and Windows 98.
 
 For developers, Geardox has a full [debugger](Debugger), tools to [build and test your own DOS programs](MS-DOS-Development), and an [MCP server](MCP-Server-and-Agent-Skills) that lets AI agents debug DOS software.
 
@@ -16,7 +16,7 @@ If you have never used DOS, [DOS Basics](DOS-Basics) explains the few commands y
 
 ## What Geardox Emulates
 
-- Ten PC models, from a 386SX at 20 MHz to a Pentium at 200 MHz. See [Emulated Hardware](Emulated-Hardware) and [Machine Settings](Machine-Settings).
+- Eighteen PC models, from a 386SX at 20 MHz to a Pentium II at 300 MHz. See [Emulated Hardware](Emulated-Hardware) and [Machine Settings](Machine-Settings).
 - CGA, EGA and VGA graphics, Cirrus Logic SVGA cards, and the 3dfx Voodoo Graphics. See [Video and Shaders](Video-and-Shaders) and [3dfx Voodoo](3dfx-Voodoo).
 - The PC speaker, AdLib, the Sound Blaster family, the Gravis UltraSound and MIDI music, with built-in MT-32 and General MIDI synths that use ROMs or a sound bank of your own. See [Audio and MIDI](Audio-and-MIDI) and [Gravis UltraSound](Gravis-UltraSound).
 - Two floppy drives, and four IDE positions for the hard disks and the CD-ROM drive. They use disk images, your own folders, and on most desktop systems, real CDs. See [Hard Disks](Hard-Disks), [Floppy Disks](Floppy-Disks) and [CD-ROM](CD-ROM).
@@ -29,7 +29,7 @@ If you have never used DOS, [DOS Basics](DOS-Basics) explains the few commands y
 - [Game Descriptor Reference](Game-Descriptor-Reference): every setting a descriptor can use.
 - [Game Database](Game-Database): the games Geardox recognizes and sets up by itself.
 - [Per-Game Settings](Per-Game-Settings) and [Game Saves](Game-Saves): what Geardox remembers for each game, and where your saves go.
-- [Windows 3.11 and Windows 95](Windows-3.11-and-Windows-95): install Windows and play Windows games.
+- [Windows 3.11, 95 and 98](Windows-3.11-and-Windows-95): install Windows and play Windows games.
 
 ## The PC
 

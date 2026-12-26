@@ -201,8 +201,8 @@ These options set up the PC. See [Machine Settings](Machine-Settings) for detail
 
 | Option | Choices and effects | Default |
 | --- | --- | --- |
-| **Model (Close and Reopen)** | **386SX-20**, **386DX-33**, **486DX-33**, **486SX-33**, **486DX2-66**, **486DX4-100**, **Pentium 75**, **Pentium 90**, **Pentium 100**, **Pentium 133**, **Pentium 166** or **Pentium 200**. The model determines the CPU and the available hardware. | 486DX2-66 |
-| **CPU Speed (Close and Reopen)** | **Model Default** uses the model's original clock. Override it with 16, 20, 25, 33, 40, 50, 60, 66, 75, 90, 100, 120, 133, 166 or 200 MHz. Other devices keep their timing. | Model Default |
+| **Model (Close and Reopen)** | **386SX-20**, **386DX-33**, **486DX-33**, **486SX-33**, **486DX2-66**, **486DX4-100**, **Pentium 75**, **Pentium 90**, **Pentium 100**, **Pentium 133**, **Pentium 166**, **Pentium 200**, **Pentium MMX 166**, **Pentium MMX 200**, **Pentium MMX 233**, **Pentium II 233**, **Pentium II 266** or **Pentium II 300**. The model determines the CPU and the available hardware. | 486DX2-66 |
+| **CPU Speed (Close and Reopen)** | **Model Default** uses the model's original clock. Override it with 16, 20, 25, 33, 40, 50, 60, 66, 75, 90, 100, 120, 133, 166, 200, 233, 266 or 300 MHz. Other devices keep their timing. | Model Default |
 | **Main RAM (Close and Reopen)** | 1, 2, 4, 8, 16, 32, 64 or 128 MB. If the model doesn't offer the selected size, it uses the next larger size or its maximum. | 8 MB |
 | **FPU (Close and Reopen)** | **80387** fits an 80387 on a 386 or a 487SX on a 486SX. **None** leaves the socket empty. Other 486s and Pentiums have a built-in FPU. | 80387 |
 | **CPU Prefetch Queue (Close and Reopen)** | **On** runs the instructions a game has just overwritten from the CPU's prefetch queue, as real 386s and 486s do. A few old games [need it](Machine-Settings#prefetch-queue). **Off** is faster. Pentium models don't use it. | Off |

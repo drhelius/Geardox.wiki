@@ -22,15 +22,16 @@ As on a real PC, most changes need the machine to restart. They wait until the n
 
 ## Model
 
-The PC model, from a 386SX at 20 MHz to a Pentium at 200 MHz. Hover over a model to see its CPU, its year and its memory choices. See [Emulated Hardware](Emulated-Hardware#the-models).
+The PC model, from a 386SX at 20 MHz to a Pentium II at 300 MHz. Hover over a model to see its CPU, its year and its memory choices. See [Emulated Hardware](Emulated-Hardware#the-models).
 
 - The 486DX2-66, the default, suits most games from 1990 to 1995.
 - The 386 models help with early games that run too fast, or crash, on a 486.
 - The Pentiums are for later games, such as Quake, that need more speed.
+- The Pentium MMX and the Pentium II are for games for Windows 95 and Windows 98. They need a faster computer to run at full speed.
 
 ## CPU Speed
 
-**Model Default** uses the model's own clock. You can also choose any of the speeds from 16 to 200 MHz, on any model. The rest of the board keeps its real timing, whatever the CPU speed.
+**Model Default** uses the model's own clock. You can also choose any of the speeds from 16 to 300 MHz, on any model. The rest of the board keeps its real timing, whatever the CPU speed.
 
 ## Main RAM
 

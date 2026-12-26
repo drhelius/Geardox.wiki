@@ -30,7 +30,7 @@ Games draw on the Voodoo through 3dfx's driver, **Glide**. Some games have Glide
 1. Choose **Video → 3dfx Voodoo Driver → Import Driver...**.
 2. Select the ZIP of a Voodoo Graphics DOS driver, or the `GLIDE2X.OVL` file from it.
 
-Use the driver version 2.43, such as the one in Orchid's Righteous 3D 3.00 package. Versions 2.46 and 2.48 need processor features of the Pentium Pro and the Pentium II, which the emulated Pentium doesn't have.
+On a Pentium or a Pentium MMX, use the driver version 2.43, such as the one in Orchid's Righteous 3D 3.00 package. Versions 2.46 and 2.48 use processor features that the Pentium and the Pentium MMX don't have, so they need one of the Pentium II models. We tested version 2.48 there, with Blood, Descent II and Extreme Assault.
 
 Geardox keeps a copy of the imported driver in its `System` folder. When the card is on, it puts the driver on the DOS `PATH` of the games it opens. A copy in the game's own folder wins, if it suits the card. Geardox skips the small stand-in drivers that some digital releases include in place of the real one.
 
@@ -42,11 +42,11 @@ If a game's 3dfx program needs the driver, and Geardox can't find one, **Boot To
 
 When a game's normal program needs Glide, Geardox tells you about the missing driver when the game starts.
 
-## Windows 95
+## Windows 95 and Windows 98
 
-The Voodoo also works in Windows 95, with 3dfx's own driver for Windows. See [Windows 3.11 and Windows 95](Windows-3.11-and-Windows-95#3dfx-voodoo).
+The Voodoo also works in Windows 95, with 3dfx's own driver for Windows, and in [Windows 98](Windows-3.11-and-Windows-95#windows-98), which includes a driver for it. See [Windows 3.11 and Windows 95](Windows-3.11-and-Windows-95#3dfx-voodoo).
 
-For Windows 95, we recommend **64 MB** under **Emulator → Machine → Main RAM**. With less RAM, games such as GLQuake can pause briefly while Windows reads textures back from the swap file.
+For both, we recommend **64 MB** under **Emulator → Machine → Main RAM**. With less RAM, games such as GLQuake can pause briefly while Windows reads textures back from the swap file.
 
 ## RetroArch
 

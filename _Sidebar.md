@@ -42,7 +42,7 @@
 
 **Windows**
 
-- [Windows 3.11 and Windows 95](Windows-3.11-and-Windows-95)
+- [Windows 3.11, 95 and 98](Windows-3.11-and-Windows-95)
 
 **Help**
 

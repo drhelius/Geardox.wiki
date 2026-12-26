@@ -91,7 +91,7 @@ Some games play over a serial port instead of a network card:
 
 ## Windows Networking
 
-Windows 95 and Windows for Workgroups 3.11 can use the network card too. See [Windows 3.11 and Windows 95](Windows-3.11-and-Windows-95#network).
+Windows 95, Windows 98 and Windows for Workgroups 3.11 can use the network card too. See [Windows 3.11 and Windows 95](Windows-3.11-and-Windows-95#network).
 
 ## Descriptors and the Command Line
 

@@ -2,7 +2,7 @@ This page describes the PC that Geardox emulates: the models, the cards, the dri
 
 ## The Models
 
-Geardox emulates twelve PC models, from the late 1980s to 1996:
+Geardox emulates eighteen PC models, from the late 1980s to 1997:
 
 | Model | CPU | Clock | Bus | RAM choices | FPU |
 | --- | --- | --- | --- | --- | --- |
@@ -18,16 +18,24 @@ Geardox emulates twelve PC models, from the late 1980s to 1996:
 | Pentium 133 | Pentium | 133 MHz | ISA and PCI | 8, 16, 32, 64, 128 MB | Built in |
 | Pentium 166 | Pentium | 166 MHz | ISA and PCI | 8, 16, 32, 64, 128 MB | Built in |
 | Pentium 200 | Pentium | 200 MHz | ISA and PCI | 8, 16, 32, 64, 128 MB | Built in |
+| Pentium MMX 166 | Pentium MMX | 166 MHz | ISA and PCI | 8, 16, 32, 64, 128 MB | Built in |
+| Pentium MMX 200 | Pentium MMX | 200 MHz | ISA and PCI | 8, 16, 32, 64, 128 MB | Built in |
+| Pentium MMX 233 | Pentium MMX | 233 MHz | ISA and PCI | 8, 16, 32, 64, 128 MB | Built in |
+| Pentium II 233 | Pentium II | 233 MHz | ISA and PCI | 8, 16, 32, 64, 128 MB | Built in |
+| Pentium II 266 | Pentium II | 266 MHz | ISA and PCI | 8, 16, 32, 64, 128 MB | Built in |
+| Pentium II 300 | Pentium II | 300 MHz | ISA and PCI | 8, 16, 32, 64, 128 MB | Built in |
 
 The 486DX2-66 is the default. It suits most games from 1990 to 1995.
 
 A few notes about the models:
 
 - The 386SX has a 16-bit data bus and reaches only 16 MB of memory. The 386DX is a full 32-bit 386.
-- The VL-Bus of the 486 models and the PCI bus of the Pentiums are used by the graphics cards. The Pentiums have an Intel 430FX board.
-- The CPU clock can be set to any of the supported speeds, from 16 to 200 MHz, on any model. See [Machine Settings](Machine-Settings#cpu-speed).
-- The 486 and Pentium models emulate the timing of their internal caches.
-- Only the 486DX4 and the Pentiums have the CPUID instruction. The Pentium is the original one, without MMX.
+- The VL-Bus of the 486 models and the PCI bus of the Pentiums are used by the graphics cards. The Pentium and Pentium MMX models have an Intel 430FX board, and the Pentium II models an Intel 440FX board.
+- The CPU clock can be set to any of the supported speeds, from 16 to 300 MHz, on any model. See [Machine Settings](Machine-Settings#cpu-speed).
+- The 486 models emulate the timing of their internal cache. The Pentium models use an average cost for theirs.
+- Only the 486DX4 and the Pentiums have the CPUID instruction.
+- The Pentium 75 to 200 are the original Pentium, without MMX. The Pentium MMX and the Pentium II have the MMX instructions, which some games for Windows 95 and Windows 98 use. The Pentium II also has conditional moves and the new floating-point comparisons.
+- The timing of the Pentium II is approximate: each instruction has an average cost.
 - The FPU uses the 80-bit format of the real x87, and follows the precision that programs set.
 
 The CPU core passes the [test386](https://github.com/barotto/test386.asm) suite and the [SingleStepTests/80386](https://github.com/singlesteptests/80386) tests. Four of the many tests in the second need the [prefetch queue](Machine-Settings#prefetch-queue), which is off by default.
@@ -53,7 +61,7 @@ The PC has one main graphics card:
 
 By default, each model gets the Cirrus Logic card of its bus: the GD5428 on ISA for the 386s, the GD5428 on VL-Bus for the 486s, and the GD5446 for the Pentiums.
 
-Windows 95 has its own accelerated drivers for the Cirrus Logic cards. Windows 3.11 uses Cirrus Logic's Windows 3.1 driver, which you install yourself. See [Windows 3.11 and Windows 95](Windows-3.11-and-Windows-95).
+Windows 95 and Windows 98 have their own accelerated drivers for the Cirrus Logic cards. Windows 3.11 uses Cirrus Logic's Windows 3.1 driver, which you install yourself. See [Windows 3.11 and Windows 95](Windows-3.11-and-Windows-95).
 
 ### 3dfx Voodoo Graphics
 
@@ -134,4 +142,4 @@ Some hardware that DOS games supported isn't emulated, for example:
 - Sound: Tandy and PCjr sound, the Game Blaster, the Covox and the Disney Sound Source, the Pro Audio Spectrum, Ensoniq cards, the Sound Blaster AWE32, ESS cards and the Windows Sound System. The Roland LAPC-I card and the MT-32 module aren't emulated as hardware. Games set up for them send their music through the MPU-401 to Geardox's built-in MT-32 synth.
 - Drives: SCSI, CD-ROM drives with their own interfaces, ZIP drives and tape drives.
 - Other devices: a second joystick, a printer, COM3 and COM4, and real serial ports or modems of your computer.
-- Processors: the Pentium MMX, the Pentium Pro and later processors, and processors older than the 386.
+- Processors: the Pentium Pro, the Pentium III and later processors, processors of other makers, and processors older than the 386.

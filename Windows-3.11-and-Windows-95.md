@@ -1,4 +1,4 @@
-Geardox runs Windows for Workgroups 3.11 and Windows 95, with the accelerated drivers of the Cirrus Logic cards. This page explains how to install each one on a hard disk image of its own, and how to set up its display, sound, network and 3D card.
+Geardox runs Windows for Workgroups 3.11, Windows 95 and Windows 98, with the accelerated drivers of the Cirrus Logic cards. This page explains how to install each one on a hard disk image of its own, and how to set up its display, sound, network and 3D card.
 
 You need your own copies of Windows and its drivers, and for Windows for Workgroups 3.11, of MS-DOS 6.22 too. Geardox doesn't include them.
 
@@ -20,6 +20,7 @@ Set the PC up in **Emulator → Machine** before you start. See [Machine Setting
 | --- | --- | --- | --- |
 | Windows for Workgroups 3.11 | 486DX2-66 | 16 MB | Model Default, the GD5428 VL-Bus |
 | Windows 95 | A Pentium, such as the Pentium 133 | 64 MB | VGA during Setup, then Model Default, the GD5446 PCI |
+| Windows 98 | A Pentium MMX, or the Pentium II 266 for later games | 64 MB | Model Default, the GD5446 PCI |
 
 Keep the default sound card, the Sound Blaster 16, and the default PS/2 mouse.
 
@@ -34,6 +35,8 @@ Install disks and drivers reach the PC in three ways:
 ### Setup Takes a While
 
 Windows Setup copies many files. Use fast forward, `Ctrl+Shift+F`, while it copies. Turn it off when Setup asks something.
+
+To make the disk itself faster, set **Emulator → Machine → Drive Timing** to **Fast** during Setup. A Windows disk uses the real timing of its drive otherwise.
 
 ## Windows for Workgroups 3.11
 
@@ -158,6 +161,38 @@ Windows 95 can also use the [3dfx Voodoo](3dfx-Voodoo), with 3dfx's own driver k
 After the restart, the desktop's **Properties** has a **3dfx Voodoo Graphics** tab.
 
 Some 3D games, such as GLQuake, need a desktop with more than 256 colors. If a game reports that it finds no display mode, set the colors to High Color, 16 bit, and restart.
+
+## Windows 98
+
+Windows 98 also brings its own DOS. You need a bootable Windows 98 CD image, such as the one of Windows 98 Second Edition, which is the version we tested. You don't need a boot floppy.
+
+### Step 1: Create the Hard Disk
+
+1. Choose a Pentium MMX or a Pentium II, and set **Main RAM** to **64 MB**. Leave **Video Card** at **Model Default**. If you want the 3dfx Voodoo, turn it on now.
+2. Open **Drives → Hard Disks → Primary Master → New Blank Disk...**.
+3. Choose **2000 MB**, turn **Formatted** off, click **Create...**, and choose where to save the image.
+
+### Step 2: Prepare the Disk
+
+1. Insert the Windows 98 CD image, and use **Geardox → Reset and Boot From → CD-ROM**.
+2. In the CD's first menu, choose **Boot from CD-ROM** before the time runs out. In the next one, choose **Start Windows 98 Setup from CD-ROM**.
+3. Let Setup configure the unallocated disk space. When it asks about large disk support, answer **No**, to use FAT16, which is how this was tested.
+4. When Setup restarts the PC, the hard disk is still empty and can't boot. Use **Reset and Boot From → CD-ROM** again, and choose the same two options. Setup formats the disk and goes on.
+
+### Step 3: Install Windows 98
+
+1. Follow Setup, and type your product key when it asks. Setup restarts the PC several times, now from the hard disk.
+2. Wait at **Updating System Settings**. It is the slowest part, because Windows writes its registry to the disk many times.
+
+Windows 98 Second Edition includes drivers for the Cirrus Logic GD5446, the Sound Blaster 16, the joystick, the 3dfx Voodoo and the NE2000 network card. **Shut Down** turns the PC off.
+
+After Setup, copy the CD's `WIN98` folder to `C:\WIN98`. When Windows asks for its CD to install a driver, point it to `C:\WIN98`.
+
+### Games in Windows 98
+
+- **DirectX**: Windows 98 Second Edition includes DirectX 6.1. DirectX 7.0a also works. Games that support the Voodoo can use it through Direct3D.
+- **Speed**: We tested Quake II and Half-Life on the Pentium II 266. If your computer can't keep up, try a slower model.
+- **Network**: Fit the **NE2000 (ISA)** card. In Windows, its **Interrupt** and port must match the card's, which are 10 and 300 unless you change them. For a [network session](Network-Play), set up TCP/IP or IPX as in [Windows 95](#network).
 
 ## RetroArch
 

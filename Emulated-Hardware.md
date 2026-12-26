@@ -92,7 +92,7 @@ CD audio from the CD-ROM drive plays through the mix too.
 ## Drives
 
 - **Two floppy drives**, A: and B:. Each one can be a 360 KB or 1.2 MB 5.25-inch drive, or a 720 KB, 1.44 MB or 2.88 MB 3.5-inch drive. See [Floppy Disks](Floppy-Disks).
-- **Two IDE channels**, with four positions for hard disks. See [Hard Disks](Hard-Disks).
+- **Two IDE channels**, with four positions for hard disks. On the 386 and 486 models, the hard disks have the speed of a 1992 drive, the Western Digital Caviar AC2120. On the Pentium, Pentium MMX and Pentium II models, they have the speed of a 1996 drive with a write cache, the Quantum Fireball TM. See [Hard Disks](Hard-Disks).
 - **An ATAPI CD-ROM drive**, at 1x, 2x, 4x or 8x, in one of the four IDE positions. It plays CD audio. See [CD-ROM](CD-ROM).
 
 The CD-ROM drive takes one IDE position, so there is room for three hard disks next to it.

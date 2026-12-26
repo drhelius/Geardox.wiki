@@ -27,12 +27,6 @@
 - [Gravis UltraSound](Gravis-UltraSound)
 - [3dfx Voodoo](3dfx-Voodoo)
 
-**PC Hardware Guide**
-
-- [386, 486 and Pentium PCs](PC-Hardware-Guide)
-- [Subject Index](PC-Hardware-Guide-Index)
-- [Download PDF](https://raw.githubusercontent.com/wiki/drhelius/Geardox/pc-hardware/PC-Hardware-Guide.pdf)
-
 **Using Geardox**
 
 - [Keyboard](Keyboard)
@@ -58,6 +52,12 @@
 **RetroArch**
 
 - [Libretro Core](Libretro-Core)
+
+**PC Hardware Guide**
+
+- [386, 486 and Pentium PCs](PC-Hardware-Guide)
+- [Subject Index](PC-Hardware-Guide-Index)
+- [Download PDF](https://raw.githubusercontent.com/wiki/drhelius/Geardox/pc-hardware/PC-Hardware-Guide.pdf)
 
 **Development**
 
